@@ -1,6 +1,6 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-11-28T16:07:31.473Z",
+  "generated_at": "2026-11-29T21:09:10.055Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
   "count": 253,
@@ -3126,7 +3126,7 @@
     },
     {
       "id": "1c545cd4-617f-4a6f-90fb-089ee399f9be",
-      "slug": "shymvry-prndy-70-bshr-bkr-400-gr-96f100",
+      "slug": "shymvry-prndy-70-bshr-bkr-400-gr-gjdgth",
       "name": "שימורי פרנדי 70% בשר בקר 400 ג\"ר",
       "name_translations": {
         "en": "Frendi Canned Food 70% Beef 400g",
@@ -3144,13 +3144,13 @@
       "images": [
         "https://gurimbakfar.co.il/assets/product-enhanced-1782673224775-4we978.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/shymvry-prndy-70-bshr-bkr-400-gr-96f100",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://gurimbakfar.co.il/product/shymvry-prndy-70-bshr-bkr-400-gr-gjdgth",
       "categories": [
         "שימורים ומעדנים"
       ],
-      "updated_at": "2026-07-19T13:32:38.738Z"
+      "updated_at": "2026-11-29T21:06:34.318Z"
     },
     {
       "id": "6ee59dcd-78f3-4490-8007-90d62e287122",
@@ -3911,7 +3911,7 @@
     },
     {
       "id": "59e1e321-3617-4846-8e71-a0ab62800357",
-      "slug": "shymvry-prndy-70-bshr-agl-400-gr-omk02z",
+      "slug": "shymvry-prndy-70-bshr-agl-400-gr-yih44r",
       "name": "שימורי פרנדי 70% בשר עגל 400 ג\"ר",
       "name_translations": {
         "en": "Frendi Canned Food 70% Veal Meat 400g",
@@ -3929,13 +3929,13 @@
       "images": [
         "https://gurimbakfar.co.il/assets/product-enhanced-1782304264349-hfbnnf.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/shymvry-prndy-70-bshr-agl-400-gr-omk02z",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://gurimbakfar.co.il/product/shymvry-prndy-70-bshr-agl-400-gr-yih44r",
       "categories": [
         "שימורים ומעדנים"
       ],
-      "updated_at": "2026-07-19T13:32:38.738Z"
+      "updated_at": "2026-11-29T21:06:02.650Z"
     },
     {
       "id": "bd837874-797b-4f73-b68a-0766c8136658",
@@ -3957,17 +3957,17 @@
       "images": [
         "https://gurimbakfar.co.il/assets/product-enhanced-1782304983674-qib28a.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
       "url": "https://gurimbakfar.co.il/product/shymvry-prndy-70-bshr-avp-400-gr-7wix9b",
       "categories": [
         "שימורים ומעדנים"
       ],
-      "updated_at": "2026-07-19T13:32:38.738Z"
+      "updated_at": "2026-11-29T21:06:02.583Z"
     },
     {
       "id": "04bf369e-57ed-4e2e-bdac-41911877ae24",
-      "slug": "mzvn-klbym-rtvb-dvg-ayt-tsank-bkr-375-grm-k0ezsq",
+      "slug": "mzvn-klbym-rtvb-dvg-ayt-tsank-bkr-375-grm-6prwro",
       "name": "מזון כלבים רטוב דוג איט צ'אנק בקר 375 גרם",
       "name_translations": {
         "en": "Dog It Chunk Beef Wet Dog Food 375g",
@@ -3985,13 +3985,13 @@
       "images": [
         "https://gurimbakfar.co.il/assets/product-enhanced-1782900962242-hhjra.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/mzvn-klbym-rtvb-dvg-ayt-tsank-bkr-375-grm-k0ezsq",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://gurimbakfar.co.il/product/mzvn-klbym-rtvb-dvg-ayt-tsank-bkr-375-grm-6prwro",
       "categories": [
         "שימורים ומעדנים"
       ],
-      "updated_at": "2026-07-19T13:32:38.738Z"
+      "updated_at": "2026-11-29T21:06:53.812Z"
     },
     {
       "id": "ff0d7bb4-31c9-4e21-830b-aabbdcc8eeed",

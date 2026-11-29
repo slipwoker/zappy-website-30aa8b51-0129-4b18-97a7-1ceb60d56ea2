@@ -994,9 +994,9 @@ https://gurimbakfar.co.il/product/mzvn-klbym-rtvb-alpa-dvg-pth-tlh-375-grm-gzzl5
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1782675258061-wch9gm.webp
 
 ### שימורי פרנדי 70% בשר בקר 400 ג"ר
-https://gurimbakfar.co.il/product/shymvry-prndy-70-bshr-bkr-400-gr-96f100
+https://gurimbakfar.co.il/product/shymvry-prndy-70-bshr-bkr-400-gr-gjdgth
 - Price: 6.50 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: שימורים ומעדנים
 - Description: מזון רטוב לכלבים מכיל 70% בשר איכותי עם בקר, ברוטב עשיר ומזין, כולל ויטמינים ומינרלים התומכים בבריאות הכלב, עם דגש על חיזוק העצמות והמפרקים, שמירה על תפקוד תקין של הכליות, הלב והמערכת העצבית. ללא חומרים משמרים או צבעי מאכל.
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1782673224775-4we978.webp
@@ -1197,9 +1197,9 @@ https://gurimbakfar.co.il/product/krn-ayyl-advm-50-75-gr-s-iwvv9k
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1782843225510-3v43pj.webp
 
 ### שימורי פרנדי 70% בשר עגל 400 ג"ר
-https://gurimbakfar.co.il/product/shymvry-prndy-70-bshr-agl-400-gr-omk02z
+https://gurimbakfar.co.il/product/shymvry-prndy-70-bshr-agl-400-gr-yih44r
 - Price: 6.50 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: שימורים ומעדנים
 - Description: פרנדי שימור עגל לכלב. מזון רטוב מלא בטעמים, מכיל 70% בשר, כולל בשר עגל איכותי, ברוטב עשיר ומזין. הרוטב כולל ויטמינים ומינרלים התומכים בבריאות הכלב, עם דגש על חיזוק העצמות והמפרקים, שמירה על תפקוד תקין של הכליות, הלב והמערכת העצבית. המוצר מיוצר בפולין, עם מרכיבים טבעיים ואיכותיים בלבד, ללא תוספים מלאכותיים. מצוין עבור כלבים עם קיבה רגישה ומספק את כל הצרכים התזונתיים לאורך כל שלב התפתחות.
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1782304264349-hfbnnf.webp
@@ -1207,15 +1207,15 @@ https://gurimbakfar.co.il/product/shymvry-prndy-70-bshr-agl-400-gr-omk02z
 ### שימורי פרנדי 70% בשר עוף 400 ג"ר
 https://gurimbakfar.co.il/product/shymvry-prndy-70-bshr-avp-400-gr-7wix9b
 - Price: 6.50 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: שימורים ומעדנים
 - Description: פרנדי שימור עוף לכלב. מזון רטוב מלא בטעמים, מכיל 70% בשר, כולל נתחי עוף איכותי, ברוטב עשיר ומזין. הרוטב כולל ויטמינים ומינרלים התומכים בבריאות הכלב, עם דגש על חיזוק העצמות והמפרקים, שמירה על תפקוד תקין של הכליות, הלב והמערכת העצבית. המוצר מיוצר בפולין, עם מרכיבים טבעיים ואיכותיים בלבד, ללא תוספים מלאכותיים. מצוין עבור כלבים עם קיבה רגישה ומספק את כל הצרכים התזונתיים לאורך כל שלב התפתחות.
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1782304983674-qib28a.webp
 
 ### מזון כלבים רטוב דוג איט צ'אנק בקר 375 גרם
-https://gurimbakfar.co.il/product/mzvn-klbym-rtvb-dvg-ayt-tsank-bkr-375-grm-k0ezsq
+https://gurimbakfar.co.il/product/mzvn-klbym-rtvb-dvg-ayt-tsank-bkr-375-grm-6prwro
 - Price: 5.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: שימורים ומעדנים
 - Description: מרכיבים בקר, מים, עוף, כבד עוף, קמח קסאווה, ויטמינים
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1782900962242-hhjra.webp
