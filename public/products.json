@@ -1,6 +1,6 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-11-29T21:09:10.055Z",
+  "generated_at": "2026-11-29T21:16:07.435Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
   "count": 253,
@@ -465,12 +465,12 @@
     },
     {
       "id": "457b2e2c-ab40-400b-ba69-caf8f95d1544",
-      "slug": "mbrsht-slykr-argvnvmyt-furever-mydh-l-j9837f",
+      "slug": "mbrsht-slykr-argvnvmyt-furever-mydh-l-yf323v",
       "name": "מברשת סליקר ארגונומית FUREVER מידה L",
       "name_translations": {
         "en": "FUREVER Ergonomic Slicker Brush Size L",
         "he": "מברשת סליקר ארגונומית FUREVER מידה L",
-        "ru": "Эргономичная щётка-слікер FUREVER размер L"
+        "ru": "Эргономичная щётка-сликер FUREVER размер L"
       },
       "description": "",
       "short_description": "מברשת סליקר היא כלי חיוני בטיפוח של כלבים וחתולים המשמשת להוצאת עודפי פרווה, קשרים וסבכים. הזיפים הדקיקים עשויים מנירוסטה וחודרים עמוק לתוך הפרווה וכך מסירים את הפרווה העודפת.",
@@ -483,17 +483,17 @@
       "images": [
         "https://gurimbakfar.co.il/assets/product-1788370870619-99s0m3.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/mbrsht-slykr-argvnvmyt-furever-mydh-l-j9837f",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://gurimbakfar.co.il/product/mbrsht-slykr-argvnvmyt-furever-mydh-l-yf323v",
       "categories": [
         "מוצרי טיפוח"
       ],
-      "updated_at": "2026-10-23T11:52:14.277Z"
+      "updated_at": "2026-11-29T21:13:09.608Z"
     },
     {
       "id": "5676a3eb-a191-4491-b1e9-42adb890a6ba",
-      "slug": "trsys-lnytrvl-rychvt-500-ml-purry-223g3c",
+      "slug": "trsys-lnytrvl-rychvt-500-ml-purry-6iix0p",
       "name": "תרסיס לניטרול ריחות 500 מל PURRY",
       "name_translations": {
         "en": "Odor Neutralizing Spray 500ml PURRY",
@@ -513,9 +513,9 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/trsys-lnytrvl-rychvt-500-ml-purry-223g3c",
+      "url": "https://gurimbakfar.co.il/product/trsys-lnytrvl-rychvt-500-ml-purry-6iix0p",
       "categories": [],
-      "updated_at": "2026-09-02T17:28:57.853Z"
+      "updated_at": "2026-11-29T21:13:40.327Z"
     },
     {
       "id": "3c566257-1bdf-4271-b43d-0d2383e13e80",
@@ -687,7 +687,7 @@
     },
     {
       "id": "0d777080-2523-4164-ae37-569527bd037b",
-      "slug": "wiggle-bvly-styk-60-grm-do0ffg",
+      "slug": "wiggle-bvly-styk-60-grm-4mt26c",
       "name": "WIGGLE בולי סטיק 60 גרם",
       "name_translations": {
         "en": "WIGGLE Bully Stick 60g",
@@ -707,11 +707,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/wiggle-bvly-styk-60-grm-do0ffg",
+      "url": "https://gurimbakfar.co.il/product/wiggle-bvly-styk-60-grm-4mt26c",
       "categories": [
         "עצמות לעיסה"
       ],
-      "updated_at": "2026-10-23T11:57:04.963Z"
+      "updated_at": "2026-11-29T21:14:06.946Z"
     },
     {
       "id": "295d41fb-4423-4157-ba57-a1dcc699be1e",

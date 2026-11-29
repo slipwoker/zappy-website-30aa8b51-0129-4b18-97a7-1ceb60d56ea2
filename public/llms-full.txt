@@ -7637,14 +7637,14 @@ Brand: Brande
 ---
 
 ### מברשת סליקר ארגונומית FUREVER מידה L
-URL: https://gurimbakfar.co.il/product/mbrsht-slykr-argvnvmyt-furever-mydh-l-j9837f
+URL: https://gurimbakfar.co.il/product/mbrsht-slykr-argvnvmyt-furever-mydh-l-yf323v
 Price: 56.00 ILS
-Availability: In stock
+Availability: Out of stock
 
 ---
 
 ### תרסיס לניטרול ריחות 500 מל PURRY
-URL: https://gurimbakfar.co.il/product/trsys-lnytrvl-rychvt-500-ml-purry-223g3c
+URL: https://gurimbakfar.co.il/product/trsys-lnytrvl-rychvt-500-ml-purry-6iix0p
 Price: 49.00 ILS
 Availability: In stock
 Brand: purry
@@ -7700,7 +7700,7 @@ Brand: wiglle
 ---
 
 ### WIGGLE בולי סטיק 60 גרם
-URL: https://gurimbakfar.co.il/product/wiggle-bvly-styk-60-grm-do0ffg
+URL: https://gurimbakfar.co.il/product/wiggle-bvly-styk-60-grm-4mt26c
 Price: 35.00 ILS
 Availability: In stock
 Brand: wiggle
