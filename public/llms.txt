@@ -73,7 +73,16 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 253** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+**Total active products: 254** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+
+### פרו פלאן עור בריא לכלבים SENSITIVE SKIN מזון יבש ומלא לכלבים - סלמון
+https://gurimbakfar.co.il/product/prv-plan-avr-brya-lklbym-sensitive-skin-mzvn-ybsh-vmla-lklbym-slmvn-5x2j5v
+- Price: 135.00 ILS
+- Availability: In stock
+- Category: מזון יבש
+- Brand: פרו פלאן
+- Description: מזון יבש לכלבים בוגרים הסובלים מרגישות בעור או במערכת העיכול
+- Image: https://gurimbakfar.co.il/assets/product-ai-fit-1796319799251-2le5tb.webp
 
 ### בולי סטיק אריזת חיסכון 250 גרם
 https://gurimbakfar.co.il/product/bvly-styk-aryzt-chyskvn-250-grm-7grc4a
@@ -1641,13 +1650,6 @@ https://gurimbakfar.co.il/product/arkt-tschtsvch-shynyym-lklbym-kvll-mshchh-btam
 - Availability: In stock
 - Category: מוצרי טיפוח
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1781440923631-xbphrd.webp
-
-### שמפו PETGLOW 
-https://gurimbakfar.co.il/product/shmpv-petglow-f4ozj3
-- Price: 35.00 ILS
-- Availability: In stock
-- Category: מוצרי טיפוח
-- Image: https://gurimbakfar.co.il/assets/product-enhanced-1780898271084-4ekxi.webp
 
 ---
 

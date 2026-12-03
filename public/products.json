@@ -1,10 +1,38 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-11-29T21:16:07.435Z",
+  "generated_at": "2026-12-03T18:45:18.583Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
-  "count": 253,
+  "count": 254,
   "products": [
+    {
+      "id": "1a64951e-1239-4439-b2e2-57bcbbe40065",
+      "slug": "prv-plan-avr-brya-lklbym-sensitive-skin-mzvn-ybsh-vmla-lklbym-slmvn-5x2j5v",
+      "name": "פרו פלאן עור בריא לכלבים SENSITIVE SKIN מזון יבש ומלא לכלבים - סלמון",
+      "name_translations": {
+        "en": "Pro Plan Healthy Skin for Dogs SENSITIVE SKIN Complete Dry Dog Food - Salmon",
+        "he": "פרו פלאן עור בריא לכלבים SENSITIVE SKIN מזון יבש ומלא לכלבים - סלמון",
+        "ru": "Pro Plan Здоровая кожа для собак SENSITIVE SKIN полнорационный сухой корм для собак - лосось"
+      },
+      "description": "<ul><li>מתאים לכלבים הסובלים מסימפטומים הנובעים מרגישות למרכיבי מזון</li><li>מסייע בהפחתת תחושות אי הנוחות בעור הנובעת מרגישות למזון הודות למקור החלבון (יותר מ-90% סלמון) ולרכיבים כמו אבץ, חומצות שומן חיוניות וויטמינים</li><li>מוכח קלינית כתורם בשמירה על עור בריא</li><li>מכיל רמה אופטימלית של אומגה 3 ו-6, העוזרת לשמירה על פרווה מבריקה ומניעת קשקשים</li><li>מסייע בהגנה על בריאות השיניים והחניכיים</li></ul><p></p><p></p>",
+      "short_description": "מזון יבש לכלבים בוגרים הסובלים מרגישות בעור או במערכת העיכול",
+      "sku": null,
+      "brand": "פרו פלאן",
+      "price": 135,
+      "base_price": 135,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://gurimbakfar.co.il/assets/product-ai-fit-1796319799251-2le5tb.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/prv-plan-avr-brya-lklbym-sensitive-skin-mzvn-ybsh-vmla-lklbym-slmvn-5x2j5v",
+      "categories": [
+        "מזון יבש"
+      ],
+      "updated_at": "2026-12-03T18:43:39.363Z"
+    },
     {
       "id": "029d029b-009b-4b8f-abe7-e9ced32f36ff",
       "slug": "bvly-styk-aryzt-chyskvn-250-grm-7grc4a",
