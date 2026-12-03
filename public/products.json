@@ -1,6 +1,6 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-03T19:23:16.038Z",
+  "generated_at": "2026-12-03T20:04:44.542Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
   "count": 255,
@@ -2434,14 +2434,14 @@
     },
     {
       "id": "9e7fc6a5-3f27-4d81-86b9-2976fe4fdae5",
-      "slug": "sms-pyldsams-field-slvmvn-vtpvch-admh-13-kg-h5y5qt",
+      "slug": "sms-pyldsams-field-slvmvn-vtpvch-admh-13-kg-zujvjg",
       "name": "סמס פילד/Sam's Field סלומון ותפוח אדמה 13 ק\"ג",
       "name_translations": {
         "en": "Sam's Field Salmon and Potato 13 kg",
         "he": "סמס פילד/Sam's Field סלומון ותפוח אדמה 13 ק\"ג",
-        "ru": "Сэмс Филд/Sam's Field Лосось и картофель 13 кг"
+        "ru": "Sam's Field Лосось и Картофель 13 кг"
       },
-      "description": "<p><strong>רכיבים:</strong></p><p>סלמון, תפו\"\"א, תירס, שומן עוף(משומר עם Technopherols, מקור של ויטמין E), שמן סלמון, טעמים טבעיים, תפוחים מיובשים, שמרי בירה, עגבניות, תמצית יוקה שיגידורה, גזרים, מינרלים, DL- מתיונין, L-לייסין, mannan-oligosaccharides, fructo-oligosaccharides, חיידקים פרוביוטים.</p><p><strong>ערכים תזונתיים:</strong></p><p>חלבון גולמי 25%, שומן גולמי14%, סיבים תזונתיים גולמיים 2%, עפר 5.5%, לחות 10%, סידן 1.1%, זרחן 0.9%.</p>",
+      "description": "<p><strong>רכיבים:</strong></p><p>סלמון, תפו&quot;&quot;א, תירס, שומן עוף(משומר עם Technopherols, מקור של ויטמין E), שמן סלמון, טעמים טבעיים, תפוחים מיובשים, שמרי בירה, עגבניות, תמצית יוקה שיגידורה, גזרים, מינרלים, DL- מתיונין, L-לייסין, mannan-oligosaccharides, fructo-oligosaccharides, חיידקים פרוביוטים.</p><p><strong>ערכים תזונתיים:</strong></p><p>חלבון גולמי 25%, שומן גולמי14%, סיבים תזונתיים גולמיים 2%, עפר 5.5%, לחות 10%, סידן 1.1%, זרחן 0.9%.</p>",
       "short_description": "Sem’s Field Adult Salmon And Potato, סמס פילד מופחת דגנים סלמון ותפוחי אדמה מתאים לכלבים בוגרים מכל הגזעים ובכל הגדלים, מזון יבש סמס פילד מופחת דגנים מכיל 65% סלמון, פירות וירקות, בעל רמת נעכלות גבוהה, עשיר בפירות וירקות המשפרים את המערכת החיסונית, עשיר בחלבונים כמו סלמון המונעים אלרגיות , עשיר באומגה 3 ואומגה 6 המעניקים ברק לפרווה ושומרים על העור.",
       "sku": null,
       "brand": "סמס פילד",
@@ -2454,11 +2454,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/sms-pyldsams-field-slvmvn-vtpvch-admh-13-kg-h5y5qt",
+      "url": "https://gurimbakfar.co.il/product/sms-pyldsams-field-slvmvn-vtpvch-admh-13-kg-zujvjg",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-10-05T19:43:32.289Z"
+      "updated_at": "2026-12-03T20:02:16.584Z"
     },
     {
       "id": "5743891b-d44b-43b9-9c46-6f5c9da99e57",
@@ -4789,7 +4789,7 @@
     },
     {
       "id": "5db5f8ee-b761-4340-a8d7-79e4f8150727",
-      "slug": "styspkshn-bvgr-gza-ktn-avp-3-kg-ttnagl",
+      "slug": "styspkshn-bvgr-gza-ktn-avp-3-kg-sn27d1",
       "name": "סטיספקשן בוגר גזע קטן עוף 3 ק\"ג",
       "name_translations": {
         "en": "Satisfaction Adult Small Breed Chicken 3 kg",
@@ -4807,13 +4807,13 @@
       "images": [
         "https://gurimbakfar.co.il/assets/product-1781514303749-2galm3.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/styspkshn-bvgr-gza-ktn-avp-3-kg-ttnagl",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://gurimbakfar.co.il/product/styspkshn-bvgr-gza-ktn-avp-3-kg-sn27d1",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-09-10T09:21:20.273Z"
+      "updated_at": "2026-12-03T20:02:04.452Z"
     },
     {
       "id": "83370db5-72e3-4764-bbe4-9a0ba4ead358",
