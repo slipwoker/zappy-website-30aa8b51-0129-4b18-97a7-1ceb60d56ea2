@@ -7503,8 +7503,18 @@ Description: מדיניות המשלוחים שלנו - זמני אספקה, ע�
 
 ## Product Catalog
 
+### פרו פלאן EVERYDAY NUTRITION מזון יבש ומלא לכלב בוגר מגזע קטן - עוף 3 ק"ג
+URL: https://gurimbakfar.co.il/product/prv-plan-everyday-nutrition-mzvn-ybsh-vmla-lklb-bvgr-mgza-ktn-avp-3-kg-ut6tf2
+Price: 125.00 ILS
+Availability: In stock
+Brand: פרו פלאן
+
+מכיל עוף כרכיב ראשון - חלבון מן החי מסייע בשמירה על בריאות המעיים בזכות הרכב סיבים ייחודי מסייע בהפחת אבן השן והצטברות חיידקים על החניכיים והשיניים מכיל מרכיבים חיוניים המסייעים לשמירה על בריאות המפרקים ופעילותם גודל כופתיות המותאם למנשך של כלבים קטנים
+
+---
+
 ### פרו פלאן עור בריא לכלבים SENSITIVE SKIN מזון יבש ומלא לכלבים 3 ק"ג
-URL: https://gurimbakfar.co.il/product/prv-plan-avr-brya-lklbym-sensitive-skin-mzvn-ybsh-vmla-lklbym-3-kg-v04bwp
+URL: https://gurimbakfar.co.il/product/prv-plan-avr-brya-lklbym-sensitive-skin-mzvn-ybsh-vmla-lklbym-3-kg-3dh3sf
 Price: 135.00 ILS
 Availability: In stock
 Brand: פרו פלאן

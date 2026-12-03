@@ -1,20 +1,48 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-03T18:52:01.580Z",
+  "generated_at": "2026-12-03T19:23:16.038Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
-  "count": 254,
+  "count": 255,
   "products": [
     {
+      "id": "75b88961-eaf9-447c-b353-f18cd0c12941",
+      "slug": "prv-plan-everyday-nutrition-mzvn-ybsh-vmla-lklb-bvgr-mgza-ktn-avp-3-kg-ut6tf2",
+      "name": "פרו פלאן EVERYDAY NUTRITION מזון יבש ומלא לכלב בוגר מגזע קטן - עוף 3 ק\"ג",
+      "name_translations": {
+        "en": "Pro Plan EVERYDAY NUTRITION Complete Dry Food for Adult Small Breed Dogs - Chicken 3 kg",
+        "he": "פרו פלאן EVERYDAY NUTRITION מזון יבש ומלא לכלב בוגר מגזע קטן - עוף 3 ק\"ג",
+        "ru": "Про План EVERYDAY NUTRITION сухой полнорационный корм для взрослых собак малых пород - курица 3 кг"
+      },
+      "description": "<ul><li>מכיל עוף כרכיב ראשון - חלבון מן החי</li><li>מסייע בשמירה על בריאות המעיים בזכות הרכב סיבים ייחודי</li><li>מסייע בהפחת אבן השן והצטברות חיידקים על החניכיים והשיניים</li><li>מכיל מרכיבים חיוניים המסייעים לשמירה על בריאות המפרקים ופעילותם</li><li>גודל כופתיות המותאם למנשך של כלבים קטנים</li></ul>",
+      "short_description": "פרו פלאן (Purina Pro Plan) Everyday Nutrition לכלב בוגר מגזע קטן בטעם עוף .  מזון יבש ומלא המיועד לכלבים בוגרים (בגילאי 1–9) במשקל של עד 10 ק\"ג. המזון מבוסס על נתחי עוף כרכיב ראשון, מותאם לחילוף החומרים המהיר של גזעים קטנים וכולל כופתיות קטנות המותאמות למנשך שלהם.",
+      "sku": null,
+      "brand": "פרו פלאן",
+      "price": 125,
+      "base_price": 125,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://gurimbakfar.co.il/assets/product-ai-fit-1796325502648-qfw0hn.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/prv-plan-everyday-nutrition-mzvn-ybsh-vmla-lklb-bvgr-mgza-ktn-avp-3-kg-ut6tf2",
+      "categories": [
+        "מזון יבש"
+      ],
+      "updated_at": "2026-12-03T19:21:41.173Z"
+    },
+    {
       "id": "1a64951e-1239-4439-b2e2-57bcbbe40065",
-      "slug": "prv-plan-avr-brya-lklbym-sensitive-skin-mzvn-ybsh-vmla-lklbym-3-kg-v04bwp",
+      "slug": "prv-plan-avr-brya-lklbym-sensitive-skin-mzvn-ybsh-vmla-lklbym-3-kg-3dh3sf",
       "name": "פרו פלאן עור בריא לכלבים SENSITIVE SKIN מזון יבש ומלא לכלבים 3 ק\"ג",
       "name_translations": {
         "en": "Pro Plan Healthy Skin for Dogs SENSITIVE SKIN Complete Dry Dog Food 3 kg",
         "he": "פרו פלאן עור בריא לכלבים SENSITIVE SKIN מזון יבש ומלא לכלבים 3 ק\"ג",
         "ru": "Про План здоровая кожа для собак SENSITIVE SKIN сухой полнорационный корм для собак 3 кг"
       },
-      "description": "<ul><li>מתאים לכלבים הסובלים מסימפטומים הנובעים מרגישות למרכיבי מזון</li><li>מסייע בהפחתת תחושות אי הנוחות בעור הנובעת מרגישות למזון הודות למקור החלבון (יותר מ-90% סלמון) ולרכיבים כמו אבץ, חומצות שומן חיוניות וויטמינים</li><li>מוכח קלינית כתורם בשמירה על עור בריא</li><li>מכיל רמה אופטימלית של אומגה 3 ו-6, העוזרת לשמירה על פרווה מבריקה ומניעת קשקשים</li><li>מסייע בהגנה על בריאות השיניים והחניכיים</li></ul><p></p>",
+      "description": "<ul><li>מתאים לכלבים הסובלים מסימפטומים הנובעים מרגישות למרכיבי מזון</li><li>מסייע בהפחתת תחושות אי הנוחות בעור הנובעת מרגישות למזון הודות למקור החלבון (יותר מ-90% סלמון) ולרכיבים כמו אבץ, חומצות שומן חיוניות וויטמינים</li><li>מוכח קלינית כתורם בשמירה על עור בריא</li><li>מכיל רמה אופטימלית של אומגה 3 ו-6, העוזרת לשמירה על פרווה מבריקה ומניעת קשקשים</li><li>מסייע בהגנה על בריאות השיניים והחניכיים</li></ul>",
       "short_description": "מזון יבש לכלבים בוגרים הסובלים מרגישות בעור או במערכת העיכול",
       "sku": null,
       "brand": "פרו פלאן",
@@ -27,11 +55,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/prv-plan-avr-brya-lklbym-sensitive-skin-mzvn-ybsh-vmla-lklbym-3-kg-v04bwp",
+      "url": "https://gurimbakfar.co.il/product/prv-plan-avr-brya-lklbym-sensitive-skin-mzvn-ybsh-vmla-lklbym-3-kg-3dh3sf",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T18:50:29.964Z"
+      "updated_at": "2026-12-03T19:05:16.019Z"
     },
     {
       "id": "029d029b-009b-4b8f-abe7-e9ced32f36ff",
