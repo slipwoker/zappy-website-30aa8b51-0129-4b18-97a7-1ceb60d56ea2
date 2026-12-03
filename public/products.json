@@ -1,14 +1,14 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-03T21:34:23.381Z",
+  "generated_at": "2026-12-03T21:47:35.374Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
   "count": 259,
   "products": [
     {
       "id": "dfb398af-1826-4b00-a552-d2cb2b312583",
-      "slug": "prv-plan-sensitive-skin-mzvn-ybsh-vmla-lklbym-bvgrym-mgza-bynvny-am-avr-rgysh-slmvn-14-k-zdz7ve",
-      "name": "פרו פלאן SENSITIVE SKIN מזון יבש ומלא לכלבים בוגרים מגזע בינוני עם עור רגיש - סלמון 14 ק",
+      "slug": "prv-plan-sensitive-skin-slmvn-14-kg-lklbym-bvgrym-bynvnyym-k8rw2m",
+      "name": "פרו פלאן SENSITIVE SKIN סלמון 14 ק\"ג לכלבים בוגרים בינוניים עם עור רגיש",
       "name_translations": {
         "en": "Pro Plan SENSITIVE SKIN Complete Dry Food for Adult Medium Breed Dogs with Sensitive Skin - Salmon 14 kg",
         "he": "פרו פלאן SENSITIVE SKIN מזון יבש ומלא לכלבים בוגרים מגזע בינוני עם עור רגיש - סלמון 14 ק",
@@ -27,11 +27,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/prv-plan-sensitive-skin-mzvn-ybsh-vmla-lklbym-bvgrym-mgza-bynvny-am-avr-rgysh-slmvn-14-k-zdz7ve",
+      "url": "https://gurimbakfar.co.il/product/prv-plan-sensitive-skin-slmvn-14-kg-lklbym-bvgrym-bynvnyym-k8rw2m",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:31:17.998Z"
+      "updated_at": "2026-12-03T21:38:58.313Z"
     },
     {
       "id": "3fd80c28-8670-49d3-9132-7f318c560193",
@@ -91,8 +91,8 @@
     },
     {
       "id": "1a64951e-1239-4439-b2e2-57bcbbe40065",
-      "slug": "prv-plan-avr-brya-lklbym-sensitive-skin-mzvn-ybsh-vmla-lklbym-3-kg-nfyia4",
-      "name": "פרו פלאן עור בריא לכלבים SENSITIVE SKIN מזון יבש ומלא לכלבים 3 ק\"ג",
+      "slug": "prv-plan-sensitive-skin-avr-brya-lklbym-3-kg-nfyia4",
+      "name": "פרו פלאן SENSITIVE SKIN עור בריא לכלבים 3 ק\"ג",
       "name_translations": {
         "en": "Pro Plan Healthy Skin for Dogs SENSITIVE SKIN Complete Dry Dog Food 3 kg",
         "he": "פרו פלאן עור בריא לכלבים SENSITIVE SKIN מזון יבש ומלא לכלבים 3 ק\"ג",
@@ -111,11 +111,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/prv-plan-avr-brya-lklbym-sensitive-skin-mzvn-ybsh-vmla-lklbym-3-kg-nfyia4",
+      "url": "https://gurimbakfar.co.il/product/prv-plan-sensitive-skin-avr-brya-lklbym-3-kg-nfyia4",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:31:17.998Z"
+      "updated_at": "2026-12-03T21:38:58.429Z"
     },
     {
       "id": "51511fcc-940f-44c8-9e27-e40953af9b82",
@@ -2206,8 +2206,8 @@
     },
     {
       "id": "7a652b8d-226b-4e45-9ae5-8ddfaad7d7cb",
-      "slug": "mzvn-klbym-bitesy-gvrym-slmvn-12-kg-ubte2c",
-      "name": "מזון כלבים Bitesy גורים סלמון 12 ק\"ג",
+      "slug": "bitesy-gvrym-slmvn-12-kg-bqsan2",
+      "name": "Bitesy גורים סלמון 12 ק\"ג",
       "name_translations": {
         "en": "Bitesy Puppy Dog Food Salmon 12 kg",
         "he": "מזון כלבים Bitesy גורים סלמון 12 ק\"ג",
@@ -2226,16 +2226,16 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/mzvn-klbym-bitesy-gvrym-slmvn-12-kg-ubte2c",
+      "url": "https://gurimbakfar.co.il/product/bitesy-gvrym-slmvn-12-kg-bqsan2",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:31:17.998Z"
+      "updated_at": "2026-12-03T21:38:32.750Z"
     },
     {
       "id": "24b55072-456f-4aa6-9cfc-e6cd5c500ec0",
-      "slug": "mzvn-klbym-bitesy-bvgr-brvvz-avrz-vbtth-12-kg-fkm6qu",
-      "name": "מזון כלבים Bitesy בוגר ברווז אורז ובטטה 12 ק\"ג",
+      "slug": "bitesy-bvgr-brvvz-avrz-vbtth-12-kg-43lhc5",
+      "name": "Bitesy בוגר ברווז אורז ובטטה 12 ק\"ג",
       "name_translations": {
         "en": "Bitesy Adult Dog Food Duck, Rice & Sweet Potato 12 kg",
         "he": "מזון כלבים Bitesy בוגר ברווז אורז ובטטה 12 ק\"ג",
@@ -2254,16 +2254,16 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/mzvn-klbym-bitesy-bvgr-brvvz-avrz-vbtth-12-kg-fkm6qu",
+      "url": "https://gurimbakfar.co.il/product/bitesy-bvgr-brvvz-avrz-vbtth-12-kg-43lhc5",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:31:17.998Z"
+      "updated_at": "2026-12-03T21:38:32.860Z"
     },
     {
       "id": "f969c8d3-5663-4b4f-9fb9-14fce4d5897b",
-      "slug": "sms-pyldsams-field-gvrym-gza-gdvl-13-kg-uw7b7u",
-      "name": "סמס פילד/Sam's Field גורים גזע גדול 13 ק\"ג",
+      "slug": "sms-pyld-sams-field-gvrym-gza-gdvl-13-kg-xqv7tn",
+      "name": "סמס פילד Sam's Field גורים גזע גדול 13 ק\"ג",
       "name_translations": {
         "en": "Sam's Field Large Breed Puppies 13 kg",
         "he": "סמס פילד/Sam's Field גורים גזע גדול 13 ק\"ג",
@@ -2282,16 +2282,16 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/sms-pyldsams-field-gvrym-gza-gdvl-13-kg-uw7b7u",
+      "url": "https://gurimbakfar.co.il/product/sms-pyld-sams-field-gvrym-gza-gdvl-13-kg-xqv7tn",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:31:17.998Z"
+      "updated_at": "2026-12-03T21:38:39.180Z"
     },
     {
       "id": "25de8bdd-f48e-4c8b-920d-77da1fe17ba4",
-      "slug": "sms-pyldsams-field-gvrym-avp-vtpvchy-admh-13-kg-ntbbot",
-      "name": "סמס פילד/Sam's Field גורים  עוף ותפוחי אדמה 13 ק\"ג",
+      "slug": "sms-pyld-sams-field-gvrym-avp-vtpvchy-admh-13-kg-8b9f68",
+      "name": "סמס פילד Sam's Field גורים עוף ותפוחי אדמה 13 ק\"ג",
       "name_translations": {
         "en": "Sam's Field Puppies Chicken and Potatoes 13 kg",
         "he": "סמס פילד/Sam's Field גורים  עוף ותפוחי אדמה 13 ק\"ג",
@@ -2310,11 +2310,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/sms-pyldsams-field-gvrym-avp-vtpvchy-admh-13-kg-ntbbot",
+      "url": "https://gurimbakfar.co.il/product/sms-pyld-sams-field-gvrym-avp-vtpvchy-admh-13-kg-8b9f68",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:31:17.998Z"
+      "updated_at": "2026-12-03T21:38:39.288Z"
     },
     {
       "id": "2708101c-ba80-4c58-a122-b9ed83a8a038",
@@ -2434,8 +2434,8 @@
     },
     {
       "id": "cc4787d4-1ce1-4ffd-9947-a690c102449d",
-      "slug": "sms-pyldsams-field-avvz-hvdv-13-kg-pwlewr",
-      "name": "סמס פילד/Sam's Field אווז הודו 13 ק\"ג",
+      "slug": "sms-pyld-sams-field-avvz-hvdv-13-kg-u4qmsd",
+      "name": "סמס פילד Sam's Field אווז הודו 13 ק\"ג",
       "name_translations": {
         "en": "Sam's Field Goose & Turkey 13 kg",
         "he": "סמס פילד/Sam's Field אווז הודו 13 ק\"ג",
@@ -2454,16 +2454,16 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/sms-pyldsams-field-avvz-hvdv-13-kg-pwlewr",
+      "url": "https://gurimbakfar.co.il/product/sms-pyld-sams-field-avvz-hvdv-13-kg-u4qmsd",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:31:17.998Z"
+      "updated_at": "2026-12-03T21:38:39.394Z"
     },
     {
       "id": "81eacf25-c1ea-4e80-a91c-db05e766dcf1",
-      "slug": "sms-pyldsams-field-bvgrym-gza-ktn-avp-8-kg-fe0ran",
-      "name": "סמס פילד/Sam's Field בוגרים גזע קטן עוף 8 ק\"ג",
+      "slug": "sms-pyld-sams-field-bvgrym-gza-ktn-avp-8-kg-aiy7uq",
+      "name": "סמס פילד Sam's Field בוגרים גזע קטן עוף 8 ק\"ג",
       "name_translations": {
         "en": "Sam's Field Adult Small Breed Chicken 8 kg",
         "he": "סמס פילד/Sam's Field בוגרים גזע קטן עוף 8 ק\"ג",
@@ -2482,16 +2482,16 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/sms-pyldsams-field-bvgrym-gza-ktn-avp-8-kg-fe0ran",
+      "url": "https://gurimbakfar.co.il/product/sms-pyld-sams-field-bvgrym-gza-ktn-avp-8-kg-aiy7uq",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:31:17.998Z"
+      "updated_at": "2026-12-03T21:38:39.499Z"
     },
     {
       "id": "a76d93a7-c6ec-4300-b696-882045f354bf",
-      "slug": "sms-pyldsams-field-bvgr-kbsh-13-kg-16hyv4",
-      "name": "סמס פילד/Sam's Field בוגר כבש 13 ק\"ג",
+      "slug": "sms-pyld-sams-field-bvgr-kbsh-13-kg-e6gp5i",
+      "name": "סמס פילד Sam's Field בוגר כבש 13 ק\"ג",
       "name_translations": {
         "en": "Sam's Field Adult Lamb 13 kg",
         "he": "סמס פילד/Sam's Field בוגר כבש 13 ק\"ג",
@@ -2510,16 +2510,16 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/sms-pyldsams-field-bvgr-kbsh-13-kg-16hyv4",
+      "url": "https://gurimbakfar.co.il/product/sms-pyld-sams-field-bvgr-kbsh-13-kg-e6gp5i",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:31:17.998Z"
+      "updated_at": "2026-12-03T21:38:39.607Z"
     },
     {
       "id": "d8ff859b-8608-4f7e-9c4e-1586b22e04c2",
-      "slug": "sms-pyldsams-field-snyvr-lyyt-13-kg-ruyavy",
-      "name": "סמס פילד/Sam's Field סניור לייט 13 ק\"ג",
+      "slug": "sms-pyld-sams-field-snyvr-lyyt-13-kg-qymrij",
+      "name": "סמס פילד Sam's Field סניור לייט 13 ק\"ג",
       "name_translations": {
         "en": "Sam's Field Senior Light 13 kg",
         "he": "סמס פילד/Sam's Field סניור לייט 13 ק\"ג",
@@ -2538,16 +2538,16 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/sms-pyldsams-field-snyvr-lyyt-13-kg-ruyavy",
+      "url": "https://gurimbakfar.co.il/product/sms-pyld-sams-field-snyvr-lyyt-13-kg-qymrij",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:31:17.998Z"
+      "updated_at": "2026-12-03T21:38:39.713Z"
     },
     {
       "id": "9e7fc6a5-3f27-4d81-86b9-2976fe4fdae5",
-      "slug": "sms-pyldsams-field-slvmvn-vtpvch-admh-13-kg-zujvjg",
-      "name": "סמס פילד/Sam's Field סלומון ותפוח אדמה 13 ק\"ג",
+      "slug": "sms-pyld-sams-field-slvmvn-vtpvch-admh-13-kg-xj56ak",
+      "name": "סמס פילד Sam's Field סלומון ותפוח אדמה 13 ק\"ג",
       "name_translations": {
         "en": "Sam's Field Salmon and Potato 13 kg",
         "he": "סמס פילד/Sam's Field סלומון ותפוח אדמה 13 ק\"ג",
@@ -2566,11 +2566,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/sms-pyldsams-field-slvmvn-vtpvch-admh-13-kg-zujvjg",
+      "url": "https://gurimbakfar.co.il/product/sms-pyld-sams-field-slvmvn-vtpvch-admh-13-kg-xj56ak",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:31:17.998Z"
+      "updated_at": "2026-12-03T21:38:39.817Z"
     },
     {
       "id": "5743891b-d44b-43b9-9c46-6f5c9da99e57",
@@ -3005,8 +3005,8 @@
     },
     {
       "id": "4b347e0c-39c9-4764-a3e0-740537f0684a",
-      "slug": "nature-wild-nyytsr-bvgr-btam-bkr-vdg-12-kg-d7amg8",
-      "name": "NATURE WILD נייצר בוגר בטעם בקר ודג 12 ק”ג",
+      "slug": "nature-wild-nyytsr-bvgr-bkar-vdg-12-kg-b4hv81",
+      "name": "NATURE WILD נייצר בוגר בטעם בקר ודג 12 ק\"ג",
       "name_translations": {
         "en": "NATURE WILD Adult Beef & Fish Flavor 12 kg",
         "he": "NATURE WILD נייצר בוגר בטעם בקר ודג 12 ק”ג",
@@ -3025,11 +3025,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/nature-wild-nyytsr-bvgr-btam-bkr-vdg-12-kg-d7amg8",
+      "url": "https://gurimbakfar.co.il/product/nature-wild-nyytsr-bvgr-bkar-vdg-12-kg-b4hv81",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:31:17.998Z"
+      "updated_at": "2026-12-03T21:38:45.310Z"
     },
     {
       "id": "37f4894e-8004-4732-bfed-5e2ea17c0a65",
@@ -4705,8 +4705,8 @@
     },
     {
       "id": "704cd86f-cdff-43f8-bbf4-e9b978611ac8",
-      "slug": "nature-wild-nyytsr-gvr-btam-brvvz-vhvdv-12-kg-zuvezx",
-      "name": "NATURE WILD נייצר גור בטעם ברווז והודו 12 ק”ג",
+      "slug": "nature-wild-nyytsr-gvr-brvvz-vhvdv-12-kg-m9c4gp",
+      "name": "NATURE WILD נייצר גור בטעם ברווז והודו 12 ק\"ג",
       "name_translations": {
         "en": "NATURE WILD Puppy Duck & Turkey Flavor 12 kg",
         "he": "NATURE WILD נייצר גור בטעם ברווז והודו 12 ק”ג",
@@ -4725,16 +4725,16 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/nature-wild-nyytsr-gvr-btam-brvvz-vhvdv-12-kg-zuvezx",
+      "url": "https://gurimbakfar.co.il/product/nature-wild-nyytsr-gvr-brvvz-vhvdv-12-kg-m9c4gp",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:31:17.998Z"
+      "updated_at": "2026-12-03T21:38:45.416Z"
     },
     {
       "id": "63fd653c-3c98-4c5c-840e-554f417d478e",
-      "slug": "nature-wild-nyytsr-bvgr-btam-brvvz-vdg-12-kg-7cnjon",
-      "name": "NATURE WILD נייצר בוגר בטעם ברווז ודג 12 ק”ג",
+      "slug": "nature-wild-nyytsr-bvgr-brvvz-vdg-12-kg-f5jr56",
+      "name": "NATURE WILD נייצר בוגר בטעם ברווז ודג 12 ק\"ג",
       "name_translations": {
         "en": "NATURE WILD Adult Duck & Fish Flavor 12 kg",
         "he": "NATURE WILD נייצר בוגר בטעם ברווז ודג 12 ק”ג",
@@ -4753,11 +4753,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/nature-wild-nyytsr-bvgr-btam-brvvz-vdg-12-kg-7cnjon",
+      "url": "https://gurimbakfar.co.il/product/nature-wild-nyytsr-bvgr-brvvz-vdg-12-kg-f5jr56",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:31:17.998Z"
+      "updated_at": "2026-12-03T21:38:45.522Z"
     },
     {
       "id": "327168a0-2b6b-46d9-98e6-93c186ebc23d",
@@ -4789,8 +4789,8 @@
     },
     {
       "id": "00dffc6f-01bc-4e51-b369-4cd5461a4f1a",
-      "slug": "nature-nyytsr-slmvn-70-bshr-12-kg-83ywng",
-      "name": "NATURE נייצר סלמון 70% בשר 12 ק”ג",
+      "slug": "nature-wild-nyytsr-slmvn-70-bshr-12-kg-j8v3dw",
+      "name": "NATURE WILD נייצר סלמון 70% בשר 12 ק\"ג",
       "name_translations": {
         "en": "NATURE Salmon 70% Meat 12 kg",
         "he": "NATURE נייצר סלמון 70% בשר 12 ק”ג",
@@ -4809,11 +4809,11 @@
       ],
       "in_stock": false,
       "stock_status": "out_of_stock",
-      "url": "https://gurimbakfar.co.il/product/nature-nyytsr-slmvn-70-bshr-12-kg-83ywng",
+      "url": "https://gurimbakfar.co.il/product/nature-wild-nyytsr-slmvn-70-bshr-12-kg-j8v3dw",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:31:17.998Z"
+      "updated_at": "2026-12-03T21:38:45.629Z"
     },
     {
       "id": "321f3e4a-3d56-43d4-9ee8-8567cf6a4103",
@@ -4841,12 +4841,12 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:31:17.998Z"
+      "updated_at": "2026-12-03T21:38:53.040Z"
     },
     {
       "id": "989835b1-57b1-4701-a9bf-299ed1387a41",
-      "slug": "styspkshyyn-bvgr-gza-gdvl-avp-20-kg-k4gf33",
-      "name": "סטיספקשיין בוגר גזע גדול עוף 20 ק\"ג",
+      "slug": "styspkshn-bvgr-gza-gdvl-avp-20-kg-k4gf33",
+      "name": "סטיספקשן בוגר גזע גדול עוף 20 ק\"ג",
       "name_translations": {
         "en": "Satisfaction Adult Large Breed Chicken 20 kg",
         "he": "סטיספקשיין בוגר גזע גדול עוף 20 ק\"ג",
@@ -4865,11 +4865,11 @@
       ],
       "in_stock": false,
       "stock_status": "out_of_stock",
-      "url": "https://gurimbakfar.co.il/product/styspkshyyn-bvgr-gza-gdvl-avp-20-kg-k4gf33",
+      "url": "https://gurimbakfar.co.il/product/styspkshn-bvgr-gza-gdvl-avp-20-kg-k4gf33",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:31:17.998Z"
+      "updated_at": "2026-12-03T21:38:53.151Z"
     },
     {
       "id": "cfcbe0d8-c030-4741-aa07-6467b384f0c1",
@@ -4897,7 +4897,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:31:17.998Z"
+      "updated_at": "2026-12-03T21:38:53.258Z"
     },
     {
       "id": "5db5f8ee-b761-4340-a8d7-79e4f8150727",
@@ -4925,12 +4925,12 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:31:17.998Z"
+      "updated_at": "2026-12-03T21:38:53.367Z"
     },
     {
       "id": "83370db5-72e3-4764-bbe4-9a0ba4ead358",
       "slug": "styspkshn-lgvrym-mkl-hgzaym-vklbvt-bsvp-hhryvn-vbmhlk-hhnkh-avp-20-kg-fkelgl",
-      "name": "סטיספקשן לגורים מכל הגזעים וכלבות בסוף ההריון ובמהלך ההנקה עוף 20 ק\"ג",
+      "name": "סטיספקשן גורים לכל הגזעים וכלבות בסוף ההריון ובמהלך ההנקה עוף 20 ק\"ג",
       "name_translations": {
         "en": "Satisfaction for Puppies of All Breeds and Bitches at the End of Pregnancy and During Nursing Chicken 20 kg",
         "he": "סטיספקשן לגורים מכל הגזעים וכלבות בסוף ההריון ובמהלך ההנקה עוף 20 ק\"ג",
@@ -4953,7 +4953,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:31:17.998Z"
+      "updated_at": "2026-12-03T21:38:53.480Z"
     },
     {
       "id": "7cbef393-9f02-4398-a517-62c32db78c27",
@@ -5009,7 +5009,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:31:17.998Z"
+      "updated_at": "2026-12-03T21:38:53.589Z"
     },
     {
       "id": "53ecbfd6-f12e-4e51-a495-f473224efbe1",
@@ -5037,7 +5037,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:31:17.998Z"
+      "updated_at": "2026-12-03T21:38:53.701Z"
     },
     {
       "id": "1c0599f9-0ceb-4a0f-ab8d-eeb2f86baca9",
@@ -5065,7 +5065,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:31:17.998Z"
+      "updated_at": "2026-12-03T21:38:53.811Z"
     },
     {
       "id": "f5a21ca2-30b3-4d07-9529-ad8334fc078f",

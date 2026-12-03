@@ -75,8 +75,8 @@ Information about WCAG compliance and accessibility features.
 
 **Total active products: 259** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
 
-### פרו פלאן SENSITIVE SKIN מזון יבש ומלא לכלבים בוגרים מגזע בינוני עם עור רגיש - סלמון 14 ק
-https://gurimbakfar.co.il/product/prv-plan-sensitive-skin-mzvn-ybsh-vmla-lklbym-bvgrym-mgza-bynvny-am-avr-rgysh-slmvn-14-k-zdz7ve
+### פרו פלאן SENSITIVE SKIN סלמון 14 ק"ג לכלבים בוגרים בינוניים עם עור רגיש
+https://gurimbakfar.co.il/product/prv-plan-sensitive-skin-slmvn-14-kg-lklbym-bvgrym-bynvnyym-k8rw2m
 - Price: 299.00 ILS
 - Availability: In stock
 - Category: מזון יבש
@@ -102,8 +102,8 @@ https://gurimbakfar.co.il/product/prv-plan-everyday-nutrition-mzvn-ybsh-vmla-lkl
 - Description: פרו פלאן (Purina Pro Plan) Everyday Nutrition לכלב בוגר מגזע קטן בטעם עוף . מזון יבש ומלא המיועד לכלבים בוגרים (בגילאי 1–9) במשקל של עד 10 ק"ג. המזון מבוסס על נתחי עוף כרכיב ראשון, מותאם לחילוף החומרים המהיר של גזעים קטנים וכולל כופתיות קטנות המותאמות למנשך שלהם.
 - Image: https://gurimbakfar.co.il/assets/product-ai-fit-1796325502648-qfw0hn.webp
 
-### פרו פלאן עור בריא לכלבים SENSITIVE SKIN מזון יבש ומלא לכלבים 3 ק"ג
-https://gurimbakfar.co.il/product/prv-plan-avr-brya-lklbym-sensitive-skin-mzvn-ybsh-vmla-lklbym-3-kg-nfyia4
+### פרו פלאן SENSITIVE SKIN עור בריא לכלבים 3 ק"ג
+https://gurimbakfar.co.il/product/prv-plan-sensitive-skin-avr-brya-lklbym-3-kg-nfyia4
 - Price: 139.00 ILS
 - Availability: In stock
 - Category: מזון יבש
@@ -735,8 +735,8 @@ https://gurimbakfar.co.il/product/brande-mzvn-mla-lklbym-bvgrym-fncnrg
 - Category: מזון יבש
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1783580123121-jxgval.webp
 
-### מזון כלבים Bitesy גורים סלמון 12 ק"ג
-https://gurimbakfar.co.il/product/mzvn-klbym-bitesy-gvrym-slmvn-12-kg-ubte2c
+### Bitesy גורים סלמון 12 ק"ג
+https://gurimbakfar.co.il/product/bitesy-gvrym-slmvn-12-kg-bqsan2
 - Price: 309.00 ILS
 - Availability: In stock
 - Category: מזון יבש
@@ -744,8 +744,8 @@ https://gurimbakfar.co.il/product/mzvn-klbym-bitesy-gvrym-slmvn-12-kg-ubte2c
 - Description: מזון לגורי כלבים בייטסי bitesy חלבון יחיד סלמון, תומך בהתפתחות אופטימלית של הגור מכיל בשר סלמון (34% ) עם אורז לתזונה מאוזנת. אורז ובטטה – פחמימות איכותיות קלות לעיכול, פטרוזיליה ואצות לתזונה עשירה בחומרים מזינים. עם שמן סלמון – מסייע לעור בריא ופרווה מבריקה, טאורין – מסייע לבריאות הלב כולל ויטמינים, מינרלים ונוגדי חמצון חיוניים לחיוניות. גלוקוזמין – מסייע בהתפתחות בריאה של המפרקים תוצרת איטליה.
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1783426203173-esm6je.webp
 
-### מזון כלבים Bitesy בוגר ברווז אורז ובטטה 12 ק"ג
-https://gurimbakfar.co.il/product/mzvn-klbym-bitesy-bvgr-brvvz-avrz-vbtth-12-kg-fkm6qu
+### Bitesy בוגר ברווז אורז ובטטה 12 ק"ג
+https://gurimbakfar.co.il/product/bitesy-bvgr-brvvz-avrz-vbtth-12-kg-43lhc5
 - Price: 309.00 ILS
 - Availability: In stock
 - Category: מזון יבש
@@ -753,8 +753,8 @@ https://gurimbakfar.co.il/product/mzvn-klbym-bitesy-bvgr-brvvz-avrz-vbtth-12-kg-
 - Description: מזון כלבים Bitesy Platinum היפואלרגני על בסיס ברווז, אורז, בטטה וחמוציות לכלבים בוגרים מכיל בשר ברווז כחלבון יחיד (32%) אורז ובטטה – פחמימות איכותיות קלות לעיכול חמוציות ופטרוזליה לתזונה עשירה בחומרים מזינים. עם שמן סלמון – מסייע לעור בריא ופרווה מבריקה כולל ויטמינים, מינרלים ונוגדי חמצון חיוניים לחיוניות. גלוקוזמין – מסייע בהתפתחות בריאה של המפרקים תוצרת איטליה.
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1783425975134-1pgsw9.webp
 
-### סמס פילד/Sam's Field גורים גזע גדול 13 ק"ג
-https://gurimbakfar.co.il/product/sms-pyldsams-field-gvrym-gza-gdvl-13-kg-uw7b7u
+### סמס פילד Sam's Field גורים גזע גדול 13 ק"ג
+https://gurimbakfar.co.il/product/sms-pyld-sams-field-gvrym-gza-gdvl-13-kg-xqv7tn
 - Price: 0.00 ILS
 - Availability: In stock
 - Category: מזון יבש
@@ -762,8 +762,8 @@ https://gurimbakfar.co.il/product/sms-pyldsams-field-gvrym-gza-gdvl-13-kg-uw7b7u
 - Description: מזון לכלבים גורים מגזע גדול עד גיל שנתיים על בסיס עוף טרי ותפוח אדמה. סמס פילד/Sam's Field מזון מופחת דגנים עם 65% בשר עוף טרי, פירות וירקות.
 - Image: https://gurimbakfar.co.il/assets/product-ai-fit-1796333105715-02g2wj.webp
 
-### סמס פילד/Sam's Field גורים  עוף ותפוחי אדמה 13 ק"ג
-https://gurimbakfar.co.il/product/sms-pyldsams-field-gvrym-avp-vtpvchy-admh-13-kg-ntbbot
+### סמס פילד Sam's Field גורים עוף ותפוחי אדמה 13 ק"ג
+https://gurimbakfar.co.il/product/sms-pyld-sams-field-gvrym-avp-vtpvchy-admh-13-kg-8b9f68
 - Price: 299.00 ILS
 - Availability: In stock
 - Category: מזון יבש
@@ -800,8 +800,8 @@ https://gurimbakfar.co.il/product/st-rtmh-vrtsvah-lklb-ktnbynvny-lnm7ii
 - Category: קולרים ורצועות
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1784565969133-h9q9t3.webp
 
-### סמס פילד/Sam's Field אווז הודו 13 ק"ג
-https://gurimbakfar.co.il/product/sms-pyldsams-field-avvz-hvdv-13-kg-pwlewr
+### סמס פילד Sam's Field אווז הודו 13 ק"ג
+https://gurimbakfar.co.il/product/sms-pyld-sams-field-avvz-hvdv-13-kg-u4qmsd
 - Price: 299.00 ILS
 - Availability: In stock
 - Category: מזון יבש
@@ -809,8 +809,8 @@ https://gurimbakfar.co.il/product/sms-pyldsams-field-avvz-hvdv-13-kg-pwlewr
 - Description: מזון Sam's Field אווז והודו 13 ק"ג הוא מזון סופר-פרימיום לכלבים בוגרים מגזע גדול. הפורמולה מכילה 70% בשר (אווז והודו), פירות, וירקות. היא אינה מכילה גלוטן ומועשרת בפרוביוטיקה, גלוקוזאמין וכונדרויטין לשמירה על המפרקים.
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1784490291964-vpsur.webp
 
-### סמס פילד/Sam's Field בוגרים גזע קטן עוף 8 ק"ג
-https://gurimbakfar.co.il/product/sms-pyldsams-field-bvgrym-gza-ktn-avp-8-kg-fe0ran
+### סמס פילד Sam's Field בוגרים גזע קטן עוף 8 ק"ג
+https://gurimbakfar.co.il/product/sms-pyld-sams-field-bvgrym-gza-ktn-avp-8-kg-aiy7uq
 - Price: 200.00 ILS
 - Availability: In stock
 - Category: מזון יבש
@@ -818,8 +818,8 @@ https://gurimbakfar.co.il/product/sms-pyldsams-field-bvgrym-gza-ktn-avp-8-kg-fe0
 - Description: מזון לכלבים בוגרים על בסיס עוף טרי ותפוח אדמה. סמס פילד/Sam's Field מזון מופחת דגנים עם 65% בשר טרי פירות וירקות. מזון לכלבים בוגרים גזע קטן במשקל עד 10 ק"ג על בסיס עוף טרי ותפוח אדמה.
 - Image: https://gurimbakfar.co.il/assets/product-1783425432385-qijy3.webp
 
-### סמס פילד/Sam's Field בוגר כבש 13 ק"ג
-https://gurimbakfar.co.il/product/sms-pyldsams-field-bvgr-kbsh-13-kg-16hyv4
+### סמס פילד Sam's Field בוגר כבש 13 ק"ג
+https://gurimbakfar.co.il/product/sms-pyld-sams-field-bvgr-kbsh-13-kg-e6gp5i
 - Price: 299.00 ILS
 - Availability: In stock
 - Category: מזון יבש
@@ -827,8 +827,8 @@ https://gurimbakfar.co.il/product/sms-pyldsams-field-bvgr-kbsh-13-kg-16hyv4
 - Description: מזון הכלבים סמס פילד (Sam's Field) בוגר על בסיס כבש באריזת 13 ק"ג הוא מזון סופר-פרימיום היפואלרגני, מופחת דגנים (Low-Grain), המתאים לכלבים בוגרים (בפרט מגזעים גדולים וענקיים או כאלו הסובלים מרגישויות עיכול).
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1783425770925-wqg9qlp.webp
 
-### סמס פילד/Sam's Field סניור לייט 13 ק"ג
-https://gurimbakfar.co.il/product/sms-pyldsams-field-snyvr-lyyt-13-kg-ruyavy
+### סמס פילד Sam's Field סניור לייט 13 ק"ג
+https://gurimbakfar.co.il/product/sms-pyld-sams-field-snyvr-lyyt-13-kg-qymrij
 - Price: 299.00 ILS
 - Availability: In stock
 - Category: מזון יבש
@@ -836,8 +836,8 @@ https://gurimbakfar.co.il/product/sms-pyldsams-field-snyvr-lyyt-13-kg-ruyavy
 - Description: מזון סופר פרמיום לכלבים בוגרים ומבוגרים מבית Sam’s Field, היפו אלרגני מופחת דגנים. מתאים לכלבים מבוגרים (סניור) או לכלבים שצריכים לרדת במשקל – מופחת קלוריות ומכיל סיבים העוזרים לתחושת שובע. על בסיס בשר כבש כמקור חלבון איכותי.
 - Image: https://gurimbakfar.co.il/assets/product-1783425541892-e6t9z5.webp
 
-### סמס פילד/Sam's Field סלומון ותפוח אדמה 13 ק"ג
-https://gurimbakfar.co.il/product/sms-pyldsams-field-slvmvn-vtpvch-admh-13-kg-zujvjg
+### סמס פילד Sam's Field סלומון ותפוח אדמה 13 ק"ג
+https://gurimbakfar.co.il/product/sms-pyld-sams-field-slvmvn-vtpvch-admh-13-kg-xj56ak
 - Price: 299.00 ILS
 - Availability: In stock
 - Category: מזון יבש
@@ -968,8 +968,8 @@ https://gurimbakfar.co.il/product/mzvn-klbym-rtvb-aysgrym-arvcht-chzyr-br-lklb-4
 - Description: 410 גרם שימורים, לכלבים בוגרים מכל הגזעים, מהאיכות הגבוהה ביותר של המותג Isegrim Roots על חזיר בר.
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1783413809325-9up29.webp
 
-### NATURE WILD נייצר בוגר בטעם בקר ודג 12 ק”ג
-https://gurimbakfar.co.il/product/nature-wild-nyytsr-bvgr-btam-bkr-vdg-12-kg-d7amg8
+### NATURE WILD נייצר בוגר בטעם בקר ודג 12 ק"ג
+https://gurimbakfar.co.il/product/nature-wild-nyytsr-bvgr-bkar-vdg-12-kg-b4hv81
 - Price: 339.00 ILS
 - Availability: In stock
 - Category: מזון יבש
@@ -1407,8 +1407,8 @@ https://gurimbakfar.co.il/product/myth-lklbym-petsproject-mydh-s-ashvy-mbd-amyd-
 - Category: מיטות ומזרונים
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1783244034698-h07tqj.webp
 
-### NATURE WILD נייצר גור בטעם ברווז והודו 12 ק”ג
-https://gurimbakfar.co.il/product/nature-wild-nyytsr-gvr-btam-brvvz-vhvdv-12-kg-zuvezx
+### NATURE WILD נייצר גור בטעם ברווז והודו 12 ק"ג
+https://gurimbakfar.co.il/product/nature-wild-nyytsr-gvr-brvvz-vhvdv-12-kg-m9c4gp
 - Price: 349.00 ILS
 - Availability: In stock
 - Category: מזון יבש
@@ -1416,8 +1416,8 @@ https://gurimbakfar.co.il/product/nature-wild-nyytsr-gvr-btam-brvvz-vhvdv-12-kg-
 - Description: פורמולה הוליסטית ללא דגנים לגורי כלבים, בשר הודו, עוף, וברווז, הוא מתכון מובחר המספק מזון שלם ומאוזן העשוי מרכיבים טבעיים וטריים באיכות הגבוהה ביותר. 25% בשר הודו טרי | 14% בשר עוף מיובש | 5% בשר ברווז מיובש | 0% דגנים חלבונים באיכות גבוהה מקדמים יצירה ותחזוקה של מסת שריר, המספקים שומנים כמקור לאנרגיה. בשר טעים מאוד עם פרוטאינים בעל ערך ביולוגי גבוה העוזר לשמור על משקל בריא. חלבון בעל רמת נעכלות גבוהה, מספק חומצות אמינו נחוצות. חלבון תזונתי ברמה גבוהה.
 - Image: https://gurimbakfar.co.il/assets/product-1781772447524-lxbm2f.webp
 
-### NATURE WILD נייצר בוגר בטעם ברווז ודג 12 ק”ג
-https://gurimbakfar.co.il/product/nature-wild-nyytsr-bvgr-btam-brvvz-vdg-12-kg-7cnjon
+### NATURE WILD נייצר בוגר בטעם ברווז ודג 12 ק"ג
+https://gurimbakfar.co.il/product/nature-wild-nyytsr-bvgr-brvvz-vdg-12-kg-f5jr56
 - Price: 339.00 ILS
 - Availability: In stock
 - Category: מזון יבש
@@ -1432,8 +1432,8 @@ https://gurimbakfar.co.il/product/myth-plapy-lklbym-vchtvlym-knl-slkt-dgm-lvlh-s
 - Category: מיטות ומזרונים
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1783244174011-slaffg.webp
 
-### NATURE נייצר סלמון 70% בשר 12 ק”ג
-https://gurimbakfar.co.il/product/nature-nyytsr-slmvn-70-bshr-12-kg-83ywng
+### NATURE WILD נייצר סלמון 70% בשר 12 ק"ג
+https://gurimbakfar.co.il/product/nature-wild-nyytsr-slmvn-70-bshr-12-kg-j8v3dw
 - Price: 339.00 ILS
 - Availability: Out of stock
 - Category: מזון יבש
@@ -1449,8 +1449,8 @@ https://gurimbakfar.co.il/product/styspkshn-kbsh-m25jv8
 - Description: פורמולת Satisfaction Pro Kennel התזונה המושלמת לכלבים בוגרים עם פעילות רגילה עד ממוצעת, פורמולה זו נבחרה בקפידה כדי לספק תזונה בריאה ותזונה מאוזנת לאורך חיי כלבי הבית, כלבי התצוגה וכלבי העבודה.
 - Image: https://gurimbakfar.co.il/assets/product-1783492933423-ev14n6.webp
 
-### סטיספקשיין בוגר גזע גדול עוף 20 ק"ג
-https://gurimbakfar.co.il/product/styspkshyyn-bvgr-gza-gdvl-avp-20-kg-k4gf33
+### סטיספקשן בוגר גזע גדול עוף 20 ק"ג
+https://gurimbakfar.co.il/product/styspkshn-bvgr-gza-gdvl-avp-20-kg-k4gf33
 - Price: 369.00 ILS
 - Availability: Out of stock
 - Category: מזון יבש
@@ -1473,7 +1473,7 @@ https://gurimbakfar.co.il/product/styspkshn-bvgr-gza-ktn-avp-3-kg-sn27d1
 - Description: נוסחה מיוחדת מאת סטיספקשן לכלבים בוגרים של גזעים קטנים. כלבים מגזעים קטנים חיים זמן רב יותר, חשוב להקפיד במיוחד על האוכל שלהם לאורך חייהם, ולספק להם את האנרגיה הדרושה לאופי הטבעי והמאוד פעיל שלהם ולמנוע השמנת יתר אפשרית. הכופתיות לעיסה קטנות יותר ואידיאליות עבור הלסתות והפה של גזעים קטנים. אורז ובשר עוף עשיר וטרי מספק תזונה בריאה, מזינה, ומאוזנת המסייעת לשמור על השרירים והעצמות של הכלב במצב מושלם. ללא רכיבים מהונדסים גנטית GMO FREE.
 - Image: https://gurimbakfar.co.il/assets/product-1781514303749-2galm3.webp
 
-### סטיספקשן לגורים מכל הגזעים וכלבות בסוף ההריון ובמהלך ההנקה עוף 20 ק"ג
+### סטיספקשן גורים לכל הגזעים וכלבות בסוף ההריון ובמהלך ההנקה עוף 20 ק"ג
 https://gurimbakfar.co.il/product/styspkshn-lgvrym-mkl-hgzaym-vklbvt-bsvp-hhryvn-vbmhlk-hhnkh-avp-20-kg-fkelgl
 - Price: 379.00 ILS
 - Availability: Out of stock

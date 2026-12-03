@@ -7605,8 +7605,8 @@ Description: מדיניות המשלוחים שלנו - זמני אספקה, ע�
 
 ## Product Catalog
 
-### פרו פלאן SENSITIVE SKIN מזון יבש ומלא לכלבים בוגרים מגזע בינוני עם עור רגיש - סלמון 14 ק
-URL: https://gurimbakfar.co.il/product/prv-plan-sensitive-skin-mzvn-ybsh-vmla-lklbym-bvgrym-mgza-bynvny-am-avr-rgysh-slmvn-14-k-zdz7ve
+### פרו פלאן SENSITIVE SKIN סלמון 14 ק"ג לכלבים בוגרים בינוניים עם עור רגיש
+URL: https://gurimbakfar.co.il/product/prv-plan-sensitive-skin-slmvn-14-kg-lklbym-bvgrym-bynvnyym-k8rw2m
 Price: 299.00 ILS
 Availability: In stock
 Brand: פרו פלאן
@@ -7635,8 +7635,8 @@ Brand: פרו פלאן
 
 ---
 
-### פרו פלאן עור בריא לכלבים SENSITIVE SKIN מזון יבש ומלא לכלבים 3 ק"ג
-URL: https://gurimbakfar.co.il/product/prv-plan-avr-brya-lklbym-sensitive-skin-mzvn-ybsh-vmla-lklbym-3-kg-nfyia4
+### פרו פלאן SENSITIVE SKIN עור בריא לכלבים 3 ק"ג
+URL: https://gurimbakfar.co.il/product/prv-plan-sensitive-skin-avr-brya-lklbym-3-kg-nfyia4
 Price: 139.00 ILS
 Availability: In stock
 Brand: פרו פלאן
@@ -8301,8 +8301,8 @@ Availability: In stock
 
 ---
 
-### מזון כלבים Bitesy גורים סלמון 12 ק"ג
-URL: https://gurimbakfar.co.il/product/mzvn-klbym-bitesy-gvrym-slmvn-12-kg-ubte2c
+### Bitesy גורים סלמון 12 ק"ג
+URL: https://gurimbakfar.co.il/product/bitesy-gvrym-slmvn-12-kg-bqsan2
 Price: 309.00 ILS
 Availability: In stock
 Brand: Bitesy
@@ -8311,8 +8311,8 @@ Brand: Bitesy
 
 ---
 
-### מזון כלבים Bitesy בוגר ברווז אורז ובטטה 12 ק"ג
-URL: https://gurimbakfar.co.il/product/mzvn-klbym-bitesy-bvgr-brvvz-avrz-vbtth-12-kg-fkm6qu
+### Bitesy בוגר ברווז אורז ובטטה 12 ק"ג
+URL: https://gurimbakfar.co.il/product/bitesy-bvgr-brvvz-avrz-vbtth-12-kg-43lhc5
 Price: 309.00 ILS
 Availability: In stock
 Brand: Bitesy
@@ -8321,16 +8321,16 @@ Brand: Bitesy
 
 ---
 
-### סמס פילד/Sam's Field גורים גזע גדול 13 ק"ג
-URL: https://gurimbakfar.co.il/product/sms-pyldsams-field-gvrym-gza-gdvl-13-kg-uw7b7u
+### סמס פילד Sam's Field גורים גזע גדול 13 ק"ג
+URL: https://gurimbakfar.co.il/product/sms-pyld-sams-field-gvrym-gza-gdvl-13-kg-xqv7tn
 Price: 0.00 ILS
 Availability: In stock
 Brand: סמס פילד
 
 ---
 
-### סמס פילד/Sam's Field גורים  עוף ותפוחי אדמה 13 ק"ג
-URL: https://gurimbakfar.co.il/product/sms-pyldsams-field-gvrym-avp-vtpvchy-admh-13-kg-ntbbot
+### סמס פילד Sam's Field גורים עוף ותפוחי אדמה 13 ק"ג
+URL: https://gurimbakfar.co.il/product/sms-pyld-sams-field-gvrym-avp-vtpvchy-admh-13-kg-8b9f68
 Price: 299.00 ILS
 Availability: In stock
 Brand: סמס פילד
@@ -8368,8 +8368,8 @@ Availability: In stock
 
 ---
 
-### סמס פילד/Sam's Field אווז הודו 13 ק"ג
-URL: https://gurimbakfar.co.il/product/sms-pyldsams-field-avvz-hvdv-13-kg-pwlewr
+### סמס פילד Sam's Field אווז הודו 13 ק"ג
+URL: https://gurimbakfar.co.il/product/sms-pyld-sams-field-avvz-hvdv-13-kg-u4qmsd
 Price: 299.00 ILS
 Availability: In stock
 Brand: סמס פילד
@@ -8378,8 +8378,8 @@ Brand: סמס פילד
 
 ---
 
-### סמס פילד/Sam's Field בוגרים גזע קטן עוף 8 ק"ג
-URL: https://gurimbakfar.co.il/product/sms-pyldsams-field-bvgrym-gza-ktn-avp-8-kg-fe0ran
+### סמס פילד Sam's Field בוגרים גזע קטן עוף 8 ק"ג
+URL: https://gurimbakfar.co.il/product/sms-pyld-sams-field-bvgrym-gza-ktn-avp-8-kg-aiy7uq
 Price: 200.00 ILS
 Availability: In stock
 Brand: סמס פילד
@@ -8388,8 +8388,8 @@ Brand: סמס פילד
 
 ---
 
-### סמס פילד/Sam's Field בוגר כבש 13 ק"ג
-URL: https://gurimbakfar.co.il/product/sms-pyldsams-field-bvgr-kbsh-13-kg-16hyv4
+### סמס פילד Sam's Field בוגר כבש 13 ק"ג
+URL: https://gurimbakfar.co.il/product/sms-pyld-sams-field-bvgr-kbsh-13-kg-e6gp5i
 Price: 299.00 ILS
 Availability: In stock
 Brand: סמס פילד
@@ -8398,8 +8398,8 @@ Brand: סמס פילד
 
 ---
 
-### סמס פילד/Sam's Field סניור לייט 13 ק"ג
-URL: https://gurimbakfar.co.il/product/sms-pyldsams-field-snyvr-lyyt-13-kg-ruyavy
+### סמס פילד Sam's Field סניור לייט 13 ק"ג
+URL: https://gurimbakfar.co.il/product/sms-pyld-sams-field-snyvr-lyyt-13-kg-qymrij
 Price: 299.00 ILS
 Availability: In stock
 Brand: סמס פילד
@@ -8408,8 +8408,8 @@ Brand: סמס פילד
 
 ---
 
-### סמס פילד/Sam's Field סלומון ותפוח אדמה 13 ק"ג
-URL: https://gurimbakfar.co.il/product/sms-pyldsams-field-slvmvn-vtpvch-admh-13-kg-zujvjg
+### סמס פילד Sam's Field סלומון ותפוח אדמה 13 ק"ג
+URL: https://gurimbakfar.co.il/product/sms-pyld-sams-field-slvmvn-vtpvch-admh-13-kg-xj56ak
 Price: 299.00 ILS
 Availability: In stock
 Brand: סמס פילד
@@ -8549,8 +8549,8 @@ Isegrim Roots מספקת את התזונה המקורית של האב הקדמו
 
 ---
 
-### NATURE WILD נייצר בוגר בטעם בקר ודג 12 ק”ג
-URL: https://gurimbakfar.co.il/product/nature-wild-nyytsr-bvgr-btam-bkr-vdg-12-kg-d7amg8
+### NATURE WILD נייצר בוגר בטעם בקר ודג 12 ק"ג
+URL: https://gurimbakfar.co.il/product/nature-wild-nyytsr-bvgr-bkar-vdg-12-kg-b4hv81
 Price: 339.00 ILS
 Availability: In stock
 Brand: nature
@@ -9006,16 +9006,16 @@ Availability: In stock
 
 ---
 
-### NATURE WILD נייצר גור בטעם ברווז והודו 12 ק”ג
-URL: https://gurimbakfar.co.il/product/nature-wild-nyytsr-gvr-btam-brvvz-vhvdv-12-kg-zuvezx
+### NATURE WILD נייצר גור בטעם ברווז והודו 12 ק"ג
+URL: https://gurimbakfar.co.il/product/nature-wild-nyytsr-gvr-brvvz-vhvdv-12-kg-m9c4gp
 Price: 349.00 ILS
 Availability: In stock
 Brand: nature
 
 ---
 
-### NATURE WILD נייצר בוגר בטעם ברווז ודג 12 ק”ג
-URL: https://gurimbakfar.co.il/product/nature-wild-nyytsr-bvgr-btam-brvvz-vdg-12-kg-7cnjon
+### NATURE WILD נייצר בוגר בטעם ברווז ודג 12 ק"ג
+URL: https://gurimbakfar.co.il/product/nature-wild-nyytsr-bvgr-brvvz-vdg-12-kg-f5jr56
 Price: 339.00 ILS
 Availability: In stock
 Brand: nature
@@ -9031,8 +9031,8 @@ Availability: In stock
 
 ---
 
-### NATURE נייצר סלמון 70% בשר 12 ק”ג
-URL: https://gurimbakfar.co.il/product/nature-nyytsr-slmvn-70-bshr-12-kg-83ywng
+### NATURE WILD נייצר סלמון 70% בשר 12 ק"ג
+URL: https://gurimbakfar.co.il/product/nature-wild-nyytsr-slmvn-70-bshr-12-kg-j8v3dw
 Price: 339.00 ILS
 Availability: Out of stock
 Brand: nature
@@ -9050,8 +9050,8 @@ Availability: Out of stock
 
 ---
 
-### סטיספקשיין בוגר גזע גדול עוף 20 ק"ג
-URL: https://gurimbakfar.co.il/product/styspkshyyn-bvgr-gza-gdvl-avp-20-kg-k4gf33
+### סטיספקשן בוגר גזע גדול עוף 20 ק"ג
+URL: https://gurimbakfar.co.il/product/styspkshn-bvgr-gza-gdvl-avp-20-kg-k4gf33
 Price: 369.00 ILS
 Availability: Out of stock
 
@@ -9077,7 +9077,7 @@ Availability: Out of stock
 
 ---
 
-### סטיספקשן לגורים מכל הגזעים וכלבות בסוף ההריון ובמהלך ההנקה עוף 20 ק"ג
+### סטיספקשן גורים לכל הגזעים וכלבות בסוף ההריון ובמהלך ההנקה עוף 20 ק"ג
 URL: https://gurimbakfar.co.il/product/styspkshn-lgvrym-mkl-hgzaym-vklbvt-bsvp-hhryvn-vbmhlk-hhnkh-avp-20-kg-fkelgl
 Price: 379.00 ILS
 Availability: Out of stock
