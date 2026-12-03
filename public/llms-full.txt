@@ -7543,6 +7543,14 @@ Brand: פרו פלאן
 
 ---
 
+### Brande מזון מלא לכלבים בוגרים - 12 ק"ג
+URL: https://gurimbakfar.co.il/product/brande-mzvn-mla-lklbym-bvgrym-12-kg-8ifmbm
+Price: 150.00 ILS
+Availability: In stock
+Brand: Brande
+
+---
+
 ### בולי סטיק אריזת חיסכון 250 גרם
 URL: https://gurimbakfar.co.il/product/bvly-styk-aryzt-chyskvn-250-grm-7grc4a
 Price: 130.00 ILS
@@ -7668,11 +7676,11 @@ Availability: In stock
 
 ---
 
-### Brande מזון מלא לכלבים בוגרים - 12 ק"ג
-URL: https://gurimbakfar.co.il/product/brande-mzvn-mla-lklbym-bvgrym-12-kg-8ifmbm
-Price: 150.00 ILS
+### בוש אדולט עוף ודוחן
+URL: https://gurimbakfar.co.il/product/bvsh-advlt-avp-vdvchn-yfx26s
+Price: 100.00 ILS
 Availability: In stock
-Brand: Brande
+Brand: bosch
 
 ---
 
@@ -7747,19 +7755,21 @@ Brand: wiggle
 
 ---
 
-### בוש אדולט עוף ודוחן
-URL: https://gurimbakfar.co.il/product/bvsh-advlt-avp-vdvchn-yfx26s
+### בוש אדולט כבש ואורז
+URL: https://gurimbakfar.co.il/product/bvsh-advlt-kbsh-vavrz-9vakkx
 Price: 100.00 ILS
 Availability: In stock
 Brand: bosch
 
 ---
 
-### בוש אדולט כבש ואורז
-URL: https://gurimbakfar.co.il/product/bvsh-advlt-kbsh-vavrz-9vakkx
-Price: 100.00 ILS
+### בוש מיני ג'וניור עוף
+URL: https://gurimbakfar.co.il/product/bvsh-myny-gvnyvr-avp-aufble
+Price: 40.00 ILS
 Availability: In stock
 Brand: bosch
+
+רכיבים: &nbsp; עוף טרי (25%), תירס, קמח בשר עוף, אורז, דוחן, שומן בעלי חיים, עיסת סלק (ללא סוכר), חלבון hydrolysed, קמח דגים, פשתים, גרגרים (יבשים), קמח בשר, אפונה, שמרים (מיובש, 0.1 % mannan oligosaccharides, 0.06% β-glucans), שמן דגים, קולוסטרום (0,3%), נתרן כלורי, תמצית שבלול ירוק (0,1%), עולש (מיובש), אשלגן כלורי. ערכים תזונתיים: חלבון 26%, שומן 17%, סיבים גולמיים 2.5%, אפר גולמי 6%, סידן 1.2%, זרחן 0.90%.
 
 ---
 
@@ -7864,16 +7874,6 @@ Brand: PRODUCT PELEG
 
 ---
 
-### בוש מיני ג'וניור עוף
-URL: https://gurimbakfar.co.il/product/bvsh-myny-gvnyvr-avp-aufble
-Price: 40.00 ILS
-Availability: In stock
-Brand: bosch
-
-רכיבים: &nbsp; עוף טרי (25%), תירס, קמח בשר עוף, אורז, דוחן, שומן בעלי חיים, עיסת סלק (ללא סוכר), חלבון hydrolysed, קמח דגים, פשתים, גרגרים (יבשים), קמח בשר, אפונה, שמרים (מיובש, 0.1 % mannan oligosaccharides, 0.06% β-glucans), שמן דגים, קולוסטרום (0,3%), נתרן כלורי, תמצית שבלול ירוק (0,1%), עולש (מיובש), אשלגן כלורי. ערכים תזונתיים: חלבון 26%, שומן 17%, סיבים גולמיים 2.5%, אפר גולמי 6%, סידן 1.2%, זרחן 0.90%.
-
----
-
 ### בוש ג'וניור כבש ואורז לגורי כלבים מגזע בינוני
 URL: https://gurimbakfar.co.il/product/bvsh-gvnyvr-kbsh-vavrz-lgvry-klbym-mgza-bynvny-johl9p
 Price: 40.00 ILS
@@ -7901,6 +7901,16 @@ Availability: In stock
 Brand: טריפל קראון
 
 מרכיבים ‏דגנים (6% אורז), בשר ומוצרי לוואי מהחי (8% עופות, 6% כבש), שמנים ושומנים (10% שומן עופות), תוצרי לוואי ממקור צמחי, תוצרי לוואי של דגים ודגים, חומרים מינרליים, פירות (תפוח 1000 מ"ג/ק"ג ואוכמניות 1000 מ"ג/ק"ג) 500 מ"ג/ק"ג. רכיבים תזונתיים: ‏חלבון גולמי: 27% – שמנים גולמיים ושומנים: 15% – סיבים גולמיים: 2% – חומר לא אורגני: 8% – לחות 10% – סידן – 2% – זרחן 1.30%.
+
+---
+
+### טריפל קראון לכלב פעיל 14 ק"ג
+URL: https://gurimbakfar.co.il/product/trypl-kravn-lklb-payl-14-kg-8xaozn
+Price: 259.00 ILS
+Availability: In stock
+Brand: טריפל קראון
+
+רכיבים: חלבון מהחי מיובש (30% עוף). תירס 20%. שמן ציפורים 12%. עוף מוכן טרי 10%. אורז סובין. אורז 5%. בקושי. חיטה. כבד עופות שעבר הידרוליזה. אפונה. חלבון דגים מיובש. שמן דגים 1%. חומרים מינרלים. תפוח 1,000 מ"ג/ק"ג. אוכמניות 1,000 מ"ג/ק"ג. שמרים (500 מ"ג/ק"ג). יוקה שידיגרה. גלוקוזאמין. כונדרויטין. ערכים תזונתיים: חלבון גולמי: 32% שומן גולמי: 19% חומצות שומן אומגה 3: 0.4% חומצות שומן אומגה 6: 3.75% סיבים גולמיים: 2% אפר גולמי: 8.5% סידן: 2% זרחן: 1.4%
 
 ---
 
@@ -8162,16 +8172,6 @@ Availability: In stock
 
 ---
 
-### טריפל קראון לכלב פעיל 14 ק"ג
-URL: https://gurimbakfar.co.il/product/trypl-kravn-lklb-payl-14-kg-8xaozn
-Price: 259.00 ILS
-Availability: In stock
-Brand: טריפל קראון
-
-רכיבים: חלבון מהחי מיובש (30% עוף). תירס 20%. שמן ציפורים 12%. עוף מוכן טרי 10%. אורז סובין. אורז 5%. בקושי. חיטה. כבד עופות שעבר הידרוליזה. אפונה. חלבון דגים מיובש. שמן דגים 1%. חומרים מינרלים. תפוח 1,000 מ"ג/ק"ג. אוכמניות 1,000 מ"ג/ק"ג. שמרים (500 מ"ג/ק"ג). יוקה שידיגרה. גלוקוזאמין. כונדרויטין. ערכים תזונתיים: חלבון גולמי: 32% שומן גולמי: 19% חומצות שומן אומגה 3: 0.4% חומצות שומן אומגה 6: 3.75% סיבים גולמיים: 2% אפר גולמי: 8.5% סידן: 2% זרחן: 1.4%
-
----
-
 ### טריפל קראון סלמון היפואלרגני 14 ק"ג
 URL: https://gurimbakfar.co.il/product/trypl-kravn-slmvn-hypvalrgny-14-kg-tkhlkd
 Price: 299.00 ILS
@@ -8216,6 +8216,14 @@ Availability: In stock
 Brand: Bitesy
 
 רכיבים : ברווז מיובש (32%), אורז (18%), בטטה מיובשת (16%), שומן הודו (12%), אפונה מיובשת, עיסת סלק מיובשת (5%), חלבון אפונה, רוטב ירקות (2%), שמן סלמון (1%), שמרים (1%) מינרלים, פרה-ביוטיקה משורש עולש (0.034%), פרה-ביוטיקה (MOS) (0.025%), גלוקוזמין (0.012%), MSM (תוסף תזונה) (0.011%), כונדרויטין (0.01%), שורש מניהוט (יוקה), חמוציות (0.005%), אצות, כורכום, עגבניה, פטרוזיליה. ערכים תזונתיים : חלבון גולמי: 29%, סיבים תזונתיים גולמיים: 2.5%, שומן גולמי: 18%, אפר גולמי: 8.5%, סידן: 1.7%, זרחן: 1.2%, אומגה 3: 0.3%, אומגה 6: 2.7%, לחות: 7.5%, חלבון ממרכיבים מן החי: 76%, סה"כ מרכיבים מן החי: 45%, קק"ל/100 גרם: 394.
+
+---
+
+### סמס פילד/Sam's Field גורים גזע גדול עוף 13 ק"ג
+URL: https://gurimbakfar.co.il/product/sms-pyldsams-field-gvrym-gza-gdvl-avp-13-kg-3k6asr
+Price: 299.00 ILS
+Availability: In stock
+Brand: סמס פילד
 
 ---
 

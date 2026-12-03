@@ -1,9 +1,9 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-03T20:46:18.691Z",
+  "generated_at": "2026-12-03T21:05:59.913Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
-  "count": 257,
+  "count": 258,
   "products": [
     {
       "id": "dfb398af-1826-4b00-a552-d2cb2b312583",
@@ -31,7 +31,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T20:43:55.475Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "3fd80c28-8670-49d3-9132-7f318c560193",
@@ -59,7 +59,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T20:38:00.665Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "75b88961-eaf9-447c-b353-f18cd0c12941",
@@ -87,7 +87,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T20:24:55.414Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "1a64951e-1239-4439-b2e2-57bcbbe40065",
@@ -115,7 +115,35 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T20:25:17.583Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
+    },
+    {
+      "id": "51511fcc-940f-44c8-9e27-e40953af9b82",
+      "slug": "brande-mzvn-mla-lklbym-bvgrym-12-kg-8ifmbm",
+      "name": "Brande מזון מלא לכלבים בוגרים - 12 ק\"ג",
+      "name_translations": {
+        "en": "Brande Complete Food for Adult Dogs - 12 kg",
+        "he": "Brande מזון מלא לכלבים בוגרים - 12 ק\"ג",
+        "ru": "Brande полнорационный корм для взрослых собак - 12 кг"
+      },
+      "description": "",
+      "short_description": null,
+      "sku": null,
+      "brand": "Brande",
+      "price": 150,
+      "base_price": 150,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://gurimbakfar.co.il/assets/product-ai-fit-1789033608171-c5936x.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/brande-mzvn-mla-lklbym-bvgrym-12-kg-8ifmbm",
+      "categories": [
+        "מזון יבש"
+      ],
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "029d029b-009b-4b8f-abe7-e9ced32f36ff",
@@ -548,32 +576,32 @@
       "updated_at": "2026-10-11T17:30:03.772Z"
     },
     {
-      "id": "51511fcc-940f-44c8-9e27-e40953af9b82",
-      "slug": "brande-mzvn-mla-lklbym-bvgrym-12-kg-8ifmbm",
-      "name": "Brande מזון מלא לכלבים בוגרים - 12 ק\"ג",
+      "id": "295d41fb-4423-4157-ba57-a1dcc699be1e",
+      "slug": "bvsh-advlt-avp-vdvchn-yfx26s",
+      "name": "בוש אדולט עוף ודוחן",
       "name_translations": {
-        "en": "Brande Complete Food for Adult Dogs - 12 kg",
-        "he": "Brande מזון מלא לכלבים בוגרים - 12 ק\"ג",
-        "ru": "Brande полнорационный корм для взрослых собак - 12 кг"
+        "en": "Bosch Adult Chicken and Millet",
+        "he": "בוש אדולט עוף ודוחן",
+        "ru": "Bosch Adult курица и просо"
       },
       "description": "",
-      "short_description": null,
+      "short_description": "מזון לכלבים בוש אדולט עוף ודוחן (Bosch Adult) הוא אוכל יבש איכותי לכלבים בוגרים מגיל 12 חודשים ומעלה, המכיל 30% בשר עוף טרי ו-17.5% דוחן, ומיוצר ללא חיטה כדי להתאים לכלבים בעלי רגישויות תזונתיות.",
       "sku": null,
-      "brand": "Brande",
-      "price": 150,
-      "base_price": 150,
+      "brand": "bosch",
+      "price": 100,
+      "base_price": 100,
       "sale_price": null,
       "currency": "ILS",
       "images": [
-        "https://gurimbakfar.co.il/assets/product-ai-fit-1789033608171-c5936x.webp"
+        "https://gurimbakfar.co.il/assets/product-1785096718383-b1s9d.webp"
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/brande-mzvn-mla-lklbym-bvgrym-12-kg-8ifmbm",
+      "url": "https://gurimbakfar.co.il/product/bvsh-advlt-avp-vdvchn-yfx26s",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-09-10T09:49:55.623Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "457b2e2c-ab40-400b-ba69-caf8f95d1544",
@@ -826,34 +854,6 @@
       "updated_at": "2026-11-29T21:14:06.946Z"
     },
     {
-      "id": "295d41fb-4423-4157-ba57-a1dcc699be1e",
-      "slug": "bvsh-advlt-avp-vdvchn-yfx26s",
-      "name": "בוש אדולט עוף ודוחן",
-      "name_translations": {
-        "en": "Bosch Adult Chicken and Millet",
-        "he": "בוש אדולט עוף ודוחן",
-        "ru": "Bosch Adult курица и просо"
-      },
-      "description": "",
-      "short_description": "מזון לכלבים בוש אדולט עוף ודוחן (Bosch Adult) הוא אוכל יבש איכותי לכלבים בוגרים מגיל 12 חודשים ומעלה, המכיל 30% בשר עוף טרי ו-17.5% דוחן, ומיוצר ללא חיטה כדי להתאים לכלבים בעלי רגישויות תזונתיות.",
-      "sku": null,
-      "brand": "bosch",
-      "price": 100,
-      "base_price": 100,
-      "sale_price": null,
-      "currency": "ILS",
-      "images": [
-        "https://gurimbakfar.co.il/assets/product-1785096718383-b1s9d.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/bvsh-advlt-avp-vdvchn-yfx26s",
-      "categories": [
-        "מזון יבש"
-      ],
-      "updated_at": "2026-07-27T12:53:57.166Z"
-    },
-    {
       "id": "31eacbc5-97dc-4d36-b4c9-c4746e60b261",
       "slug": "bvsh-advlt-kbsh-vavrz-9vakkx",
       "name": "בוש אדולט כבש ואורז",
@@ -879,7 +879,35 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-07-27T12:53:57.166Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
+    },
+    {
+      "id": "06a8a4d7-6c8f-403c-8f78-183989a091ec",
+      "slug": "bvsh-myny-gvnyvr-avp-aufble",
+      "name": "בוש מיני ג'וניור עוף",
+      "name_translations": {
+        "en": "Bosch Mini Junior Chicken",
+        "he": "בוש מיני ג'וניור עוף",
+        "ru": "Bosch Mini Junior Курица"
+      },
+      "description": "<p><strong>רכיבים:</strong>&nbsp;</p><p>עוף טרי (25%), תירס, קמח בשר עוף, אורז, דוחן, שומן בעלי חיים, עיסת סלק (ללא סוכר), חלבון hydrolysed, קמח דגים, פשתים, גרגרים (יבשים), קמח בשר, אפונה, שמרים (מיובש, 0.1 % mannan oligosaccharides, 0.06% β-glucans), שמן דגים, קולוסטרום (0,3%), נתרן כלורי, תמצית שבלול ירוק (0,1%), עולש (מיובש), אשלגן כלורי.</p><p><strong>ערכים תזונתיים:</strong></p><p>חלבון 26%, שומן 17%, סיבים גולמיים 2.5%, אפר גולמי 6%, סידן 1.2%, זרחן 0.90%.</p>",
+      "short_description": "מזון בוש מיני ג'וניור עוף (Bosch Mini Junior) הוא אוכל יבש פרימיום לגורי כלבים מגזע קטן המיועד מגיל גמילה ועד גיל שנה (משקל בוגר עד 15 ק\"ג). הוא מתבסס על עוף טרי ומכיל גלוקוזאמין לשמירה על המפרקים.",
+      "sku": null,
+      "brand": "bosch",
+      "price": 40,
+      "base_price": 40,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://gurimbakfar.co.il/assets/product-1784842519708-r0bjz9.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/bvsh-myny-gvnyvr-avp-aufble",
+      "categories": [
+        "מזון יבש"
+      ],
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "da3ab1c6-e986-4de3-a584-da857177245f",
@@ -1167,34 +1195,6 @@
       "updated_at": "2026-10-28T10:21:01.962Z"
     },
     {
-      "id": "06a8a4d7-6c8f-403c-8f78-183989a091ec",
-      "slug": "bvsh-myny-gvnyvr-avp-aufble",
-      "name": "בוש מיני ג'וניור עוף",
-      "name_translations": {
-        "en": "Bosch Mini Junior Chicken",
-        "he": "בוש מיני ג'וניור עוף",
-        "ru": "Bosch Mini Junior Курица"
-      },
-      "description": "<p><strong>רכיבים:</strong>&nbsp;</p><p>עוף טרי (25%), תירס, קמח בשר עוף, אורז, דוחן, שומן בעלי חיים, עיסת סלק (ללא סוכר), חלבון hydrolysed, קמח דגים, פשתים, גרגרים (יבשים), קמח בשר, אפונה, שמרים (מיובש, 0.1 % mannan oligosaccharides, 0.06% β-glucans), שמן דגים, קולוסטרום (0,3%), נתרן כלורי, תמצית שבלול ירוק (0,1%), עולש (מיובש), אשלגן כלורי.</p><p><strong>ערכים תזונתיים:</strong></p><p>חלבון 26%, שומן 17%, סיבים גולמיים 2.5%, אפר גולמי 6%, סידן 1.2%, זרחן 0.90%.</p>",
-      "short_description": "מזון בוש מיני ג'וניור עוף (Bosch Mini Junior) הוא אוכל יבש פרימיום לגורי כלבים מגזע קטן המיועד מגיל גמילה ועד גיל שנה (משקל בוגר עד 15 ק\"ג). הוא מתבסס על עוף טרי ומכיל גלוקוזאמין לשמירה על המפרקים.",
-      "sku": null,
-      "brand": "bosch",
-      "price": 40,
-      "base_price": 40,
-      "sale_price": null,
-      "currency": "ILS",
-      "images": [
-        "https://gurimbakfar.co.il/assets/product-1784842519708-r0bjz9.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/bvsh-myny-gvnyvr-avp-aufble",
-      "categories": [
-        "מזון יבש"
-      ],
-      "updated_at": "2026-07-27T12:53:57.166Z"
-    },
-    {
       "id": "f7af80bf-b4a4-41e3-b77c-7ebde5f94101",
       "slug": "bvsh-gvnyvr-kbsh-vavrz-lgvry-klbym-mgza-bynvny-johl9p",
       "name": "בוש ג'וניור כבש ואורז לגורי כלבים מגזע בינוני",
@@ -1220,7 +1220,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-07-27T12:53:57.166Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "b3ddc539-aa39-4ae8-a68d-a38aa28758c0",
@@ -1248,7 +1248,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-07-27T12:53:57.166Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "b81f25b9-288f-4d22-a010-9eb8c8211c2b",
@@ -1276,7 +1276,35 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-07-27T12:53:57.166Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
+    },
+    {
+      "id": "5efd3725-7d46-466a-bda9-9cf9ce814777",
+      "slug": "trypl-kravn-lklb-payl-14-kg-8xaozn",
+      "name": "טריפל קראון לכלב פעיל 14 ק\"ג",
+      "name_translations": {
+        "en": "Triple Crown for Active Dog 14 kg",
+        "he": "טריפל קראון לכלב פעיל 14 ק\"ג",
+        "ru": "Triple Crown для активных собак 14 кг"
+      },
+      "description": "<p>רכיבים:</p><p>חלבון מהחי מיובש (30% עוף). תירס 20%. שמן ציפורים 12%. עוף מוכן טרי 10%. אורז סובין. אורז 5%. בקושי. חיטה. כבד עופות שעבר הידרוליזה. אפונה. חלבון דגים מיובש. שמן דגים 1%. חומרים מינרלים. תפוח 1,000 מ\"ג/ק\"ג. אוכמניות 1,000 מ\"ג/ק\"ג. שמרים (500 מ\"ג/ק\"ג). יוקה שידיגרה. גלוקוזאמין. כונדרויטין.</p><p><br></p><p>ערכים תזונתיים:</p><p>חלבון גולמי: 32%</p><p>שומן גולמי: 19%</p><p>חומצות שומן אומגה 3: 0.4%</p><p>חומצות שומן אומגה 6: 3.75%</p><p>סיבים גולמיים: 2%</p><p>אפר גולמי: 8.5%</p><p>סידן: 2%</p><p>זרחן: 1.4%</p>",
+      "short_description": "אוכל יבש טריפל קראון ספורטיב (Triple Crown Sportive) לכלבים פעילים. נוסחה זו מותאמת לכלבים בוגרים בעלי רמות אנרגיה גבוהות, כגון כלבי עבודה או ספורט, ומספקת את הרכיבים התזונתיים הדרושים לביצועים גבוהים ולעלייה נכונה במשקל.",
+      "sku": null,
+      "brand": "טריפל קראון",
+      "price": 259,
+      "base_price": 259,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://gurimbakfar.co.il/assets/product-enhanced-1783492499432-3yx6mn.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/trypl-kravn-lklb-payl-14-kg-8xaozn",
+      "categories": [
+        "מזון יבש"
+      ],
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "b74196a4-ca27-4263-8cfb-1f7c3c360c2d",
@@ -2093,34 +2121,6 @@
       "updated_at": "2026-07-19T13:32:38.738Z"
     },
     {
-      "id": "5efd3725-7d46-466a-bda9-9cf9ce814777",
-      "slug": "trypl-kravn-lklb-payl-14-kg-8xaozn",
-      "name": "טריפל קראון לכלב פעיל 14 ק\"ג",
-      "name_translations": {
-        "en": "Triple Crown for Active Dog 14 kg",
-        "he": "טריפל קראון לכלב פעיל 14 ק\"ג",
-        "ru": "Triple Crown для активных собак 14 кг"
-      },
-      "description": "<p>רכיבים:</p><p>חלבון מהחי מיובש (30% עוף). תירס 20%. שמן ציפורים 12%. עוף מוכן טרי 10%. אורז סובין. אורז 5%. בקושי. חיטה. כבד עופות שעבר הידרוליזה. אפונה. חלבון דגים מיובש. שמן דגים 1%. חומרים מינרלים. תפוח 1,000 מ\"ג/ק\"ג. אוכמניות 1,000 מ\"ג/ק\"ג. שמרים (500 מ\"ג/ק\"ג). יוקה שידיגרה. גלוקוזאמין. כונדרויטין.</p><p><br></p><p>ערכים תזונתיים:</p><p>חלבון גולמי: 32%</p><p>שומן גולמי: 19%</p><p>חומצות שומן אומגה 3: 0.4%</p><p>חומצות שומן אומגה 6: 3.75%</p><p>סיבים גולמיים: 2%</p><p>אפר גולמי: 8.5%</p><p>סידן: 2%</p><p>זרחן: 1.4%</p>",
-      "short_description": "אוכל יבש טריפל קראון ספורטיב (Triple Crown Sportive) לכלבים פעילים. נוסחה זו מותאמת לכלבים בוגרים בעלי רמות אנרגיה גבוהות, כגון כלבי עבודה או ספורט, ומספקת את הרכיבים התזונתיים הדרושים לביצועים גבוהים ולעלייה נכונה במשקל.",
-      "sku": null,
-      "brand": "טריפל קראון",
-      "price": 259,
-      "base_price": 259,
-      "sale_price": null,
-      "currency": "ILS",
-      "images": [
-        "https://gurimbakfar.co.il/assets/product-enhanced-1783492499432-3yx6mn.webp"
-      ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/trypl-kravn-lklb-payl-14-kg-8xaozn",
-      "categories": [
-        "מזון יבש"
-      ],
-      "updated_at": "2026-07-27T12:53:57.166Z"
-    },
-    {
       "id": "0014ab6c-0f3e-41c4-874a-14b111e130cc",
       "slug": "trypl-kravn-slmvn-hypvalrgny-14-kg-tkhlkd",
       "name": "טריפל קראון סלמון היפואלרגני 14 ק\"ג",
@@ -2146,7 +2146,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-11-04T09:14:53.741Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "db0ab119-0554-4225-8baa-9e2c4dd60ae5",
@@ -2174,7 +2174,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-07-27T12:53:57.166Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "2b22e787-aef8-4fe9-88a1-1a9bcaa5c8ee",
@@ -2202,7 +2202,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-07-27T12:53:57.166Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "7a652b8d-226b-4e45-9ae5-8ddfaad7d7cb",
@@ -2230,7 +2230,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-11-22T08:43:33.272Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "24b55072-456f-4aa6-9cfc-e6cd5c500ec0",
@@ -2258,7 +2258,35 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-07-27T12:53:57.166Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
+    },
+    {
+      "id": "25de8bdd-f48e-4c8b-920d-77da1fe17ba4",
+      "slug": "sms-pyldsams-field-gvrym-gza-gdvl-avp-13-kg-3k6asr",
+      "name": "סמס פילד/Sam's Field גורים גזע גדול עוף 13 ק\"ג",
+      "name_translations": {
+        "en": "Sam's Field Large Breed Puppies Chicken 13 kg",
+        "he": "סמס פילד/Sam's Field גורים גזע גדול עוף 13 ק\"ג",
+        "ru": "Сэмс Филд/Sam's Field Щенки Крупных Пород Курица 13 кг"
+      },
+      "description": "",
+      "short_description": "מזון לכלבים גורים מגזע גדול עד גיל שנתיים על בסיס עוף טרי ותפוח אדמה.\nסמס פילד/Sam's Field מזון מופחת דגנים עם 65% בשר עוף טרי, פירות וירקות.",
+      "sku": null,
+      "brand": "סמס פילד",
+      "price": 299,
+      "base_price": 299,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://gurimbakfar.co.il/assets/product-ai-fit-1796331085914-mtte8.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/sms-pyldsams-field-gvrym-gza-gdvl-avp-13-kg-3k6asr",
+      "categories": [
+        "מזון יבש"
+      ],
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "2708101c-ba80-4c58-a122-b9ed83a8a038",
@@ -2402,7 +2430,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-07-27T12:53:57.166Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "81eacf25-c1ea-4e80-a91c-db05e766dcf1",
@@ -2430,7 +2458,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-09-10T09:32:26.976Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "a76d93a7-c6ec-4300-b696-882045f354bf",
@@ -2458,7 +2486,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-09-10T09:32:43.519Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "d8ff859b-8608-4f7e-9c4e-1586b22e04c2",
@@ -2486,7 +2514,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-07-27T12:53:57.166Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "9e7fc6a5-3f27-4d81-86b9-2976fe4fdae5",
@@ -2514,7 +2542,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T20:02:16.584Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "5743891b-d44b-43b9-9c46-6f5c9da99e57",
@@ -2542,7 +2570,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-10-05T18:37:08.984Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "b1437e92-9c4e-4a33-a559-f9433ac25293",
@@ -2600,7 +2628,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-09-10T09:33:31.642Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "3ac6b6c3-c1b1-4a95-8fea-c1acf3cecc98",
@@ -2628,7 +2656,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-07-27T12:53:57.166Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "b60afca5-e9d5-4272-bbce-94193281d0f9",
@@ -2973,7 +3001,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-09-10T09:32:24.619Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "37f4894e-8004-4732-bfed-5e2ea17c0a65",
@@ -4673,7 +4701,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-07-27T12:53:57.166Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "63fd653c-3c98-4c5c-840e-554f417d478e",
@@ -4701,7 +4729,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-09-21T18:11:19.008Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "327168a0-2b6b-46d9-98e6-93c186ebc23d",
@@ -4757,7 +4785,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-09-10T09:32:15.658Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "321f3e4a-3d56-43d4-9ee8-8567cf6a4103",
@@ -4785,7 +4813,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-09-10T09:19:57.358Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "989835b1-57b1-4701-a9bf-299ed1387a41",
@@ -4813,7 +4841,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-09-10T09:21:01.826Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "cfcbe0d8-c030-4741-aa07-6467b384f0c1",
@@ -4841,7 +4869,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-10-25T09:38:32.883Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "5db5f8ee-b761-4340-a8d7-79e4f8150727",
@@ -4869,7 +4897,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T20:02:04.452Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "83370db5-72e3-4764-bbe4-9a0ba4ead358",
@@ -4897,7 +4925,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-09-10T09:21:41.287Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "7cbef393-9f02-4398-a517-62c32db78c27",
@@ -4953,7 +4981,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-09-10T09:21:52.375Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "53ecbfd6-f12e-4e51-a495-f473224efbe1",
@@ -4981,7 +5009,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-11-22T11:09:37.579Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "1c0599f9-0ceb-4a0f-ab8d-eeb2f86baca9",
@@ -5009,7 +5037,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-09-10T09:25:48.380Z"
+      "updated_at": "2026-12-03T21:03:15.897Z"
     },
     {
       "id": "f5a21ca2-30b3-4d07-9529-ad8334fc078f",
