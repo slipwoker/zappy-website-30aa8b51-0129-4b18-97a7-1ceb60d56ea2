@@ -1,13 +1,69 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-03T20:04:44.542Z",
+  "generated_at": "2026-12-03T20:46:18.691Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
-  "count": 255,
+  "count": 257,
   "products": [
     {
+      "id": "dfb398af-1826-4b00-a552-d2cb2b312583",
+      "slug": "prv-plan-sensitive-skin-mzvn-ybsh-vmla-lklbym-bvgrym-mgza-bynvny-am-avr-rgysh-slmvn-14-k-zdz7ve",
+      "name": "פרו פלאן SENSITIVE SKIN מזון יבש ומלא לכלבים בוגרים מגזע בינוני עם עור רגיש - סלמון 14 ק",
+      "name_translations": {
+        "en": "Pro Plan SENSITIVE SKIN Complete Dry Food for Adult Medium Breed Dogs with Sensitive Skin - Salmon 14 kg",
+        "he": "פרו פלאן SENSITIVE SKIN מזון יבש ומלא לכלבים בוגרים מגזע בינוני עם עור רגיש - סלמון 14 ק",
+        "ru": "Про План SENSITIVE SKIN сухой полнорационный корм для взрослых собак средних пород с чувствительной кожей - лосось 14 кг"
+      },
+      "description": "<ul><li>מתאים לכלבים הסובלים מסימפטומים הנובעים מרגישות למרכיבי מזון</li><li>מסייע בהפחתת תחושות אי הנוחות בעור הנובעת מרגישות למזון הודות למקור החלבון (יותר מ-90% סלמון) ולרכיבים כמו אבץ, חומצות שומן חיוניות וויטמינים</li><li>מוכח קלינית כתורם בשמירה על עור בריא</li><li>מכיל רמה אופטימלית של אומגה 3 ו-6, העוזרת לשמירה על פרווה מבריקה ומניעת קשקשים</li><li>מסייע בהגנה על בריאות השיניים והחניכיים</li></ul><p></p>",
+      "short_description": "פרו פלאן Sensitive Skin סלמון 14 ק\"ג הוא מזון יבש ומלא לכלבים בוגרים מגזע בינוני (במשקל של כ-10–25 ק\"ג) שסובלים מעור רגיש או מרגישות למרכיבי מזון.",
+      "sku": null,
+      "brand": "פרו פלאן",
+      "price": 299,
+      "base_price": 299,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://gurimbakfar.co.il/assets/product-ai-fit-1796330550532-jc3yc.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/prv-plan-sensitive-skin-mzvn-ybsh-vmla-lklbym-bvgrym-mgza-bynvny-am-avr-rgysh-slmvn-14-k-zdz7ve",
+      "categories": [
+        "מזון יבש"
+      ],
+      "updated_at": "2026-12-03T20:43:55.475Z"
+    },
+    {
+      "id": "3fd80c28-8670-49d3-9132-7f318c560193",
+      "slug": "prv-plan-mzvn-ybsh-vmla-lgvrym-mgza-ktn-al-bsys-avp-3-kg-rvmw7n",
+      "name": "פרו פלאן מזון יבש ומלא לגורים מגזע קטן על בסיס עוף 3 ק\"ג",
+      "name_translations": {
+        "en": "Pro Plan Complete Dry Food for Small Breed Puppies Chicken Based 3 kg",
+        "he": "פרו פלאן מזון יבש ומלא לגורים מגזע קטן על בסיס עוף 3 ק\"ג",
+        "ru": "Про План сухой полнорационный корм для щенков мелких пород на основе курицы 3 кг"
+      },
+      "description": "<ul><li>מכיל עוף כרכיב ראשון - חלבון מן החי</li><li>מכיל קולוסטרום - מרכיב ייחודי מוכח מחקרית, המסייע לבנייה וחיזוק מערכת חיסונית איתנה בגורים</li><li>מוכח מדעית בשיפור תגובת מערכת החיסון לחיסוני דחף</li><li>מוכח מדעית כתורם לחיזוק בריאות המעיים ולהפחתת הסיכון לקלקולי קיבה</li><li>תורם לייצוב המיקרופלורה במעיים בתקופת מתח</li></ul>",
+      "short_description": "פרו פלאן (Purina Pro Plan) גורים מגזע קטן על בסיס עוף הוא מזון יבש ומלא המיועד לגורים שמשקלם הסופי בבגרות הוא עד 10 ק\"ג, וכן לכלבות הרות או מניקות",
+      "sku": null,
+      "brand": "פרו פלאן",
+      "price": 139,
+      "base_price": 139,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://gurimbakfar.co.il/assets/product-enhanced-1796330240556-jluxj.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/prv-plan-mzvn-ybsh-vmla-lgvrym-mgza-ktn-al-bsys-avp-3-kg-rvmw7n",
+      "categories": [
+        "מזון יבש"
+      ],
+      "updated_at": "2026-12-03T20:38:00.665Z"
+    },
+    {
       "id": "75b88961-eaf9-447c-b353-f18cd0c12941",
-      "slug": "prv-plan-everyday-nutrition-mzvn-ybsh-vmla-lklb-bvgr-mgza-ktn-avp-3-kg-ut6tf2",
+      "slug": "prv-plan-everyday-nutrition-mzvn-ybsh-vmla-lklb-bvgr-mgza-ktn-avp-3-kg-83tum9",
       "name": "פרו פלאן EVERYDAY NUTRITION מזון יבש ומלא לכלב בוגר מגזע קטן - עוף 3 ק\"ג",
       "name_translations": {
         "en": "Pro Plan EVERYDAY NUTRITION Complete Dry Food for Adult Small Breed Dogs - Chicken 3 kg",
@@ -18,8 +74,8 @@
       "short_description": "פרו פלאן (Purina Pro Plan) Everyday Nutrition לכלב בוגר מגזע קטן בטעם עוף .  מזון יבש ומלא המיועד לכלבים בוגרים (בגילאי 1–9) במשקל של עד 10 ק\"ג. המזון מבוסס על נתחי עוף כרכיב ראשון, מותאם לחילוף החומרים המהיר של גזעים קטנים וכולל כופתיות קטנות המותאמות למנשך שלהם.",
       "sku": null,
       "brand": "פרו פלאן",
-      "price": 125,
-      "base_price": 125,
+      "price": 129,
+      "base_price": 129,
       "sale_price": null,
       "currency": "ILS",
       "images": [
@@ -27,15 +83,15 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/prv-plan-everyday-nutrition-mzvn-ybsh-vmla-lklb-bvgr-mgza-ktn-avp-3-kg-ut6tf2",
+      "url": "https://gurimbakfar.co.il/product/prv-plan-everyday-nutrition-mzvn-ybsh-vmla-lklb-bvgr-mgza-ktn-avp-3-kg-83tum9",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T19:21:41.173Z"
+      "updated_at": "2026-12-03T20:24:55.414Z"
     },
     {
       "id": "1a64951e-1239-4439-b2e2-57bcbbe40065",
-      "slug": "prv-plan-avr-brya-lklbym-sensitive-skin-mzvn-ybsh-vmla-lklbym-3-kg-3dh3sf",
+      "slug": "prv-plan-avr-brya-lklbym-sensitive-skin-mzvn-ybsh-vmla-lklbym-3-kg-nfyia4",
       "name": "פרו פלאן עור בריא לכלבים SENSITIVE SKIN מזון יבש ומלא לכלבים 3 ק\"ג",
       "name_translations": {
         "en": "Pro Plan Healthy Skin for Dogs SENSITIVE SKIN Complete Dry Dog Food 3 kg",
@@ -46,8 +102,8 @@
       "short_description": "מזון יבש לכלבים בוגרים הסובלים מרגישות בעור או במערכת העיכול",
       "sku": null,
       "brand": "פרו פלאן",
-      "price": 135,
-      "base_price": 135,
+      "price": 139,
+      "base_price": 139,
       "sale_price": null,
       "currency": "ILS",
       "images": [
@@ -55,11 +111,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/prv-plan-avr-brya-lklbym-sensitive-skin-mzvn-ybsh-vmla-lklbym-3-kg-3dh3sf",
+      "url": "https://gurimbakfar.co.il/product/prv-plan-avr-brya-lklbym-sensitive-skin-mzvn-ybsh-vmla-lklbym-3-kg-nfyia4",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T19:05:16.019Z"
+      "updated_at": "2026-12-03T20:25:17.583Z"
     },
     {
       "id": "029d029b-009b-4b8f-abe7-e9ced32f36ff",

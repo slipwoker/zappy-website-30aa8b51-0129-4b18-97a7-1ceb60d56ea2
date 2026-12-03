@@ -73,11 +73,29 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 255** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+**Total active products: 257** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+
+### פרו פלאן SENSITIVE SKIN מזון יבש ומלא לכלבים בוגרים מגזע בינוני עם עור רגיש - סלמון 14 ק
+https://gurimbakfar.co.il/product/prv-plan-sensitive-skin-mzvn-ybsh-vmla-lklbym-bvgrym-mgza-bynvny-am-avr-rgysh-slmvn-14-k-zdz7ve
+- Price: 299.00 ILS
+- Availability: In stock
+- Category: מזון יבש
+- Brand: פרו פלאן
+- Description: פרו פלאן Sensitive Skin סלמון 14 ק"ג הוא מזון יבש ומלא לכלבים בוגרים מגזע בינוני (במשקל של כ-10–25 ק"ג) שסובלים מעור רגיש או מרגישות למרכיבי מזון.
+- Image: https://gurimbakfar.co.il/assets/product-ai-fit-1796330550532-jc3yc.webp
+
+### פרו פלאן מזון יבש ומלא לגורים מגזע קטן על בסיס עוף 3 ק"ג
+https://gurimbakfar.co.il/product/prv-plan-mzvn-ybsh-vmla-lgvrym-mgza-ktn-al-bsys-avp-3-kg-rvmw7n
+- Price: 139.00 ILS
+- Availability: In stock
+- Category: מזון יבש
+- Brand: פרו פלאן
+- Description: פרו פלאן (Purina Pro Plan) גורים מגזע קטן על בסיס עוף הוא מזון יבש ומלא המיועד לגורים שמשקלם הסופי בבגרות הוא עד 10 ק"ג, וכן לכלבות הרות או מניקות
+- Image: https://gurimbakfar.co.il/assets/product-enhanced-1796330240556-jluxj.webp
 
 ### פרו פלאן EVERYDAY NUTRITION מזון יבש ומלא לכלב בוגר מגזע קטן - עוף 3 ק"ג
-https://gurimbakfar.co.il/product/prv-plan-everyday-nutrition-mzvn-ybsh-vmla-lklb-bvgr-mgza-ktn-avp-3-kg-ut6tf2
-- Price: 125.00 ILS
+https://gurimbakfar.co.il/product/prv-plan-everyday-nutrition-mzvn-ybsh-vmla-lklb-bvgr-mgza-ktn-avp-3-kg-83tum9
+- Price: 129.00 ILS
 - Availability: In stock
 - Category: מזון יבש
 - Brand: פרו פלאן
@@ -85,8 +103,8 @@ https://gurimbakfar.co.il/product/prv-plan-everyday-nutrition-mzvn-ybsh-vmla-lkl
 - Image: https://gurimbakfar.co.il/assets/product-ai-fit-1796325502648-qfw0hn.webp
 
 ### פרו פלאן עור בריא לכלבים SENSITIVE SKIN מזון יבש ומלא לכלבים 3 ק"ג
-https://gurimbakfar.co.il/product/prv-plan-avr-brya-lklbym-sensitive-skin-mzvn-ybsh-vmla-lklbym-3-kg-3dh3sf
-- Price: 135.00 ILS
+https://gurimbakfar.co.il/product/prv-plan-avr-brya-lklbym-sensitive-skin-mzvn-ybsh-vmla-lklbym-3-kg-nfyia4
+- Price: 139.00 ILS
 - Availability: In stock
 - Category: מזון יבש
 - Brand: פרו פלאן
@@ -1638,20 +1656,6 @@ https://gurimbakfar.co.il/product/hnrys-gydy-baplv-bm6dym
 - Availability: In stock
 - Category: חטיפים טבעיים
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1781440962153-7zaog1.webp
-
-### בקבוק שתייה 500 ml 
-https://gurimbakfar.co.il/product/bkbvk-shtyyh-500-ml-ecykfa
-- Price: 20.00 ILS
-- Availability: In stock
-- Category: כלי אוכל ושתייה
-- Image: https://gurimbakfar.co.il/assets/product-enhanced-1781076602587-p4yobp.webp
-
-### משחת שיניים
-https://gurimbakfar.co.il/product/mshcht-shynyym-y9dfph
-- Price: 30.00 ILS
-- Availability: In stock
-- Category: מוצרי טיפוח
-- Image: https://gurimbakfar.co.il/assets/product-enhanced-1780861055941-8fgmt6.webp
 
 ---
 

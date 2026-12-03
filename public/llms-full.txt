@@ -7503,9 +7503,29 @@ Description: מדיניות המשלוחים שלנו - זמני אספקה, ע�
 
 ## Product Catalog
 
+### פרו פלאן SENSITIVE SKIN מזון יבש ומלא לכלבים בוגרים מגזע בינוני עם עור רגיש - סלמון 14 ק
+URL: https://gurimbakfar.co.il/product/prv-plan-sensitive-skin-mzvn-ybsh-vmla-lklbym-bvgrym-mgza-bynvny-am-avr-rgysh-slmvn-14-k-zdz7ve
+Price: 299.00 ILS
+Availability: In stock
+Brand: פרו פלאן
+
+מתאים לכלבים הסובלים מסימפטומים הנובעים מרגישות למרכיבי מזון מסייע בהפחתת תחושות אי הנוחות בעור הנובעת מרגישות למזון הודות למקור החלבון (יותר מ-90% סלמון) ולרכיבים כמו אבץ, חומצות שומן חיוניות וויטמינים מוכח קלינית כתורם בשמירה על עור בריא מכיל רמה אופטימלית של אומגה 3 ו-6, העוזרת לשמירה על פרווה מבריקה ומניעת קשקשים מסייע בהגנה על בריאות השיניים והחניכיים
+
+---
+
+### פרו פלאן מזון יבש ומלא לגורים מגזע קטן על בסיס עוף 3 ק"ג
+URL: https://gurimbakfar.co.il/product/prv-plan-mzvn-ybsh-vmla-lgvrym-mgza-ktn-al-bsys-avp-3-kg-rvmw7n
+Price: 139.00 ILS
+Availability: In stock
+Brand: פרו פלאן
+
+מכיל עוף כרכיב ראשון - חלבון מן החי מכיל קולוסטרום - מרכיב ייחודי מוכח מחקרית, המסייע לבנייה וחיזוק מערכת חיסונית איתנה בגורים מוכח מדעית בשיפור תגובת מערכת החיסון לחיסוני דחף מוכח מדעית כתורם לחיזוק בריאות המעיים ולהפחתת הסיכון לקלקולי קיבה תורם לייצוב המיקרופלורה במעיים בתקופת מתח
+
+---
+
 ### פרו פלאן EVERYDAY NUTRITION מזון יבש ומלא לכלב בוגר מגזע קטן - עוף 3 ק"ג
-URL: https://gurimbakfar.co.il/product/prv-plan-everyday-nutrition-mzvn-ybsh-vmla-lklb-bvgr-mgza-ktn-avp-3-kg-ut6tf2
-Price: 125.00 ILS
+URL: https://gurimbakfar.co.il/product/prv-plan-everyday-nutrition-mzvn-ybsh-vmla-lklb-bvgr-mgza-ktn-avp-3-kg-83tum9
+Price: 129.00 ILS
 Availability: In stock
 Brand: פרו פלאן
 
@@ -7514,8 +7534,8 @@ Brand: פרו פלאן
 ---
 
 ### פרו פלאן עור בריא לכלבים SENSITIVE SKIN מזון יבש ומלא לכלבים 3 ק"ג
-URL: https://gurimbakfar.co.il/product/prv-plan-avr-brya-lklbym-sensitive-skin-mzvn-ybsh-vmla-lklbym-3-kg-3dh3sf
-Price: 135.00 ILS
+URL: https://gurimbakfar.co.il/product/prv-plan-avr-brya-lklbym-sensitive-skin-mzvn-ybsh-vmla-lklbym-3-kg-nfyia4
+Price: 139.00 ILS
 Availability: In stock
 Brand: פרו פלאן
 
