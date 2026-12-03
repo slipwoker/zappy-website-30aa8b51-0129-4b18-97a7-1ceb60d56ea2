@@ -73,7 +73,7 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 258** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+**Total active products: 259** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
 
 ### פרו פלאן SENSITIVE SKIN מזון יבש ומלא לכלבים בוגרים מגזע בינוני עם עור רגיש - סלמון 14 ק
 https://gurimbakfar.co.il/product/prv-plan-sensitive-skin-mzvn-ybsh-vmla-lklbym-bvgrym-mgza-bynvny-am-avr-rgysh-slmvn-14-k-zdz7ve
@@ -118,6 +118,15 @@ https://gurimbakfar.co.il/product/brande-mzvn-mla-lklbym-bvgrym-12-kg-8ifmbm
 - Category: מזון יבש
 - Brand: Brande
 - Image: https://gurimbakfar.co.il/assets/product-ai-fit-1789033608171-c5936x.webp
+
+### בוש אדולט עוף ודוחן
+https://gurimbakfar.co.il/product/bvsh-advlt-avp-vdvchn-yfx26s
+- Price: 100.00 ILS
+- Availability: In stock
+- Category: מזון יבש
+- Brand: bosch
+- Description: מזון לכלבים בוש אדולט עוף ודוחן (Bosch Adult) הוא אוכל יבש איכותי לכלבים בוגרים מגיל 12 חודשים ומעלה, המכיל 30% בשר עוף טרי ו-17.5% דוחן, ומיוצר ללא חיטה כדי להתאים לכלבים בעלי רגישויות תזונתיות.
+- Image: https://gurimbakfar.co.il/assets/product-1785096718383-b1s9d.webp
 
 ### בולי סטיק אריזת חיסכון 250 גרם
 https://gurimbakfar.co.il/product/bvly-styk-aryzt-chyskvn-250-grm-7grc4a
@@ -245,14 +254,14 @@ https://gurimbakfar.co.il/product/rvl-baplv-ank-atvp-am-brvvz-i6dyf8
 - Description: רול באפלו ענק עטוף בברווז הוא חטיף לעיסה פופולרי ומשלים לכלבים, המשמש כפתרון מעולה לתעסוקה ולשמירה על היגיינת הפה
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1791206829401-gdj4cj.webp
 
-### בוש אדולט עוף ודוחן
-https://gurimbakfar.co.il/product/bvsh-advlt-avp-vdvchn-yfx26s
+### בוש אדולט כבש ואורז
+https://gurimbakfar.co.il/product/bvsh-advlt-kbsh-vavrz-9vakkx
 - Price: 100.00 ILS
 - Availability: In stock
 - Category: מזון יבש
 - Brand: bosch
-- Description: מזון לכלבים בוש אדולט עוף ודוחן (Bosch Adult) הוא אוכל יבש איכותי לכלבים בוגרים מגיל 12 חודשים ומעלה, המכיל 30% בשר עוף טרי ו-17.5% דוחן, ומיוצר ללא חיטה כדי להתאים לכלבים בעלי רגישויות תזונתיות.
-- Image: https://gurimbakfar.co.il/assets/product-1785096718383-b1s9d.webp
+- Description: בוש אדולט כבש ואורז (Bosch Adult Lamb & Rice) הוא מזון יבש ברמת סופר-פרימיום תוצרת גרמניה, המיועד לכלבים בוגרים מכל הגזעים ומותאם במיוחד לכלבים בעלי רגישויות במערכת העיכול או נטייה לאלרגיות בעור.
+- Image: https://gurimbakfar.co.il/assets/product-1785096225758-grohug.webp
 
 ### מברשת סליקר ארגונומית FUREVER מידה L
 https://gurimbakfar.co.il/product/mbrsht-slykr-argvnvmyt-furever-mydh-l-yf323v
@@ -328,15 +337,6 @@ https://gurimbakfar.co.il/product/wiggle-bvly-styk-60-grm-4mt26c
 - Description: בולי סטיק 100% טבעי
 - Image: https://gurimbakfar.co.il/assets/product-ai-fit-1787732649256-yiavpo.webp
 
-### בוש אדולט כבש ואורז
-https://gurimbakfar.co.il/product/bvsh-advlt-kbsh-vavrz-9vakkx
-- Price: 100.00 ILS
-- Availability: In stock
-- Category: מזון יבש
-- Brand: bosch
-- Description: בוש אדולט כבש ואורז (Bosch Adult Lamb & Rice) הוא מזון יבש ברמת סופר-פרימיום תוצרת גרמניה, המיועד לכלבים בוגרים מכל הגזעים ומותאם במיוחד לכלבים בעלי רגישויות במערכת העיכול או נטייה לאלרגיות בעור.
-- Image: https://gurimbakfar.co.il/assets/product-1785096225758-grohug.webp
-
 ### בוש מיני ג'וניור עוף
 https://gurimbakfar.co.il/product/bvsh-myny-gvnyvr-avp-aufble
 - Price: 40.00 ILS
@@ -345,6 +345,15 @@ https://gurimbakfar.co.il/product/bvsh-myny-gvnyvr-avp-aufble
 - Brand: bosch
 - Description: מזון בוש מיני ג'וניור עוף (Bosch Mini Junior) הוא אוכל יבש פרימיום לגורי כלבים מגזע קטן המיועד מגיל גמילה ועד גיל שנה (משקל בוגר עד 15 ק"ג). הוא מתבסס על עוף טרי ומכיל גלוקוזאמין לשמירה על המפרקים.
 - Image: https://gurimbakfar.co.il/assets/product-1784842519708-r0bjz9.webp
+
+### בוש ג'וניור כבש ואורז לגורי כלבים מגזע בינוני
+https://gurimbakfar.co.il/product/bvsh-gvnyvr-kbsh-vavrz-lgvry-klbym-mgza-bynvny-johl9p
+- Price: 40.00 ILS
+- Availability: In stock
+- Category: מזון יבש
+- Brand: bosch
+- Description: מזון גורים בוש ג'וניור כבש ואורז (Bosch Junior Lamb & Rice) הוא מזון יבש ברמת סופר פרימיום, המיועד במיוחד לגורי כלבים בתהליך גדילה (בפרט מגזעים בינוניים וגדולים), ומותאם במיוחד לגורים בעלי קיבה רגישה או נטייה לאלרגיות.
+- Image: https://gurimbakfar.co.il/assets/product-enhanced-1784844989085-yryiw7.webp
 
 ### רתמת פרפקט צבע שחור S
 https://gurimbakfar.co.il/product/rtmt-prpkt-tsba-shchvr-s-oneses
@@ -441,15 +450,6 @@ https://gurimbakfar.co.il/product/kvlr-nyylvn-chgvrh-lklb-gdvl-mydvt-480-sm-05v3
 - Description: קולר חזק במיוחד בעל אבזם אחד המתאים לכלבים מגזעים גדולים. מידות : 4*80 ס"מ
 - Image: https://gurimbakfar.co.il/assets/product-1793182796156-3ip9rn.webp
 
-### בוש ג'וניור כבש ואורז לגורי כלבים מגזע בינוני
-https://gurimbakfar.co.il/product/bvsh-gvnyvr-kbsh-vavrz-lgvry-klbym-mgza-bynvny-johl9p
-- Price: 40.00 ILS
-- Availability: In stock
-- Category: מזון יבש
-- Brand: bosch
-- Description: מזון גורים בוש ג'וניור כבש ואורז (Bosch Junior Lamb & Rice) הוא מזון יבש ברמת סופר פרימיום, המיועד במיוחד לגורי כלבים בתהליך גדילה (בפרט מגזעים בינוניים וגדולים), ומותאם במיוחד לגורים בעלי קיבה רגישה או נטייה לאלרגיות.
-- Image: https://gurimbakfar.co.il/assets/product-enhanced-1784844989085-yryiw7.webp
-
 ### טריפל קראון לכלב בוגר עוף 14 ק"ג
 https://gurimbakfar.co.il/product/trypl-kravn-lklb-bvgr-avp-14-kg-79mg0c
 - Price: 269.00 ILS
@@ -476,6 +476,15 @@ https://gurimbakfar.co.il/product/trypl-kravn-lklb-payl-14-kg-8xaozn
 - Brand: טריפל קראון
 - Description: אוכל יבש טריפל קראון ספורטיב (Triple Crown Sportive) לכלבים פעילים. נוסחה זו מותאמת לכלבים בוגרים בעלי רמות אנרגיה גבוהות, כגון כלבי עבודה או ספורט, ומספקת את הרכיבים התזונתיים הדרושים לביצועים גבוהים ולעלייה נכונה במשקל.
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1783492499432-3yx6mn.webp
+
+### טריפל קראון סלמון היפואלרגני 14 ק"ג
+https://gurimbakfar.co.il/product/trypl-kravn-slmvn-hypvalrgny-14-kg-tkhlkd
+- Price: 299.00 ILS
+- Availability: In stock
+- Category: מזון יבש
+- Brand: טריפל קראון
+- Description: מזון טריפל קראון סנסטיב סלמון (Triple Crown Sensitive) הוא מזון יבש היפואלרגני לכלבים, המבוסס על סלמון ואורז. הפורמולה מתאימה לכלבים בעלי עור רגיש או עיכול עדין.
+- Image: https://gurimbakfar.co.il/assets/product-1783492147669-ht1t6c.webp
 
 ### חטיף נובלוס ברבקיו שוק עוף 80 גר' 10 ב 100
 https://gurimbakfar.co.il/product/chtyp-nvblvs-brbkyv-shvk-avp-80-gr-10-b-100-bnjeij
@@ -710,15 +719,6 @@ https://gurimbakfar.co.il/product/mtkn-mym-avtvmty-1iaijw
 - Description: מתקן מים אוטומטי לחיות מחמד הפועל על בסיס כוח הכבידה
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1783429874449-e9o50b.webp
 
-### טריפל קראון סלמון היפואלרגני 14 ק"ג
-https://gurimbakfar.co.il/product/trypl-kravn-slmvn-hypvalrgny-14-kg-tkhlkd
-- Price: 299.00 ILS
-- Availability: In stock
-- Category: מזון יבש
-- Brand: טריפל קראון
-- Description: מזון טריפל קראון סנסטיב סלמון (Triple Crown Sensitive) הוא מזון יבש היפואלרגני לכלבים, המבוסס על סלמון ואורז. הפורמולה מתאימה לכלבים בעלי עור רגיש או עיכול עדין.
-- Image: https://gurimbakfar.co.il/assets/product-1783492147669-ht1t6c.webp
-
 ### טריפל קראון לכלב ענק עוף 14 ק"ג
 https://gurimbakfar.co.il/product/trypl-kravn-lklb-ank-avp-14-kg-zg1kre
 - Price: 269.00 ILS
@@ -753,13 +753,22 @@ https://gurimbakfar.co.il/product/mzvn-klbym-bitesy-bvgr-brvvz-avrz-vbtth-12-kg-
 - Description: מזון כלבים Bitesy Platinum היפואלרגני על בסיס ברווז, אורז, בטטה וחמוציות לכלבים בוגרים מכיל בשר ברווז כחלבון יחיד (32%) אורז ובטטה – פחמימות איכותיות קלות לעיכול חמוציות ופטרוזליה לתזונה עשירה בחומרים מזינים. עם שמן סלמון – מסייע לעור בריא ופרווה מבריקה כולל ויטמינים, מינרלים ונוגדי חמצון חיוניים לחיוניות. גלוקוזמין – מסייע בהתפתחות בריאה של המפרקים תוצרת איטליה.
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1783425975134-1pgsw9.webp
 
-### סמס פילד/Sam's Field גורים גזע גדול עוף 13 ק"ג
-https://gurimbakfar.co.il/product/sms-pyldsams-field-gvrym-gza-gdvl-avp-13-kg-3k6asr
-- Price: 299.00 ILS
+### סמס פילד/Sam's Field גורים גזע גדול 13 ק"ג
+https://gurimbakfar.co.il/product/sms-pyldsams-field-gvrym-gza-gdvl-13-kg-uw7b7u
+- Price: 0.00 ILS
 - Availability: In stock
 - Category: מזון יבש
 - Brand: סמס פילד
 - Description: מזון לכלבים גורים מגזע גדול עד גיל שנתיים על בסיס עוף טרי ותפוח אדמה. סמס פילד/Sam's Field מזון מופחת דגנים עם 65% בשר עוף טרי, פירות וירקות.
+- Image: https://gurimbakfar.co.il/assets/product-ai-fit-1796333105715-02g2wj.webp
+
+### סמס פילד/Sam's Field גורים  עוף ותפוחי אדמה 13 ק"ג
+https://gurimbakfar.co.il/product/sms-pyldsams-field-gvrym-avp-vtpvchy-admh-13-kg-ntbbot
+- Price: 299.00 ILS
+- Availability: In stock
+- Category: מזון יבש
+- Brand: סמס פילד
+- Description: סמס פילד פאפי עוף (Sam's Field Puppy Chicken) הוא מזון לגורי כלבים מבית המותג הצ'כי Sam's Field מזון לכלבים גורים עד גיל שנה על בסיס עוף טרי ותפוח אדמה. סמס פילד/Sam's Field מזון מופחת דגנים עם 70% בשר טרי פירות וירקות.
 - Image: https://gurimbakfar.co.il/assets/product-ai-fit-1796331085914-mtte8.webp
 
 ### רתמת Quick fit 
@@ -1651,13 +1660,6 @@ https://gurimbakfar.co.il/product/tsatsva-ktyph-zchl-lchtvlklb-196757
 - Availability: In stock
 - Category: צעצועים
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1782208360612-sk8ow.webp
-
-### צעצוע תמנון מרשרש עם צפצפה
-https://gurimbakfar.co.il/product/tsatsva-tmnvn-mrshrsh-am-tsptsph-5lwji6
-- Price: 35.00 ILS
-- Availability: In stock
-- Category: צעצועים
-- Image: https://gurimbakfar.co.il/assets/product-enhanced-1782208144240-e0w6c3.webp
 
 ---
 

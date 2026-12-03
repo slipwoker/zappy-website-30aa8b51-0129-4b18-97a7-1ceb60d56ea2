@@ -4,7 +4,7 @@
     <title>גורים בכפר</title>
     <link>https://gurimbakfar.co.il</link>
     <description>Product feed for גורים בכפר</description>
-    <lastBuildDate>Thu, 03 Dec 2026 21:05:59 GMT</lastBuildDate>
+    <lastBuildDate>Thu, 03 Dec 2026 21:34:23 GMT</lastBuildDate>
     <item>
       <g:id>dfb398af-1826-4b00-a552-d2cb2b312583</g:id>
       <g:title>פרו פלאן SENSITIVE SKIN מזון יבש ומלא לכלבים בוגרים מגזע בינוני עם עור רגיש - סלמון 14 ק</g:title>
@@ -63,6 +63,32 @@
       <g:price>150.00 ILS</g:price>
       <g:condition>new</g:condition>
       <g:brand>Brande</g:brand>
+      <g:product_type>מזון יבש</g:product_type>
+    </item>
+    <item>
+      <g:id>fcac3635-1f89-4c19-b52d-976314d1cddd</g:id>
+      <g:title>בוש אדולט עוף ודוחן - 3 ק&quot;ג</g:title>
+      <g:description>מזון לכלבים בוש אדולט עוף ודוחן (Bosch Adult) הוא אוכל יבש איכותי לכלבים בוגרים מגיל 12 חודשים ומעלה, המכיל 30% בשר עוף טרי ו-17.5% דוחן, ומיוצר ללא חיטה כדי להתאים לכלבים בעלי רגישויות תזונתיות.</g:description>
+      <g:link>https://gurimbakfar.co.il/product/bvsh-advlt-avp-vdvchn-yfx26s</g:link>
+      <g:item_group_id>295d41fb-4423-4157-ba57-a1dcc699be1e</g:item_group_id>
+      <g:image_link>https://gurimbakfar.co.il/assets/product-1785096718383-b1s9d.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>100.00 ILS</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>bosch</g:brand>
+      <g:product_type>מזון יבש</g:product_type>
+    </item>
+    <item>
+      <g:id>c586fe14-e328-4fec-85bf-d4fc1a33afa5</g:id>
+      <g:title>בוש אדולט עוף ודוחן - 15 ק&quot;ג</g:title>
+      <g:description>מזון לכלבים בוש אדולט עוף ודוחן (Bosch Adult) הוא אוכל יבש איכותי לכלבים בוגרים מגיל 12 חודשים ומעלה, המכיל 30% בשר עוף טרי ו-17.5% דוחן, ומיוצר ללא חיטה כדי להתאים לכלבים בעלי רגישויות תזונתיות.</g:description>
+      <g:link>https://gurimbakfar.co.il/product/bvsh-advlt-avp-vdvchn-yfx26s</g:link>
+      <g:item_group_id>295d41fb-4423-4157-ba57-a1dcc699be1e</g:item_group_id>
+      <g:image_link>https://gurimbakfar.co.il/assets/product-1785096718383-b1s9d.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>299.00 ILS</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>bosch</g:brand>
       <g:product_type>מזון יבש</g:product_type>
     </item>
     <item>
@@ -405,12 +431,12 @@
       <g:product_type>עצמות לעיסה</g:product_type>
     </item>
     <item>
-      <g:id>fcac3635-1f89-4c19-b52d-976314d1cddd</g:id>
-      <g:title>בוש אדולט עוף ודוחן - 3 ק&quot;ג</g:title>
-      <g:description>מזון לכלבים בוש אדולט עוף ודוחן (Bosch Adult) הוא אוכל יבש איכותי לכלבים בוגרים מגיל 12 חודשים ומעלה, המכיל 30% בשר עוף טרי ו-17.5% דוחן, ומיוצר ללא חיטה כדי להתאים לכלבים בעלי רגישויות תזונתיות.</g:description>
-      <g:link>https://gurimbakfar.co.il/product/bvsh-advlt-avp-vdvchn-yfx26s</g:link>
-      <g:item_group_id>295d41fb-4423-4157-ba57-a1dcc699be1e</g:item_group_id>
-      <g:image_link>https://gurimbakfar.co.il/assets/product-1785096718383-b1s9d.webp</g:image_link>
+      <g:id>be04dfd0-80f8-421e-89b9-5fb18bce9850</g:id>
+      <g:title>בוש אדולט כבש ואורז - 3 ק&quot;ג</g:title>
+      <g:description>בוש אדולט כבש ואורז (Bosch Adult Lamb &amp; Rice) הוא מזון יבש ברמת סופר-פרימיום תוצרת גרמניה, המיועד לכלבים בוגרים מכל הגזעים ומותאם במיוחד לכלבים בעלי רגישויות במערכת העיכול או נטייה לאלרגיות בעור.</g:description>
+      <g:link>https://gurimbakfar.co.il/product/bvsh-advlt-kbsh-vavrz-9vakkx</g:link>
+      <g:item_group_id>31eacbc5-97dc-4d36-b4c9-c4746e60b261</g:item_group_id>
+      <g:image_link>https://gurimbakfar.co.il/assets/product-1785096225758-grohug.webp</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>100.00 ILS</g:price>
       <g:condition>new</g:condition>
@@ -418,12 +444,12 @@
       <g:product_type>מזון יבש</g:product_type>
     </item>
     <item>
-      <g:id>c586fe14-e328-4fec-85bf-d4fc1a33afa5</g:id>
-      <g:title>בוש אדולט עוף ודוחן - 15 ק&quot;ג</g:title>
-      <g:description>מזון לכלבים בוש אדולט עוף ודוחן (Bosch Adult) הוא אוכל יבש איכותי לכלבים בוגרים מגיל 12 חודשים ומעלה, המכיל 30% בשר עוף טרי ו-17.5% דוחן, ומיוצר ללא חיטה כדי להתאים לכלבים בעלי רגישויות תזונתיות.</g:description>
-      <g:link>https://gurimbakfar.co.il/product/bvsh-advlt-avp-vdvchn-yfx26s</g:link>
-      <g:item_group_id>295d41fb-4423-4157-ba57-a1dcc699be1e</g:item_group_id>
-      <g:image_link>https://gurimbakfar.co.il/assets/product-1785096718383-b1s9d.webp</g:image_link>
+      <g:id>21246d5a-5a4e-4a2f-b7ab-311acb74bbf1</g:id>
+      <g:title>בוש אדולט כבש ואורז - 15 ק&quot;ג</g:title>
+      <g:description>בוש אדולט כבש ואורז (Bosch Adult Lamb &amp; Rice) הוא מזון יבש ברמת סופר-פרימיום תוצרת גרמניה, המיועד לכלבים בוגרים מכל הגזעים ומותאם במיוחד לכלבים בעלי רגישויות במערכת העיכול או נטייה לאלרגיות בעור.</g:description>
+      <g:link>https://gurimbakfar.co.il/product/bvsh-advlt-kbsh-vavrz-9vakkx</g:link>
+      <g:item_group_id>31eacbc5-97dc-4d36-b4c9-c4746e60b261</g:item_group_id>
+      <g:image_link>https://gurimbakfar.co.il/assets/product-1785096225758-grohug.webp</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>299.00 ILS</g:price>
       <g:condition>new</g:condition>
@@ -539,32 +565,6 @@
       <g:product_type>עצמות לעיסה</g:product_type>
     </item>
     <item>
-      <g:id>be04dfd0-80f8-421e-89b9-5fb18bce9850</g:id>
-      <g:title>בוש אדולט כבש ואורז - 3 ק&quot;ג</g:title>
-      <g:description>בוש אדולט כבש ואורז (Bosch Adult Lamb &amp; Rice) הוא מזון יבש ברמת סופר-פרימיום תוצרת גרמניה, המיועד לכלבים בוגרים מכל הגזעים ומותאם במיוחד לכלבים בעלי רגישויות במערכת העיכול או נטייה לאלרגיות בעור.</g:description>
-      <g:link>https://gurimbakfar.co.il/product/bvsh-advlt-kbsh-vavrz-9vakkx</g:link>
-      <g:item_group_id>31eacbc5-97dc-4d36-b4c9-c4746e60b261</g:item_group_id>
-      <g:image_link>https://gurimbakfar.co.il/assets/product-1785096225758-grohug.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>100.00 ILS</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>bosch</g:brand>
-      <g:product_type>מזון יבש</g:product_type>
-    </item>
-    <item>
-      <g:id>21246d5a-5a4e-4a2f-b7ab-311acb74bbf1</g:id>
-      <g:title>בוש אדולט כבש ואורז - 15 ק&quot;ג</g:title>
-      <g:description>בוש אדולט כבש ואורז (Bosch Adult Lamb &amp; Rice) הוא מזון יבש ברמת סופר-פרימיום תוצרת גרמניה, המיועד לכלבים בוגרים מכל הגזעים ומותאם במיוחד לכלבים בעלי רגישויות במערכת העיכול או נטייה לאלרגיות בעור.</g:description>
-      <g:link>https://gurimbakfar.co.il/product/bvsh-advlt-kbsh-vavrz-9vakkx</g:link>
-      <g:item_group_id>31eacbc5-97dc-4d36-b4c9-c4746e60b261</g:item_group_id>
-      <g:image_link>https://gurimbakfar.co.il/assets/product-1785096225758-grohug.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>299.00 ILS</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>bosch</g:brand>
-      <g:product_type>מזון יבש</g:product_type>
-    </item>
-    <item>
       <g:id>a2ebf292-a4d6-4fc2-8f63-0b2f78fc0c08</g:id>
       <g:title>בוש מיני ג&apos;וניור עוף - 1 ק&quot;ג</g:title>
       <g:description>רכיבים: עוף טרי (25%), תירס, קמח בשר עוף, אורז, דוחן, שומן בעלי חיים, עיסת סלק (ללא סוכר), חלבון hydrolysed, קמח דגים, פשתים, גרגרים (יבשים), קמח בשר, אפונה, שמרים (מיובש, 0.1 % mannan oligosaccharides, 0.06% β-glucans), שמן דגים, קולוסטרום (0,3%), נתרן כלורי, תמצית שבלול ירוק (0,1%), עולש (מיובש), אשלגן כלורי. ערכים תזונתיים: חלבון 26%, שומן 17%, סיבים גולמיים 2.5%, אפר גולמי 6%, סידן 1.2%, זרחן 0.90%.</g:description>
@@ -597,6 +597,45 @@
       <g:link>https://gurimbakfar.co.il/product/bvsh-myny-gvnyvr-avp-aufble</g:link>
       <g:item_group_id>06a8a4d7-6c8f-403c-8f78-183989a091ec</g:item_group_id>
       <g:image_link>https://gurimbakfar.co.il/assets/product-1784842519708-r0bjz9.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>299.00 ILS</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>bosch</g:brand>
+      <g:product_type>מזון יבש</g:product_type>
+    </item>
+    <item>
+      <g:id>c4d39ebb-1d9c-4ff5-863a-ab7508e5bbd7</g:id>
+      <g:title>בוש ג&apos;וניור כבש ואורז לגורי כלבים מגזע בינוני - 1 ק&quot;ג</g:title>
+      <g:description>רכיבים: עוף טרי (20%), אורז (20%), אורז מלא, כבש (10%), קמח אורז, גרגרים (יבשים), שומן בעלי חיים, עיסת סלק (ללא סוכר), קמח בשר עוף, קמח בשר, hydrolysed חלבון אורז, שמן דגים, אפונה, שמרים (מיובש, 0.1%, קולוסטרום (0,3%), אשלגן כלורי, נתרן כלורי, 1%), עולש (מיובש). ערכים תזונתיים: חלבון 25%, שומן 13%, סיבים גולמיים 2.5%, אפר גולמי 7.3%, סידן 1.3%, זרחן 0.95%.</g:description>
+      <g:link>https://gurimbakfar.co.il/product/bvsh-gvnyvr-kbsh-vavrz-lgvry-klbym-mgza-bynvny-johl9p</g:link>
+      <g:item_group_id>f7af80bf-b4a4-41e3-b77c-7ebde5f94101</g:item_group_id>
+      <g:image_link>https://gurimbakfar.co.il/assets/product-enhanced-1784844989085-yryiw7.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>40.00 ILS</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>bosch</g:brand>
+      <g:product_type>מזון יבש</g:product_type>
+    </item>
+    <item>
+      <g:id>6826846b-7b86-4aeb-b388-71ae133da3f6</g:id>
+      <g:title>בוש ג&apos;וניור כבש ואורז לגורי כלבים מגזע בינוני - 3 ק&quot;ג</g:title>
+      <g:description>רכיבים: עוף טרי (20%), אורז (20%), אורז מלא, כבש (10%), קמח אורז, גרגרים (יבשים), שומן בעלי חיים, עיסת סלק (ללא סוכר), קמח בשר עוף, קמח בשר, hydrolysed חלבון אורז, שמן דגים, אפונה, שמרים (מיובש, 0.1%, קולוסטרום (0,3%), אשלגן כלורי, נתרן כלורי, 1%), עולש (מיובש). ערכים תזונתיים: חלבון 25%, שומן 13%, סיבים גולמיים 2.5%, אפר גולמי 7.3%, סידן 1.3%, זרחן 0.95%.</g:description>
+      <g:link>https://gurimbakfar.co.il/product/bvsh-gvnyvr-kbsh-vavrz-lgvry-klbym-mgza-bynvny-johl9p</g:link>
+      <g:item_group_id>f7af80bf-b4a4-41e3-b77c-7ebde5f94101</g:item_group_id>
+      <g:image_link>https://gurimbakfar.co.il/assets/product-enhanced-1784844989085-yryiw7.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>100.00 ILS</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>bosch</g:brand>
+      <g:product_type>מזון יבש</g:product_type>
+    </item>
+    <item>
+      <g:id>82ffa7b6-2c8c-44fc-ac59-29e620b74c98</g:id>
+      <g:title>בוש ג&apos;וניור כבש ואורז לגורי כלבים מגזע בינוני - 15 ק&quot;ג</g:title>
+      <g:description>רכיבים: עוף טרי (20%), אורז (20%), אורז מלא, כבש (10%), קמח אורז, גרגרים (יבשים), שומן בעלי חיים, עיסת סלק (ללא סוכר), קמח בשר עוף, קמח בשר, hydrolysed חלבון אורז, שמן דגים, אפונה, שמרים (מיובש, 0.1%, קולוסטרום (0,3%), אשלגן כלורי, נתרן כלורי, 1%), עולש (מיובש). ערכים תזונתיים: חלבון 25%, שומן 13%, סיבים גולמיים 2.5%, אפר גולמי 7.3%, סידן 1.3%, זרחן 0.95%.</g:description>
+      <g:link>https://gurimbakfar.co.il/product/bvsh-gvnyvr-kbsh-vavrz-lgvry-klbym-mgza-bynvny-johl9p</g:link>
+      <g:item_group_id>f7af80bf-b4a4-41e3-b77c-7ebde5f94101</g:item_group_id>
+      <g:image_link>https://gurimbakfar.co.il/assets/product-enhanced-1784844989085-yryiw7.webp</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>299.00 ILS</g:price>
       <g:condition>new</g:condition>
@@ -947,45 +986,6 @@
       <g:product_type>קולרים ורצועות</g:product_type>
     </item>
     <item>
-      <g:id>c4d39ebb-1d9c-4ff5-863a-ab7508e5bbd7</g:id>
-      <g:title>בוש ג&apos;וניור כבש ואורז לגורי כלבים מגזע בינוני - 1 ק&quot;ג</g:title>
-      <g:description>רכיבים: עוף טרי (20%), אורז (20%), אורז מלא, כבש (10%), קמח אורז, גרגרים (יבשים), שומן בעלי חיים, עיסת סלק (ללא סוכר), קמח בשר עוף, קמח בשר, hydrolysed חלבון אורז, שמן דגים, אפונה, שמרים (מיובש, 0.1%, קולוסטרום (0,3%), אשלגן כלורי, נתרן כלורי, 1%), עולש (מיובש). ערכים תזונתיים: חלבון 25%, שומן 13%, סיבים גולמיים 2.5%, אפר גולמי 7.3%, סידן 1.3%, זרחן 0.95%.</g:description>
-      <g:link>https://gurimbakfar.co.il/product/bvsh-gvnyvr-kbsh-vavrz-lgvry-klbym-mgza-bynvny-johl9p</g:link>
-      <g:item_group_id>f7af80bf-b4a4-41e3-b77c-7ebde5f94101</g:item_group_id>
-      <g:image_link>https://gurimbakfar.co.il/assets/product-enhanced-1784844989085-yryiw7.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>40.00 ILS</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>bosch</g:brand>
-      <g:product_type>מזון יבש</g:product_type>
-    </item>
-    <item>
-      <g:id>6826846b-7b86-4aeb-b388-71ae133da3f6</g:id>
-      <g:title>בוש ג&apos;וניור כבש ואורז לגורי כלבים מגזע בינוני - 3 ק&quot;ג</g:title>
-      <g:description>רכיבים: עוף טרי (20%), אורז (20%), אורז מלא, כבש (10%), קמח אורז, גרגרים (יבשים), שומן בעלי חיים, עיסת סלק (ללא סוכר), קמח בשר עוף, קמח בשר, hydrolysed חלבון אורז, שמן דגים, אפונה, שמרים (מיובש, 0.1%, קולוסטרום (0,3%), אשלגן כלורי, נתרן כלורי, 1%), עולש (מיובש). ערכים תזונתיים: חלבון 25%, שומן 13%, סיבים גולמיים 2.5%, אפר גולמי 7.3%, סידן 1.3%, זרחן 0.95%.</g:description>
-      <g:link>https://gurimbakfar.co.il/product/bvsh-gvnyvr-kbsh-vavrz-lgvry-klbym-mgza-bynvny-johl9p</g:link>
-      <g:item_group_id>f7af80bf-b4a4-41e3-b77c-7ebde5f94101</g:item_group_id>
-      <g:image_link>https://gurimbakfar.co.il/assets/product-enhanced-1784844989085-yryiw7.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>100.00 ILS</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>bosch</g:brand>
-      <g:product_type>מזון יבש</g:product_type>
-    </item>
-    <item>
-      <g:id>82ffa7b6-2c8c-44fc-ac59-29e620b74c98</g:id>
-      <g:title>בוש ג&apos;וניור כבש ואורז לגורי כלבים מגזע בינוני - 15 ק&quot;ג</g:title>
-      <g:description>רכיבים: עוף טרי (20%), אורז (20%), אורז מלא, כבש (10%), קמח אורז, גרגרים (יבשים), שומן בעלי חיים, עיסת סלק (ללא סוכר), קמח בשר עוף, קמח בשר, hydrolysed חלבון אורז, שמן דגים, אפונה, שמרים (מיובש, 0.1%, קולוסטרום (0,3%), אשלגן כלורי, נתרן כלורי, 1%), עולש (מיובש). ערכים תזונתיים: חלבון 25%, שומן 13%, סיבים גולמיים 2.5%, אפר גולמי 7.3%, סידן 1.3%, זרחן 0.95%.</g:description>
-      <g:link>https://gurimbakfar.co.il/product/bvsh-gvnyvr-kbsh-vavrz-lgvry-klbym-mgza-bynvny-johl9p</g:link>
-      <g:item_group_id>f7af80bf-b4a4-41e3-b77c-7ebde5f94101</g:item_group_id>
-      <g:image_link>https://gurimbakfar.co.il/assets/product-enhanced-1784844989085-yryiw7.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>299.00 ILS</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>bosch</g:brand>
-      <g:product_type>מזון יבש</g:product_type>
-    </item>
-    <item>
       <g:id>b3ddc539-aa39-4ae8-a68d-a38aa28758c0</g:id>
       <g:title>טריפל קראון לכלב בוגר עוף 14 ק&quot;ג</g:title>
       <g:description>‏רכיבים: דגנים (5% אורז, 20% תירס), בשר ומוצרי לוואי מהחי (10% עוף), שמנים ושומנים (10% שומן עופות), תוצרי לוואי ממקור צמחי, תוצרי לוואי של דגים ודגים, חומרים מינרליים, פירות (תפוח 1000 מ&quot;ג/ק&quot;ג ואוכמניות 1000 מ&quot;ג/ק&quot;ג) 500 מ&quot;ג/ק&quot;ג. ערכים תזונתיים: חלבון גולמי: 27% – שמנים גולמיים ושומנים: 15% – סיבים גולמיים: 2% – חומר לא אורגני: 8% – לחות 10% – סידן – 2% – זרחן 1.30%.</g:description>
@@ -1017,6 +1017,18 @@
       <g:image_link>https://gurimbakfar.co.il/assets/product-enhanced-1783492499432-3yx6mn.webp</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>259.00 ILS</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>טריפל קראון</g:brand>
+      <g:product_type>מזון יבש</g:product_type>
+    </item>
+    <item>
+      <g:id>0014ab6c-0f3e-41c4-874a-14b111e130cc</g:id>
+      <g:title>טריפל קראון סלמון היפואלרגני 14 ק&quot;ג</g:title>
+      <g:description>מרכיבים סלמון (סלמון מיובש, 10% סלמון טרי, סלמון הידרוליזט). תירס. אורז 15%. גלוטן תירס. שמן ציפורים. תפוח אדמה 7%. אורז סובין.מוצרים מן הצומח. סלק. שמרים. חומרים מינרלים. עוֹלֶשׁ. שמרים (מקור MOS). גלוקוזאמין. יוקה שידיגרה. כונדרויטין ערכים תזונתיים: ‏חלבון גולמי‏ 28% ‏שמנים ושומנים גולמיים‏ 17% ‏סיבים גולמיים‏ 3,5% ‏אפר גולמי‏ 7% ‏סידן‏ 1.4% ‏זרחן‏ 0,9%</g:description>
+      <g:link>https://gurimbakfar.co.il/product/trypl-kravn-slmvn-hypvalrgny-14-kg-tkhlkd</g:link>
+      <g:image_link>https://gurimbakfar.co.il/assets/product-1783492147669-ht1t6c.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>299.00 ILS</g:price>
       <g:condition>new</g:condition>
       <g:brand>טריפל קראון</g:brand>
       <g:product_type>מזון יבש</g:product_type>
@@ -1400,18 +1412,6 @@
       <g:product_type>כלי אוכל ושתייה</g:product_type>
     </item>
     <item>
-      <g:id>0014ab6c-0f3e-41c4-874a-14b111e130cc</g:id>
-      <g:title>טריפל קראון סלמון היפואלרגני 14 ק&quot;ג</g:title>
-      <g:description>מרכיבים סלמון (סלמון מיובש, 10% סלמון טרי, סלמון הידרוליזט). תירס. אורז 15%. גלוטן תירס. שמן ציפורים. תפוח אדמה 7%. אורז סובין.מוצרים מן הצומח. סלק. שמרים. חומרים מינרלים. עוֹלֶשׁ. שמרים (מקור MOS). גלוקוזאמין. יוקה שידיגרה. כונדרויטין ערכים תזונתיים: ‏חלבון גולמי‏ 28% ‏שמנים ושומנים גולמיים‏ 17% ‏סיבים גולמיים‏ 3,5% ‏אפר גולמי‏ 7% ‏סידן‏ 1.4% ‏זרחן‏ 0,9%</g:description>
-      <g:link>https://gurimbakfar.co.il/product/trypl-kravn-slmvn-hypvalrgny-14-kg-tkhlkd</g:link>
-      <g:image_link>https://gurimbakfar.co.il/assets/product-1783492147669-ht1t6c.webp</g:image_link>
-      <g:availability>in_stock</g:availability>
-      <g:price>299.00 ILS</g:price>
-      <g:condition>new</g:condition>
-      <g:brand>טריפל קראון</g:brand>
-      <g:product_type>מזון יבש</g:product_type>
-    </item>
-    <item>
       <g:id>db0ab119-0554-4225-8baa-9e2c4dd60ae5</g:id>
       <g:title>טריפל קראון לכלב ענק עוף 14 ק&quot;ג</g:title>
       <g:description>מרכיבים ‏בשר ומוצרים מן החי (עוף טרי 10% וכבד עופות שעבר הידרוליזה 2%), דגנים (תירס 10% ואורז 10%), שמנים ושומנים (שומן עופות), מוצרים מהצומח (עיסת סלק 2% ו עולש 0.5%), דגים, שמרים (מקור של MOS 0.1%), ביצים, חומרים מינרלים, יוקה schidigera, גלוקוזאמין וכונדרואיטין. ‏ערכים תזונתיים: ‏חלבון גולמי 24% – שמנים גולמיים ושומנים 14% – סיבים גולמיים 3% – אפר גולמי 8.5% – סידן 1.7% – התאמה של 1.2%</g:description>
@@ -1475,10 +1475,22 @@
       <g:product_type>מזון יבש</g:product_type>
     </item>
     <item>
-      <g:id>25de8bdd-f48e-4c8b-920d-77da1fe17ba4</g:id>
-      <g:title>סמס פילד/Sam&apos;s Field גורים גזע גדול עוף 13 ק&quot;ג</g:title>
+      <g:id>f969c8d3-5663-4b4f-9fb9-14fce4d5897b</g:id>
+      <g:title>סמס פילד/Sam&apos;s Field גורים גזע גדול 13 ק&quot;ג</g:title>
       <g:description>מזון לכלבים גורים מגזע גדול עד גיל שנתיים על בסיס עוף טרי ותפוח אדמה. סמס פילד/Sam&apos;s Field מזון מופחת דגנים עם 65% בשר עוף טרי, פירות וירקות.</g:description>
-      <g:link>https://gurimbakfar.co.il/product/sms-pyldsams-field-gvrym-gza-gdvl-avp-13-kg-3k6asr</g:link>
+      <g:link>https://gurimbakfar.co.il/product/sms-pyldsams-field-gvrym-gza-gdvl-13-kg-uw7b7u</g:link>
+      <g:image_link>https://gurimbakfar.co.il/assets/product-ai-fit-1796333105715-02g2wj.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>0.00 ILS</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>סמס פילד</g:brand>
+      <g:product_type>מזון יבש</g:product_type>
+    </item>
+    <item>
+      <g:id>25de8bdd-f48e-4c8b-920d-77da1fe17ba4</g:id>
+      <g:title>סמס פילד/Sam&apos;s Field גורים  עוף ותפוחי אדמה 13 ק&quot;ג</g:title>
+      <g:description>סמס פילד פאפי עוף (מזון יבש לגורי כלבים) : סדרת מזון יבש לגורים המיועדת לתזונה מותאמת וכוללת מרכיבים טבעיים וויטמינים/מינרלים לגדילה.</g:description>
+      <g:link>https://gurimbakfar.co.il/product/sms-pyldsams-field-gvrym-avp-vtpvchy-admh-13-kg-ntbbot</g:link>
       <g:image_link>https://gurimbakfar.co.il/assets/product-ai-fit-1796331085914-mtte8.webp</g:image_link>
       <g:availability>in_stock</g:availability>
       <g:price>299.00 ILS</g:price>
