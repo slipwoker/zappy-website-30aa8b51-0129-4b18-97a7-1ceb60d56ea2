@@ -73,7 +73,16 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 259** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+**Total active products: 260** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+
+### מזון לגורים 7.5 ק"ג Bosch HPC Puppy
+https://gurimbakfar.co.il/product/mzvn-lgvrym-75-kg-bosch-hpc-puppy-4rhilj
+- Price: 199.00 ILS
+- Availability: In stock
+- Category: מזון יבש
+- Brand: BOSCH
+- Description: מזון המיועד לגורי כלבים מגיל 3 שבועות (שלב הגמילה מחלב אם) ועד גיל 4 חודשים.
+- Image: https://gurimbakfar.co.il/assets/product-1796551029246-88sj8.webp
 
 ### פרו פלאן SENSITIVE SKIN סלמון 14 ק"ג לכלבים בוגרים בינוניים עם עור רגיש
 https://gurimbakfar.co.il/product/prv-plan-sensitive-skin-slmvn-14-kg-lklbym-bvgrym-bynvnyym-k8rw2m
@@ -103,7 +112,7 @@ https://gurimbakfar.co.il/product/prv-plan-everyday-nutrition-mzvn-ybsh-vmla-lkl
 - Image: https://gurimbakfar.co.il/assets/product-ai-fit-1796325502648-qfw0hn.webp
 
 ### פרו פלאן SENSITIVE SKIN עור בריא לכלבים 3 ק"ג
-https://gurimbakfar.co.il/product/prv-plan-sensitive-skin-avr-brya-lklbym-3-kg-nfyia4
+https://gurimbakfar.co.il/product/prv-plan-sensitive-skin-avr-brya-lklbym-3-kg-e7rp15
 - Price: 139.00 ILS
 - Availability: In stock
 - Category: מזון יבש
@@ -1653,13 +1662,6 @@ https://gurimbakfar.co.il/product/bkbvk-shtyyh-nyyd-400-ml-freedog-q6b9a8
 - Brand: freedog
 - Description: בקבוק שתייה נייד לכלב, אידאלי כאשר אתה יוצא לטיול או סיבוב עם הכלב שלך. מאפשר שתיה נוחה ומבטיח אספקת מים טרייה לחיית המחמד שלך.
 - Image: https://gurimbakfar.co.il/assets/product-1782208603069-q2we7.webp
-
-### צעצוע קטיפה זחל לחתול/כלב 
-https://gurimbakfar.co.il/product/tsatsva-ktyph-zchl-lchtvlklb-196757
-- Price: 25.00 ILS
-- Availability: In stock
-- Category: צעצועים
-- Image: https://gurimbakfar.co.il/assets/product-enhanced-1782208360612-sk8ow.webp
 
 ---
 

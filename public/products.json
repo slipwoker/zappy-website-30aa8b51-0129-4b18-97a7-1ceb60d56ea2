@@ -1,10 +1,38 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-06T09:31:27.192Z",
+  "generated_at": "2026-12-06T10:08:50.341Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
-  "count": 259,
+  "count": 260,
   "products": [
+    {
+      "id": "bd33e07a-2c72-4466-bcd2-3ea08dcf16f7",
+      "slug": "mzvn-lgvrym-75-kg-bosch-hpc-puppy-4rhilj",
+      "name": "מזון לגורים 7.5 ק\"ג Bosch HPC Puppy",
+      "name_translations": {
+        "en": "Puppy Food 7.5 kg Bosch HPC Puppy",
+        "he": "מזון לגורים 7.5 ק\"ג Bosch HPC Puppy",
+        "ru": "Корм для щенков 7.5 кг Bosch HPC Puppy"
+      },
+      "description": "<p>מזון שפותח במיוחד כדי לספק לגורי כלבים את כל הצרכים התזונתיים שלהם בתקופת הגדילה החשובה ביותר.</p><p>המזון מיועד לגורים מגיל הגמילה ועד גיל כ־4 חודשים, ומהווה בסיס מצוין להתפתחות בריאה כבר מהשלבים הראשונים.</p><p></p><p>הפורמולה מבוססת על חומרי גלם איכותיים שנבחרו בקפידה כדי לספק חלבון איכותי, אנרגיה זמינה, ויטמינים ומינרלים החיוניים להתפתחות השרירים,</p><p>העצמות ומערכת החיסון.</p><p></p><p>המזון מועשר בקולוסטרום (Colostrum), רכיב טבעי התומך במערכת החיסון, וכן בתמצית מולים ירוקי שפה (Green-Lipped Mussel Extract)</p><p>המסייעת בשמירה על בריאות המפרקים והסחוס בתקופת הגדילה.</p><p></p><p>הכופתיות מותאמות במיוחד ללסתות הקטנות של גורים, קלות ללעיסה ובעלות נעכלות גבוהה, המסייעת לספיגה מיטבית של רכיבי התזונה.</p><p></p><p>Bosch Puppy מיוצר בגרמניה תחת תקני איכות מחמירים, אינו מכיל חיטה ומתאים להזנה יומיומית של גורים מכל הגזעים.</p>",
+      "short_description": "מזון המיועד לגורי כלבים מגיל 3 שבועות (שלב הגמילה מחלב אם) ועד גיל 4 חודשים.",
+      "sku": null,
+      "brand": "BOSCH",
+      "price": 199,
+      "base_price": 199,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://gurimbakfar.co.il/assets/product-1796551029246-88sj8.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/mzvn-lgvrym-75-kg-bosch-hpc-puppy-4rhilj",
+      "categories": [
+        "מזון יבש"
+      ],
+      "updated_at": "2026-12-06T10:06:15.767Z"
+    },
     {
       "id": "dfb398af-1826-4b00-a552-d2cb2b312583",
       "slug": "prv-plan-sensitive-skin-slmvn-14-kg-lklbym-bvgrym-bynvnyym-k8rw2m",
@@ -91,12 +119,12 @@
     },
     {
       "id": "1a64951e-1239-4439-b2e2-57bcbbe40065",
-      "slug": "prv-plan-sensitive-skin-avr-brya-lklbym-3-kg-nfyia4",
+      "slug": "prv-plan-sensitive-skin-avr-brya-lklbym-3-kg-e7rp15",
       "name": "פרו פלאן SENSITIVE SKIN עור בריא לכלבים 3 ק\"ג",
       "name_translations": {
-        "en": "Pro Plan Healthy Skin for Dogs SENSITIVE SKIN Complete Dry Dog Food 3 kg",
-        "he": "פרו פלאן עור בריא לכלבים SENSITIVE SKIN מזון יבש ומלא לכלבים 3 ק\"ג",
-        "ru": "Про План здоровая кожа для собак SENSITIVE SKIN сухой полнорационный корм для собак 3 кг"
+        "en": "Pro Plan SENSITIVE SKIN Healthy Skin for Dogs 3 kg",
+        "he": "פרו פלאן SENSITIVE SKIN עור בריא לכלבים 3 ק\"ג",
+        "ru": "Про План SENSITIVE SKIN здоровая кожа для собак 3 кг"
       },
       "description": "<ul><li>מתאים לכלבים הסובלים מסימפטומים הנובעים מרגישות למרכיבי מזון</li><li>מסייע בהפחתת תחושות אי הנוחות בעור הנובעת מרגישות למזון הודות למקור החלבון (יותר מ-90% סלמון) ולרכיבים כמו אבץ, חומצות שומן חיוניות וויטמינים</li><li>מוכח קלינית כתורם בשמירה על עור בריא</li><li>מכיל רמה אופטימלית של אומגה 3 ו-6, העוזרת לשמירה על פרווה מבריקה ומניעת קשקשים</li><li>מסייע בהגנה על בריאות השיניים והחניכיים</li></ul>",
       "short_description": "מזון יבש לכלבים בוגרים הסובלים מרגישות בעור או במערכת העיכול",
@@ -111,11 +139,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/prv-plan-sensitive-skin-avr-brya-lklbym-3-kg-nfyia4",
+      "url": "https://gurimbakfar.co.il/product/prv-plan-sensitive-skin-avr-brya-lklbym-3-kg-e7rp15",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:38:58.429Z"
+      "updated_at": "2026-12-06T09:56:29.853Z"
     },
     {
       "id": "51511fcc-940f-44c8-9e27-e40953af9b82",

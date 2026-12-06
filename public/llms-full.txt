@@ -7605,6 +7605,16 @@ Description: מדיניות המשלוחים שלנו - זמני אספקה, ע�
 
 ## Product Catalog
 
+### מזון לגורים 7.5 ק"ג Bosch HPC Puppy
+URL: https://gurimbakfar.co.il/product/mzvn-lgvrym-75-kg-bosch-hpc-puppy-4rhilj
+Price: 199.00 ILS
+Availability: In stock
+Brand: BOSCH
+
+מזון שפותח במיוחד כדי לספק לגורי כלבים את כל הצרכים התזונתיים שלהם בתקופת הגדילה החשובה ביותר. המזון מיועד לגורים מגיל הגמילה ועד גיל כ־4 חודשים, ומהווה בסיס מצוין להתפתחות בריאה כבר מהשלבים הראשונים. הפורמולה מבוססת על חומרי גלם איכותיים שנבחרו בקפידה כדי לספק חלבון איכותי, אנרגיה זמינה, ויטמינים ומינרלים החיוניים להתפתחות השרירים, העצמות ומערכת החיסון. המזון מועשר בקולוסטרום (Colostrum), רכיב טבעי התומך במערכת החיסון, וכן בתמצית מולים ירוקי שפה (Green-Lipped Mussel Extract) המסייעת בשמירה על בריאות המפרקים והסחוס בתקופת הגדילה. הכופתיות מותאמות במיוחד ללסתות הקטנות של גורים, קלות ללעיסה ובעלות נעכלות גבוהה, המסייעת לספיגה מיטבית של רכיבי התזונה. Bosch Puppy מיוצר בגרמניה תחת תקני איכות מחמירים, אינו מכיל חיטה ומתאים להזנה יומיומית של גורים מכל הגזעים.
+
+---
+
 ### פרו פלאן SENSITIVE SKIN סלמון 14 ק"ג לכלבים בוגרים בינוניים עם עור רגיש
 URL: https://gurimbakfar.co.il/product/prv-plan-sensitive-skin-slmvn-14-kg-lklbym-bvgrym-bynvnyym-k8rw2m
 Price: 299.00 ILS
@@ -7636,7 +7646,7 @@ Brand: פרו פלאן
 ---
 
 ### פרו פלאן SENSITIVE SKIN עור בריא לכלבים 3 ק"ג
-URL: https://gurimbakfar.co.il/product/prv-plan-sensitive-skin-avr-brya-lklbym-3-kg-nfyia4
+URL: https://gurimbakfar.co.il/product/prv-plan-sensitive-skin-avr-brya-lklbym-3-kg-e7rp15
 Price: 139.00 ILS
 Availability: In stock
 Brand: פרו פלאן
