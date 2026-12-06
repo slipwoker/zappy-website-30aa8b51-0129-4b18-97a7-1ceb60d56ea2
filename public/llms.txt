@@ -73,7 +73,23 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 268** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+**Total active products: 270** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+
+### פלזיר מעדן פטה לכלבים בקר, לבבות וירקות 150 גר'
+https://gurimbakfar.co.il/product/plzyr-madn-pth-lklbym-bkr-lbbvt-vyrkvt-150-gr-x22ojg
+- Price: 6.50 ILS
+- Availability: In stock
+- Category: שימורים ומעדנים
+- Description: מזון רטוב לכלבים בוגרים של המותג הצרפתי Les Repas Plaisir בטעם בקר, לבבות וירקות במשקל 150 גר' ללא דגנים, ללא צבעי מאכל, מקור לוויטמינים.
+- Image: https://gurimbakfar.co.il/assets/product-ai-fit-1796580788227-18it2m.webp
+
+###  פלזיר מעדן פטה לכלבים חזיר וירקות 100 גר'
+https://gurimbakfar.co.il/product/plzyr-madn-pth-lklbym-chzyr-vyrkvt-100-gr-nphywl
+- Price: 5.00 ILS
+- Availability: In stock
+- Category: שימורים ומעדנים
+- Description: מזון רטוב לכלבים בוגרים של המותג הצרפתי Les Repas Plaisir בטעם חזיר וירקות במשקל 100 גר' ללא דגנים, ללא צבעי מאכל, מקור לוויטמינים.
+- Image: https://gurimbakfar.co.il/assets/product-ai-fit-1796580583841-rwwzw.webp
 
 ### לנדה כלב מיני דג ובשר 2 ק"ג
 https://gurimbakfar.co.il/product/lndh-klb-myny-dg-vbshr-2-kg-g5nuzy
@@ -1661,20 +1677,6 @@ https://gurimbakfar.co.il/product/hnrys-kvbyvt-avp-am-blvbry-24i2fj
 - Availability: Out of stock
 - Category: חטיפים טבעיים
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1783278813367-whohfk.webp
-
-### מסרק פרמינטור M
-https://gurimbakfar.co.il/product/msrk-prmyntvr-m-vubdfo
-- Price: 85.00 ILS
-- Availability: In stock
-- Category: מוצרי טיפוח
-- Image: https://gurimbakfar.co.il/assets/product-1782210960032-yvn0ah.webp
-
-### משטח ליקוק 17.7*16.3 ס"מ freedog
-https://gurimbakfar.co.il/product/mshtch-lykvk-177163-sm-freedog-cgxl3o
-- Price: 50.00 ILS
-- Availability: In stock
-- Category: כלי אוכל ושתייה
-- Image: https://gurimbakfar.co.il/assets/product-enhanced-1782210671516-1dfw9u.webp
 
 ---
 

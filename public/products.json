@@ -1,10 +1,66 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-06T17:55:06.317Z",
+  "generated_at": "2026-12-06T18:21:58.928Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
-  "count": 268,
+  "count": 270,
   "products": [
+    {
+      "id": "98e5b6df-2065-474d-8c75-e69c6613b2ee",
+      "slug": "plzyr-madn-pth-lklbym-bkr-lbbvt-vyrkvt-150-gr-x22ojg",
+      "name": "פלזיר מעדן פטה לכלבים בקר, לבבות וירקות 150 גר'",
+      "name_translations": {
+        "en": "Plaisir Pâté Delicacy for Dogs Beef, Hearts and Vegetables 150g",
+        "he": "פלזיר מעדן פטה לכלבים בקר, לבבות וירקות 150 גר'",
+        "ru": "Plaisir паштет-деликатес для собак говядина, сердца и овощи 150 г"
+      },
+      "description": "",
+      "short_description": "מזון רטוב לכלבים בוגרים של המותג הצרפתי Les Repas Plaisir בטעם בקר, לבבות וירקות במשקל 150 גר'\nללא דגנים, ללא צבעי מאכל, מקור לוויטמינים.",
+      "sku": null,
+      "brand": null,
+      "price": 6.5,
+      "base_price": 6.5,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://gurimbakfar.co.il/assets/product-ai-fit-1796580788227-18it2m.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/plzyr-madn-pth-lklbym-bkr-lbbvt-vyrkvt-150-gr-x22ojg",
+      "categories": [
+        "שימורים ומעדנים"
+      ],
+      "updated_at": "2026-12-06T18:18:19.170Z"
+    },
+    {
+      "id": "47b034a6-d930-4003-8d17-c759b29b9524",
+      "slug": "plzyr-madn-pth-lklbym-chzyr-vyrkvt-100-gr-nphywl",
+      "name": " פלזיר מעדן פטה לכלבים חזיר וירקות 100 גר'",
+      "name_translations": {
+        "en": "Plaisir Pâté Delicacy for Dogs Pork and Vegetables 100g",
+        "he": " פלזיר מעדן פטה לכלבים חזיר וירקות 100 גר'",
+        "ru": "Plaisir паштет-деликатес для собак свинина и овощи 100 г"
+      },
+      "description": "",
+      "short_description": "מזון רטוב לכלבים בוגרים של המותג הצרפתי Les Repas Plaisir בטעם חזיר וירקות במשקל 100 גר'\nללא דגנים, ללא צבעי מאכל, מקור לוויטמינים.",
+      "sku": null,
+      "brand": null,
+      "price": 5,
+      "base_price": 5,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://gurimbakfar.co.il/assets/product-ai-fit-1796580583841-rwwzw.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/plzyr-madn-pth-lklbym-chzyr-vyrkvt-100-gr-nphywl",
+      "categories": [
+        "שימורים ומעדנים"
+      ],
+      "updated_at": "2026-12-06T18:10:22.981Z"
+    },
     {
       "id": "6341bf05-fd96-4dbf-b5e2-b10a296f25e6",
       "slug": "lndh-klb-myny-dg-vbshr-2-kg-g5nuzy",
