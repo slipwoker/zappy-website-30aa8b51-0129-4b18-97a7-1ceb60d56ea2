@@ -73,7 +73,25 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 262** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+**Total active products: 264** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+
+### פרימיל כלב סופר פרימיום מיני 2.5 ק"ג
+https://gurimbakfar.co.il/product/prymyl-klb-svpr-prymyvm-myny-25-kg-r4tx25
+- Price: 119.00 ILS
+- Availability: In stock
+- Category: מזון יבש
+- Brand: פרימיל
+- Description: פרימיל מזון סופר פרימיום לכלבים מגזע קטן על בסיס ברווז וטונה.
+- Image: https://gurimbakfar.co.il/assets/product-ai-fit-1796572314213-0d4bhm.webp
+
+### פרימיל כלב סופר פרימיום ג'וניור 2.5 ק"ג
+https://gurimbakfar.co.il/product/prymyl-klb-svpr-prymyvm-gvnyvr-25-kg-qhqxfj
+- Price: 119.00 ILS
+- Availability: In stock
+- Category: מזון יבש
+- Brand: פרימיל
+- Description: פרימיל ג'וניור הינו מזון יבש מלא עבור גורים וכלבים צעירים.
+- Image: https://gurimbakfar.co.il/assets/product-ai-fit-1796571932836-x2o1j6.webp
 
 ### פרימיל כלב סופר פרימיום אטלנטיק 2.5 ק"ג
 https://gurimbakfar.co.il/product/prymyl-klb-svpr-prymyvm-atlntyk-25-kg-z0yy4x
@@ -1650,20 +1668,6 @@ https://gurimbakfar.co.il/product/kart-haklh-aytyt-lklbym-1818-sm-freedog-enrzlq
 - Availability: In stock
 - Category: כלי אוכל ושתייה
 - Image: https://gurimbakfar.co.il/assets/product-1782209145825-hncdfh.webp
-
-### משחק חבל כדור 7 ס"מ
-https://gurimbakfar.co.il/product/mshchk-chbl-kdvr-7-sm-wa81nt
-- Price: 30.00 ILS
-- Availability: In stock
-- Category: צעצועים
-- Image: https://gurimbakfar.co.il/assets/product-enhanced-1782208954402-u2j5e4.webp
-
-### תרנגול לטקס מצפצף
-https://gurimbakfar.co.il/product/trngvl-ltks-mtsptsp-nvv5yg
-- Price: 35.00 ILS
-- Availability: In stock
-- Category: צעצועים
-- Image: https://gurimbakfar.co.il/assets/product-1782208881783-bklzif.webp
 
 ---
 

@@ -1,10 +1,66 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-06T11:59:44.936Z",
+  "generated_at": "2026-12-06T15:55:04.934Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
-  "count": 262,
+  "count": 264,
   "products": [
+    {
+      "id": "82b92b5d-bca2-4776-bbe0-8973942b7efa",
+      "slug": "prymyl-klb-svpr-prymyvm-myny-25-kg-r4tx25",
+      "name": "פרימיל כלב סופר פרימיום מיני 2.5 ק\"ג",
+      "name_translations": {
+        "en": "Primeal Dog Super Premium Mini 2.5 kg",
+        "he": "פרימיל כלב סופר פרימיום מיני 2.5 ק\"ג",
+        "ru": "Primeal собака супер премиум мини 2.5 кг"
+      },
+      "description": "<p class=\"ql-align-justify\">מזון מלא לגורים ולכלבים מבוגרים מגזעים קטנים. עשיר במרכיבי מאקרו ומיקרו נדרשים וכן ניתנים לעיכול גבוהים וקלים חלבונים המתקבלים מבשרים באיכות הגבוהה ביותר.</p><p class=\"ql-align-justify\">מקור טבעי לחומצות שומן אומגה 6 ו-3, במיוחד EPA ו-DHA, כמו גם קבוצה</p><p class=\"ql-align-justify\">ויטמינים מקבוצת B, מספקים צמיחה תקינה של כלבים וראשוני ומשניים יוצאי דופן ברק וצמיגות שיער. זה לא משנה את צבע השיער של כלבים לבנים.</p><p></p>",
+      "short_description": "פרימיל מזון סופר פרימיום לכלבים מגזע קטן על בסיס ברווז וטונה.",
+      "sku": null,
+      "brand": "פרימיל",
+      "price": 119,
+      "base_price": 119,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://gurimbakfar.co.il/assets/product-ai-fit-1796572314213-0d4bhm.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/prymyl-klb-svpr-prymyvm-myny-25-kg-r4tx25",
+      "categories": [
+        "מזון יבש"
+      ],
+      "updated_at": "2026-12-06T15:53:03.541Z"
+    },
+    {
+      "id": "c87086f7-c299-4fd8-9932-ba49dcaefcce",
+      "slug": "prymyl-klb-svpr-prymyvm-gvnyvr-25-kg-qhqxfj",
+      "name": "פרימיל כלב סופר פרימיום ג'וניור 2.5 ק\"ג",
+      "name_translations": {
+        "en": "Primeal Dog Super Premium Junior 2.5 kg",
+        "he": "פרימיל כלב סופר פרימיום ג'וניור 2.5 ק\"ג",
+        "ru": "Primeal собака супер премиум Junior 2.5 кг"
+      },
+      "description": "<p class=\"ql-align-justify\">מזון מלא לגורים ולכלבים צעירים.</p><p class=\"ql-align-justify\">עשיר במרכיבי מאקרו ומיקרו, חומצות אמינו מאוזנות היטב תוכן עם חומצות שומן איכותיות, פרוקטואליגוסכרידים טבעיים ומנווליגוסכרידים המספקים ניצול מעולה ועיכול מזון המסייע לצמיחה ובנייה תקינה של העצמות.</p><p class=\"ql-align-justify\">איזון של חומצות שומן אומגה 6 ו-3, DHA מועיל במיוחד להפחתת מתח בכלבים צעירים.</p><p></p>",
+      "short_description": "פרימיל ג'וניור הינו מזון יבש מלא עבור גורים וכלבים צעירים. ",
+      "sku": null,
+      "brand": "פרימיל",
+      "price": 119,
+      "base_price": 119,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://gurimbakfar.co.il/assets/product-ai-fit-1796571932836-x2o1j6.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/prymyl-klb-svpr-prymyvm-gvnyvr-25-kg-qhqxfj",
+      "categories": [
+        "מזון יבש"
+      ],
+      "updated_at": "2026-12-06T15:48:26.233Z"
+    },
     {
       "id": "064d322f-bba7-4f38-a07b-705d97ce0f67",
       "slug": "prymyl-klb-svpr-prymyvm-atlntyk-25-kg-z0yy4x",
