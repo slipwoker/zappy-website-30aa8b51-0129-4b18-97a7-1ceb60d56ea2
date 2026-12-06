@@ -1,10 +1,38 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-06T15:55:04.934Z",
+  "generated_at": "2026-12-06T16:31:22.431Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
-  "count": 264,
+  "count": 265,
   "products": [
+    {
+      "id": "43e59726-3b43-4b6d-8f90-6ced6ed9e4fb",
+      "slug": "lndh-avrbn-myny-gvrym-2-kg-l4gn6l",
+      "name": "לנדה אורבן מיני גורים 2 ק\"ג",
+      "name_translations": {
+        "en": "Landa Urban Mini Puppies 2 kg",
+        "he": "לנדה אורבן מיני גורים 2 ק\"ג",
+        "ru": "Landa Urban Mini Puppies 2 кг"
+      },
+      "description": "",
+      "short_description": "מזון יבש לנדה אורבן לגורים מגזע קטן באריזת 2 ק\"ג מיועד לגורים מגזעים קטנים, מבוסס על שילוב עוף, חזיר ובשר בקר (40%), ומכיל רכיבים תומכי גדילה, עיכול ומפרקים (כגון FAEC Complete, גלוקוזאמין, כונדרויטין, אורז, שעורה ותירס)",
+      "sku": null,
+      "brand": "לנדה",
+      "price": 119,
+      "base_price": 119,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://gurimbakfar.co.il/assets/product-ai-fit-1796573926065-3i6yz.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/lndh-avrbn-myny-gvrym-2-kg-l4gn6l",
+      "categories": [
+        "מזון יבש"
+      ],
+      "updated_at": "2026-12-06T16:29:21.043Z"
+    },
     {
       "id": "82b92b5d-bca2-4776-bbe0-8973942b7efa",
       "slug": "prymyl-klb-svpr-prymyvm-myny-25-kg-r4tx25",

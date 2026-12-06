@@ -73,7 +73,16 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 264** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+**Total active products: 265** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+
+### לנדה אורבן מיני גורים 2 ק"ג
+https://gurimbakfar.co.il/product/lndh-avrbn-myny-gvrym-2-kg-l4gn6l
+- Price: 119.00 ILS
+- Availability: In stock
+- Category: מזון יבש
+- Brand: לנדה
+- Description: מזון יבש לנדה אורבן לגורים מגזע קטן באריזת 2 ק"ג מיועד לגורים מגזעים קטנים, מבוסס על שילוב עוף, חזיר ובשר בקר (40%), ומכיל רכיבים תומכי גדילה, עיכול ומפרקים (כגון FAEC Complete, גלוקוזאמין, כונדרויטין, אורז, שעורה ותירס)
+- Image: https://gurimbakfar.co.il/assets/product-ai-fit-1796573926065-3i6yz.webp
 
 ### פרימיל כלב סופר פרימיום מיני 2.5 ק"ג
 https://gurimbakfar.co.il/product/prymyl-klb-svpr-prymyvm-myny-25-kg-r4tx25
@@ -1661,13 +1670,6 @@ https://gurimbakfar.co.il/product/tsatsva-laysh-tsmyg-chbl-1iqwou
 - Availability: In stock
 - Category: צעצועים
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1783278887184-p4jyfb.webp
-
-### קערת האכלה איטית לכלבים 18*18 ס"מ freedog
-https://gurimbakfar.co.il/product/kart-haklh-aytyt-lklbym-1818-sm-freedog-enrzlq
-- Price: 60.00 ILS
-- Availability: In stock
-- Category: כלי אוכל ושתייה
-- Image: https://gurimbakfar.co.il/assets/product-1782209145825-hncdfh.webp
 
 ---
 
