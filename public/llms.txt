@@ -73,7 +73,16 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 265** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+**Total active products: 266** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+
+### לנדה כלב מיני סלמון אטלנטי 2 ק"ג
+https://gurimbakfar.co.il/product/lndh-klb-myny-slmvn-atlnty-2-kg-j3r8ai
+- Price: 119.00 ILS
+- Availability: In stock
+- Category: מזון יבש
+- Brand: לנדה 
+- Description: לנדה מיני-מזון לכלבים ללא דגנים לגזע קטן על בסיס סלמון
+- Image: https://gurimbakfar.co.il/assets/product-ai-fit-1796577865527-99nwca.webp
 
 ### לנדה אורבן מיני גורים 2 ק"ג
 https://gurimbakfar.co.il/product/lndh-avrbn-myny-gvrym-2-kg-l4gn6l
@@ -1663,13 +1672,6 @@ https://gurimbakfar.co.il/product/papy-rvl-i5dq1s
 - Availability: In stock
 - Category: צעצועים
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1782209581919-mie7ia.webp
-
-### צעצוע לעיסה צמיג חבל
-https://gurimbakfar.co.il/product/tsatsva-laysh-tsmyg-chbl-1iqwou
-- Price: 30.00 ILS
-- Availability: In stock
-- Category: צעצועים
-- Image: https://gurimbakfar.co.il/assets/product-enhanced-1783278887184-p4jyfb.webp
 
 ---
 

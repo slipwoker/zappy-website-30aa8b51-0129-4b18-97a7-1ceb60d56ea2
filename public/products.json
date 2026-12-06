@@ -1,10 +1,38 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-06T16:31:22.431Z",
+  "generated_at": "2026-12-06T17:33:24.109Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
-  "count": 265,
+  "count": 266,
   "products": [
+    {
+      "id": "50121f41-3a34-40f5-9426-ad8b564436be",
+      "slug": "lndh-klb-myny-slmvn-atlnty-2-kg-j3r8ai",
+      "name": "לנדה כלב מיני סלמון אטלנטי 2 ק\"ג",
+      "name_translations": {
+        "en": "Lenda Dog Mini Atlantic Salmon 2 kg",
+        "he": "לנדה כלב מיני סלמון אטלנטי 2 ק\"ג",
+        "ru": "Landa корм для собак мини лосось атлантический 2 кг"
+      },
+      "description": "",
+      "short_description": "לנדה מיני-מזון לכלבים ללא דגנים לגזע קטן על בסיס סלמון ",
+      "sku": null,
+      "brand": "לנדה ",
+      "price": 119,
+      "base_price": 119,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://gurimbakfar.co.il/assets/product-ai-fit-1796577865527-99nwca.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/lndh-klb-myny-slmvn-atlnty-2-kg-j3r8ai",
+      "categories": [
+        "מזון יבש"
+      ],
+      "updated_at": "2026-12-06T17:31:18.441Z"
+    },
     {
       "id": "43e59726-3b43-4b6d-8f90-6ced6ed9e4fb",
       "slug": "lndh-avrbn-myny-gvrym-2-kg-l4gn6l",
