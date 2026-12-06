@@ -73,7 +73,24 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 266** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+**Total active products: 268** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+
+### לנדה כלב מיני דג ובשר 2 ק"ג
+https://gurimbakfar.co.il/product/lndh-klb-myny-dg-vbshr-2-kg-g5nuzy
+- Price: 119.00 ILS
+- Availability: In stock
+- Category: מזון יבש
+- Brand: לנדה
+- Image: https://gurimbakfar.co.il/assets/product-1796579352583-r8al2q.webp
+
+### לנדה כלב מיני היפואלרגני וללא דגנים 2 ק"ג
+https://gurimbakfar.co.il/product/lndh-klb-myny-hypvalrgny-vlla-dgnym-2-kg-0ovv92
+- Price: 119.00 ILS
+- Availability: In stock
+- Category: מזון יבש
+- Brand: לנדה
+- Description: לנדה-מזון לכלבים היפואלרגני ללא דגנים לגזע קטן
+- Image: https://gurimbakfar.co.il/assets/product-ai-fit-1796579255415-jeul4.webp
 
 ### לנדה כלב מיני סלמון אטלנטי 2 ק"ג
 https://gurimbakfar.co.il/product/lndh-klb-myny-slmvn-atlnty-2-kg-j3r8ai
@@ -84,8 +101,8 @@ https://gurimbakfar.co.il/product/lndh-klb-myny-slmvn-atlnty-2-kg-j3r8ai
 - Description: לנדה מיני-מזון לכלבים ללא דגנים לגזע קטן על בסיס סלמון
 - Image: https://gurimbakfar.co.il/assets/product-ai-fit-1796577865527-99nwca.webp
 
-### לנדה אורבן מיני גורים 2 ק"ג
-https://gurimbakfar.co.il/product/lndh-avrbn-myny-gvrym-2-kg-l4gn6l
+### לנדה כלב אורבן מיני גורים 2 ק"ג
+https://gurimbakfar.co.il/product/lndh-klb-avrbn-myny-gvrym-2-kg-3aytn4
 - Price: 119.00 ILS
 - Availability: In stock
 - Category: מזון יבש
@@ -1658,20 +1675,6 @@ https://gurimbakfar.co.il/product/mshtch-lykvk-177163-sm-freedog-cgxl3o
 - Availability: In stock
 - Category: כלי אוכל ושתייה
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1782210671516-1dfw9u.webp
-
-### משטח ליקוק 20*20 ס"מ freedog
-https://gurimbakfar.co.il/product/mshtch-lykvk-2020-sm-freedog-n3jji5
-- Price: 50.00 ILS
-- Availability: In stock
-- Category: כלי אוכל ושתייה
-- Image: https://gurimbakfar.co.il/assets/product-enhanced-1782209880627-k08s5i.webp
-
-### פאפי רול
-https://gurimbakfar.co.il/product/papy-rvl-i5dq1s
-- Price: 59.00 ILS
-- Availability: In stock
-- Category: צעצועים
-- Image: https://gurimbakfar.co.il/assets/product-enhanced-1782209581919-mie7ia.webp
 
 ---
 

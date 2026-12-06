@@ -7605,6 +7605,22 @@ Description: מדיניות המשלוחים שלנו - זמני אספקה, ע�
 
 ## Product Catalog
 
+### לנדה כלב מיני דג ובשר 2 ק"ג
+URL: https://gurimbakfar.co.il/product/lndh-klb-myny-dg-vbshr-2-kg-g5nuzy
+Price: 119.00 ILS
+Availability: In stock
+Brand: לנדה
+
+---
+
+### לנדה כלב מיני היפואלרגני וללא דגנים 2 ק"ג
+URL: https://gurimbakfar.co.il/product/lndh-klb-myny-hypvalrgny-vlla-dgnym-2-kg-0ovv92
+Price: 119.00 ILS
+Availability: In stock
+Brand: לנדה
+
+---
+
 ### לנדה כלב מיני סלמון אטלנטי 2 ק"ג
 URL: https://gurimbakfar.co.il/product/lndh-klb-myny-slmvn-atlnty-2-kg-j3r8ai
 Price: 119.00 ILS
@@ -7613,8 +7629,8 @@ Brand: לנדה
 
 ---
 
-### לנדה אורבן מיני גורים 2 ק"ג
-URL: https://gurimbakfar.co.il/product/lndh-avrbn-myny-gvrym-2-kg-l4gn6l
+### לנדה כלב אורבן מיני גורים 2 ק"ג
+URL: https://gurimbakfar.co.il/product/lndh-klb-avrbn-myny-gvrym-2-kg-3aytn4
 Price: 119.00 ILS
 Availability: In stock
 Brand: לנדה
