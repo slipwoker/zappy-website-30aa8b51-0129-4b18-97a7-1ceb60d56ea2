@@ -1,10 +1,38 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-06T10:08:50.341Z",
+  "generated_at": "2026-12-06T11:19:10.923Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
-  "count": 260,
+  "count": 261,
   "products": [
+    {
+      "id": "d26683a5-5e0e-49a4-8748-b876fe346a18",
+      "slug": "prymyl-klb-svpr-prymyvm-sanryyz-25-kg-6k6a7a",
+      "name": "פרימיל כלב סופר פרימיום סאנרייז 2.5 ק\"ג",
+      "name_translations": {
+        "en": "Primeal Dog Super Premium Sunrise 2.5 kg",
+        "he": "פרימיל כלב סופר פרימיום סאנרייז 2.5 ק\"ג",
+        "ru": "Primeal собака супер премиум Sunrise 2.5 кг"
+      },
+      "description": "<p>מזון מלא לחיזוק המערכת החיסונית אצל הכלבים, מיועד לכלבים רגישים ואלרגיים. עשיר במרכיבי מאקרו ומיקרו נדרשים ודגנים ללא גלוטן. האוכל מתאים לכל סוגי הכלבים ולכל הגדלים. יחס מאוזן של פרוקטואליגוסכרידים ומאנוליגוסכרידים עם מקור טבעי לקבוצת ויטמין B המספקים איכות שיער מעולה וניצול מקסימלי של מזון המספק מנת אנרגיה מאוזנת היטב בשילוב עם תפוחי אדמה, חומצות שומן אומגה 6 ו-3, מסייע בפתרון משקל עודף, אלרגיות ומתח.</p>",
+      "short_description": "פרימיל סאנרייז הוא מזון יבש סופר-פרימיום לכלבים בוגרים מכל הגזעים, המיועד במיוחד לכלבים רגישים או בעלי נטייה לאלרגיות",
+      "sku": null,
+      "brand": "פרימיל",
+      "price": 119,
+      "base_price": 119,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://gurimbakfar.co.il/assets/product-enhanced-1796555257688-puh0j.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/prymyl-klb-svpr-prymyvm-sanryyz-25-kg-6k6a7a",
+      "categories": [
+        "מזון יבש"
+      ],
+      "updated_at": "2026-12-06T11:17:13.931Z"
+    },
     {
       "id": "bd33e07a-2c72-4466-bcd2-3ea08dcf16f7",
       "slug": "mzvn-lgvrym-75-kg-bosch-hpc-puppy-4rhilj",
@@ -761,22 +789,22 @@
       "images": [
         "https://gurimbakfar.co.il/assets/product-ai-fit-1787735941368-r4s2zk.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
       "url": "https://gurimbakfar.co.il/product/wiggle-kvbyvt-kbd-bkr-myvbshvt-bhkpah-40-grm-htc0gd",
       "categories": [
         "חטיפים טבעיים"
       ],
-      "updated_at": "2026-11-20T13:06:33.530Z"
+      "updated_at": "2026-12-06T10:16:42.268Z"
     },
     {
       "id": "e7fb8730-4e3e-4881-ad3c-bce9d2590593",
-      "slug": "wiggle-kvbyvt-chzh-avp-myvbshvt-bhkpah-40-grm-kb6dhe",
+      "slug": "wiggle-kvbyvt-chzh-avp-myvbshvt-bhkpah-40-grm-6k46mp",
       "name": "WIGGLE קוביות חזה עוף מיובשות בהקפאה - 40 גרם",
       "name_translations": {
         "en": "WIGGLE Freeze-Dried Chicken Breast Cubes - 40g",
         "he": "WIGGLE קוביות חזה עוף מיובשות בהקפאה - 40 גרם",
-        "ru": "WIGGLE кубики куриной грудки сублимационной сушки - 40 г"
+        "ru": "WIGGLE Кубики куриной грудки сублимационной сушки - 40 г"
       },
       "description": "",
       "short_description": null,
@@ -789,22 +817,22 @@
       "images": [
         "https://gurimbakfar.co.il/assets/product-ai-fit-1787735493921-u9nv4.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/wiggle-kvbyvt-chzh-avp-myvbshvt-bhkpah-40-grm-kb6dhe",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://gurimbakfar.co.il/product/wiggle-kvbyvt-chzh-avp-myvbshvt-bhkpah-40-grm-6k46mp",
       "categories": [
         "חטיפים טבעיים"
       ],
-      "updated_at": "2026-11-20T13:06:34.683Z"
+      "updated_at": "2026-12-06T10:53:36.239Z"
     },
     {
       "id": "b00ed022-3848-42cd-8766-a42e4afca0be",
-      "slug": "wiggle-kvbyvt-kbd-brvvz-myvbshvt-bhkpah-40-grm-yoxqi6",
+      "slug": "wiggle-kvbyvt-kbd-brvvz-myvbshvt-bhkpah-40-grm-pe1lit",
       "name": "WIGGLE קוביות כבד ברווז מיובשות בהקפאה 40 גרם",
       "name_translations": {
         "en": "WIGGLE Freeze-Dried Duck Liver Cubes 40g",
         "he": "WIGGLE קוביות כבד ברווז מיובשות בהקפאה 40 גרם",
-        "ru": "WIGGLE кубики утиной печени сублимационной сушки 40 г"
+        "ru": "WIGGLE кубики утиной печени сублимационной сушки 40 грамм"
       },
       "description": "",
       "short_description": null,
@@ -817,17 +845,17 @@
       "images": [
         "https://gurimbakfar.co.il/assets/product-1787735334069-1du73n.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/wiggle-kvbyvt-kbd-brvvz-myvbshvt-bhkpah-40-grm-yoxqi6",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://gurimbakfar.co.il/product/wiggle-kvbyvt-kbd-brvvz-myvbshvt-bhkpah-40-grm-pe1lit",
       "categories": [
         "חטיפים טבעיים"
       ],
-      "updated_at": "2026-09-10T09:38:26.513Z"
+      "updated_at": "2026-12-06T10:54:32.665Z"
     },
     {
       "id": "0f54b7a7-1963-4b06-911d-33b301957f0b",
-      "slug": "wiggle-kvbyvt-slmvn-myvbshvt-bhkpah-40-grm-bfpiy9",
+      "slug": "wiggle-kvbyvt-slmvn-myvbshvt-bhkpah-40-grm-nruobl",
       "name": "WIGGLE קוביות סלמון מיובשות בהקפאה 40 גרם",
       "name_translations": {
         "en": "WIGGLE Freeze-Dried Salmon Cubes 40g",
@@ -845,13 +873,13 @@
       "images": [
         "https://gurimbakfar.co.il/assets/product-ai-fit-1787735279584-yf8w5j.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/wiggle-kvbyvt-slmvn-myvbshvt-bhkpah-40-grm-bfpiy9",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://gurimbakfar.co.il/product/wiggle-kvbyvt-slmvn-myvbshvt-bhkpah-40-grm-nruobl",
       "categories": [
         "חטיפים טבעיים"
       ],
-      "updated_at": "2026-10-12T19:55:18.904Z"
+      "updated_at": "2026-12-06T10:54:15.209Z"
     },
     {
       "id": "4a1031a6-d36c-48f4-9ccc-e70ec22cf8c9",

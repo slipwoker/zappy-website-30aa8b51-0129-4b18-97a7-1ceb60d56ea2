@@ -7605,6 +7605,16 @@ Description: מדיניות המשלוחים שלנו - זמני אספקה, ע�
 
 ## Product Catalog
 
+### פרימיל כלב סופר פרימיום סאנרייז 2.5 ק"ג
+URL: https://gurimbakfar.co.il/product/prymyl-klb-svpr-prymyvm-sanryyz-25-kg-6k6a7a
+Price: 119.00 ILS
+Availability: In stock
+Brand: פרימיל
+
+מזון מלא לחיזוק המערכת החיסונית אצל הכלבים, מיועד לכלבים רגישים ואלרגיים. עשיר במרכיבי מאקרו ומיקרו נדרשים ודגנים ללא גלוטן. האוכל מתאים לכל סוגי הכלבים ולכל הגדלים. יחס מאוזן של פרוקטואליגוסכרידים ומאנוליגוסכרידים עם מקור טבעי לקבוצת ויטמין B המספקים איכות שיער מעולה וניצול מקסימלי של מזון המספק מנת אנרגיה מאוזנת היטב בשילוב עם תפוחי אדמה, חומצות שומן אומגה 6 ו-3, מסייע בפתרון משקל עודף, אלרגיות ומתח.
+
+---
+
 ### מזון לגורים 7.5 ק"ג Bosch HPC Puppy
 URL: https://gurimbakfar.co.il/product/mzvn-lgvrym-75-kg-bosch-hpc-puppy-4rhilj
 Price: 199.00 ILS
@@ -7830,31 +7840,31 @@ Brand: wiggle
 ### WIGGLE קוביות כבד בקר מיובשות בהקפאה 40 גרם
 URL: https://gurimbakfar.co.il/product/wiggle-kvbyvt-kbd-bkr-myvbshvt-bhkpah-40-grm-htc0gd
 Price: 19.00 ILS
-Availability: In stock
+Availability: Out of stock
 Brand: wiggle
 
 ---
 
 ### WIGGLE קוביות חזה עוף מיובשות בהקפאה - 40 גרם
-URL: https://gurimbakfar.co.il/product/wiggle-kvbyvt-chzh-avp-myvbshvt-bhkpah-40-grm-kb6dhe
+URL: https://gurimbakfar.co.il/product/wiggle-kvbyvt-chzh-avp-myvbshvt-bhkpah-40-grm-6k46mp
 Price: 19.00 ILS
-Availability: In stock
+Availability: Out of stock
 Brand: wiggle
 
 ---
 
 ### WIGGLE קוביות כבד ברווז מיובשות בהקפאה 40 גרם
-URL: https://gurimbakfar.co.il/product/wiggle-kvbyvt-kbd-brvvz-myvbshvt-bhkpah-40-grm-yoxqi6
+URL: https://gurimbakfar.co.il/product/wiggle-kvbyvt-kbd-brvvz-myvbshvt-bhkpah-40-grm-pe1lit
 Price: 19.00 ILS
-Availability: In stock
+Availability: Out of stock
 Brand: wiggle
 
 ---
 
 ### WIGGLE קוביות סלמון מיובשות בהקפאה 40 גרם
-URL: https://gurimbakfar.co.il/product/wiggle-kvbyvt-slmvn-myvbshvt-bhkpah-40-grm-bfpiy9
+URL: https://gurimbakfar.co.il/product/wiggle-kvbyvt-slmvn-myvbshvt-bhkpah-40-grm-nruobl
 Price: 19.00 ILS
-Availability: In stock
+Availability: Out of stock
 Brand: wiggle
 
 ---

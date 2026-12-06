@@ -73,7 +73,16 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 260** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+**Total active products: 261** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+
+### פרימיל כלב סופר פרימיום סאנרייז 2.5 ק"ג
+https://gurimbakfar.co.il/product/prymyl-klb-svpr-prymyvm-sanryyz-25-kg-6k6a7a
+- Price: 119.00 ILS
+- Availability: In stock
+- Category: מזון יבש
+- Brand: פרימיל
+- Description: פרימיל סאנרייז הוא מזון יבש סופר-פרימיום לכלבים בוגרים מכל הגזעים, המיועד במיוחד לכלבים רגישים או בעלי נטייה לאלרגיות
+- Image: https://gurimbakfar.co.il/assets/product-enhanced-1796555257688-puh0j.webp
 
 ### מזון לגורים 7.5 ק"ג Bosch HPC Puppy
 https://gurimbakfar.co.il/product/mzvn-lgvrym-75-kg-bosch-hpc-puppy-4rhilj
@@ -299,31 +308,31 @@ https://gurimbakfar.co.il/product/wiggle-kvbyvt-chzh-brvvz-myvbshvt-bhkpah-40-gr
 ### WIGGLE קוביות כבד בקר מיובשות בהקפאה 40 גרם
 https://gurimbakfar.co.il/product/wiggle-kvbyvt-kbd-bkr-myvbshvt-bhkpah-40-grm-htc0gd
 - Price: 19.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: חטיפים טבעיים
 - Brand: wiggle
 - Image: https://gurimbakfar.co.il/assets/product-ai-fit-1787735941368-r4s2zk.webp
 
 ### WIGGLE קוביות חזה עוף מיובשות בהקפאה - 40 גרם
-https://gurimbakfar.co.il/product/wiggle-kvbyvt-chzh-avp-myvbshvt-bhkpah-40-grm-kb6dhe
+https://gurimbakfar.co.il/product/wiggle-kvbyvt-chzh-avp-myvbshvt-bhkpah-40-grm-6k46mp
 - Price: 19.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: חטיפים טבעיים
 - Brand: wiggle
 - Image: https://gurimbakfar.co.il/assets/product-ai-fit-1787735493921-u9nv4.webp
 
 ### WIGGLE קוביות כבד ברווז מיובשות בהקפאה 40 גרם
-https://gurimbakfar.co.il/product/wiggle-kvbyvt-kbd-brvvz-myvbshvt-bhkpah-40-grm-yoxqi6
+https://gurimbakfar.co.il/product/wiggle-kvbyvt-kbd-brvvz-myvbshvt-bhkpah-40-grm-pe1lit
 - Price: 19.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: חטיפים טבעיים
 - Brand: wiggle
 - Image: https://gurimbakfar.co.il/assets/product-1787735334069-1du73n.webp
 
 ### WIGGLE קוביות סלמון מיובשות בהקפאה 40 גרם
-https://gurimbakfar.co.il/product/wiggle-kvbyvt-slmvn-myvbshvt-bhkpah-40-grm-bfpiy9
+https://gurimbakfar.co.il/product/wiggle-kvbyvt-slmvn-myvbshvt-bhkpah-40-grm-nruobl
 - Price: 19.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: חטיפים טבעיים
 - Brand: wiggle
 - Image: https://gurimbakfar.co.il/assets/product-ai-fit-1787735279584-yf8w5j.webp
@@ -1653,15 +1662,6 @@ https://gurimbakfar.co.il/product/kdvr-chtypym-p7tirr
 - Availability: In stock
 - Category: צעצועים
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1783279084478-p40yk6.webp
-
-### בקבוק שתייה נייד 400 מ"ל freedog
-https://gurimbakfar.co.il/product/bkbvk-shtyyh-nyyd-400-ml-freedog-q6b9a8
-- Price: 45.00 ILS
-- Availability: In stock
-- Category: כלי אוכל ושתייה
-- Brand: freedog
-- Description: בקבוק שתייה נייד לכלב, אידאלי כאשר אתה יוצא לטיול או סיבוב עם הכלב שלך. מאפשר שתיה נוחה ומבטיח אספקת מים טרייה לחיית המחמד שלך.
-- Image: https://gurimbakfar.co.il/assets/product-1782208603069-q2we7.webp
 
 ---
 
