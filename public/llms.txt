@@ -73,7 +73,16 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 261** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+**Total active products: 262** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+
+### פרימיל כלב סופר פרימיום אטלנטיק 2.5 ק"ג
+https://gurimbakfar.co.il/product/prymyl-klb-svpr-prymyvm-atlntyk-25-kg-z0yy4x
+- Price: 139.00 ILS
+- Availability: In stock
+- Category: מזון יבש
+- Brand: פרימיל
+- Description: פרימיל אטלנטיק הוא מזון יבש איכותי סופר פרימיום לכלבים בוגרים מכל הגזעים, המיועד במיוחד לכלבים אלרגים.
+- Image: https://gurimbakfar.co.il/assets/product-enhanced-1796558209939-z65fd.webp
 
 ### פרימיל כלב סופר פרימיום סאנרייז 2.5 ק"ג
 https://gurimbakfar.co.il/product/prymyl-klb-svpr-prymyvm-sanryyz-25-kg-elqmkp
@@ -1655,13 +1664,6 @@ https://gurimbakfar.co.il/product/trngvl-ltks-mtsptsp-nvv5yg
 - Availability: In stock
 - Category: צעצועים
 - Image: https://gurimbakfar.co.il/assets/product-1782208881783-bklzif.webp
-
-### כדור חטיפים
-https://gurimbakfar.co.il/product/kdvr-chtypym-p7tirr
-- Price: 50.00 ILS
-- Availability: In stock
-- Category: צעצועים
-- Image: https://gurimbakfar.co.il/assets/product-enhanced-1783279084478-p40yk6.webp
 
 ---
 

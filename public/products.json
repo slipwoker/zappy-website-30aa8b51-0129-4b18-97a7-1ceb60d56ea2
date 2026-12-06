@@ -1,10 +1,38 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-06T11:55:04.796Z",
+  "generated_at": "2026-12-06T11:59:44.936Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
-  "count": 261,
+  "count": 262,
   "products": [
+    {
+      "id": "064d322f-bba7-4f38-a07b-705d97ce0f67",
+      "slug": "prymyl-klb-svpr-prymyvm-atlntyk-25-kg-z0yy4x",
+      "name": "פרימיל כלב סופר פרימיום אטלנטיק 2.5 ק\"ג",
+      "name_translations": {
+        "en": "Primeal Dog Super Premium Atlantic 2.5 kg",
+        "he": "פרימיל כלב סופר פרימיום אטלנטיק 2.5 ק\"ג",
+        "ru": "Primeal собака супер премиум Атлантик 2.5 кг"
+      },
+      "description": "<p>מזון מלא לחיזוק המערכת החיסונית אצל הכלבים, מיועד לכלבים רגישים ואלרגיים. עשיר במרכיבי מאקרו ומיקרו נדרשים ודגנים ללא גלוטן. האוכל מתאים לכל סוגי הכלבים ולכל הגדלים. יחס מאוזן של פרוקטואליגוסכרידים ומאנוליגוסכרידים עם מקור טבעי לקבוצת ויטמין B המספקים איכות שיער מעולה וניצול מקסימלי של מזון המספק מנת אנרגיה מאוזנת היטב בשילוב עם תפוחי אדמה, חומצות שומן אומגה 6 ו-3, מסייע בפתרון משקל עודף, אלרגיות ומתח.</p>",
+      "short_description": "פרימיל אטלנטיק הוא מזון יבש איכותי סופר פרימיום  לכלבים בוגרים מכל הגזעים, המיועד במיוחד לכלבים אלרגים.",
+      "sku": null,
+      "brand": "פרימיל",
+      "price": 139,
+      "base_price": 139,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://gurimbakfar.co.il/assets/product-enhanced-1796558209939-z65fd.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/prymyl-klb-svpr-prymyvm-atlntyk-25-kg-z0yy4x",
+      "categories": [
+        "מזון יבש"
+      ],
+      "updated_at": "2026-12-06T11:58:01.273Z"
+    },
     {
       "id": "d26683a5-5e0e-49a4-8748-b876fe346a18",
       "slug": "prymyl-klb-svpr-prymyvm-sanryyz-25-kg-elqmkp",
@@ -31,7 +59,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-06T11:53:09.657Z"
+      "updated_at": "2026-12-06T11:53:23.206Z"
     },
     {
       "id": "bd33e07a-2c72-4466-bcd2-3ea08dcf16f7",
