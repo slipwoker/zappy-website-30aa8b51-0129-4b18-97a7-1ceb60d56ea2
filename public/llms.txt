@@ -73,7 +73,16 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 270** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+**Total active products: 271** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+
+### דומוס לכלב בוגר 20 ק"ג
+https://gurimbakfar.co.il/product/dvmvs-lklb-bvgr-20-kg-7jopr9
+- Price: 229.00 ILS
+- Availability: In stock
+- Category: מזון יבש
+- Brand: דומוס
+- Description: דומוס בוגר (Domus Adult) הוא מזון יבש מלא ויומיומי לכלבים בוגרים המיוצר בפורטוגל.
+- Image: https://gurimbakfar.co.il/assets/product-ai-fit-1796636779307-ji4jc4.webp
 
 ### פלזיר מעדן פטה לכלבים בקר, לבבות וירקות 150 גר'
 https://gurimbakfar.co.il/product/plzyr-madn-pth-lklbym-bkr-lbbvt-vyrkvt-150-gr-x22ojg
@@ -1670,13 +1679,6 @@ https://gurimbakfar.co.il/product/hnrys-azny-baplv-chtvkvt-ikcsli
 - Availability: In stock
 - Category: חטיפים טבעיים
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1783278674555-kf4ic.webp
-
-### הנריס קוביות עוף עם בלוברי
-https://gurimbakfar.co.il/product/hnrys-kvbyvt-avp-am-blvbry-24i2fj
-- Price: 21.00 ILS
-- Availability: Out of stock
-- Category: חטיפים טבעיים
-- Image: https://gurimbakfar.co.il/assets/product-enhanced-1783278813367-whohfk.webp
 
 ---
 

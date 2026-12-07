@@ -1,10 +1,38 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-06T18:21:58.928Z",
+  "generated_at": "2026-12-07T10:09:49.206Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
-  "count": 270,
+  "count": 271,
   "products": [
+    {
+      "id": "3410d0e0-7e3c-43b7-9607-ac7876f55812",
+      "slug": "dvmvs-lklb-bvgr-20-kg-7jopr9",
+      "name": "דומוס לכלב בוגר 20 ק\"ג",
+      "name_translations": {
+        "en": "Domus for Adult Dog 20 kg",
+        "he": "דומוס לכלב בוגר 20 ק\"ג",
+        "ru": "Domus для взрослых собак 20 кг"
+      },
+      "description": "",
+      "short_description": "דומוס בוגר (Domus Adult) הוא מזון יבש מלא ויומיומי לכלבים בוגרים המיוצר בפורטוגל.",
+      "sku": null,
+      "brand": "דומוס",
+      "price": 229,
+      "base_price": 229,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://gurimbakfar.co.il/assets/product-ai-fit-1796636779307-ji4jc4.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/dvmvs-lklb-bvgr-20-kg-7jopr9",
+      "categories": [
+        "מזון יבש"
+      ],
+      "updated_at": "2026-12-07T10:08:15.691Z"
+    },
     {
       "id": "98e5b6df-2065-474d-8c75-e69c6613b2ee",
       "slug": "plzyr-madn-pth-lklbym-bkr-lbbvt-vyrkvt-150-gr-x22ojg",
