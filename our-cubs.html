@@ -1882,11 +1882,7 @@ body:has(.zappy-announcement-bar) .navbar:not(.zappy-catalog-menu):not(.mobile-s
 <body>
 
 <div class="zappy-announcement-bar" data-interval="4000">
-      <span class="zappy-announcement-message active">10 חטיפים ב 100 שח</span>
-      <span class="zappy-announcement-message">10 חטיפים ב 100 שח</span>
-      <span class="zappy-announcement-message">10 חטיפים ב 100 שח</span>
-      <span class="zappy-announcement-message">10 חטיפים ב 100 שח</span>
-      <span class="zappy-announcement-message">10 חטיפים ב 100 שח</span>
+      <span class="zappy-announcement-message active">Use code RW6G24T8 for a discount!</span>
     </div>
 <script>window.ZAPPY_PRODUCTS_LISTING_PATH = "/products";</script>
 <div class="mobile-search-panel" id="mobile-search-panel">
@@ -12523,28 +12519,6 @@ body:has(.zappy-announcement-bar) .navbar:not(.zappy-catalog-menu):not(.mobile-s
   }
 })();
 </script>
-<script id="zappy-announcement-bar-rotation">
-(function() {
-  var bar = document.querySelector('.zappy-announcement-bar');
-  if (typeof window.zappyStartAnnouncementRotation === 'function') {
-    window.zappyStartAnnouncementRotation(bar, 4000);
-    return;
-  }
-  var messages = document.querySelectorAll('.zappy-announcement-message');
-  if (messages.length <= 1) return;
-  if (window.__zappyAnnouncementRotateTimer) {
-    clearInterval(window.__zappyAnnouncementRotateTimer);
-    window.__zappyAnnouncementRotateTimer = null;
-  }
-  var current = 0;
-  // Must register on the shared timer so script.js can clear this when the
-  // eager ZAPPY_ANNOUNCEMENT_BAR_ROTATION runtime boots (inline often runs first).
-  window.__zappyAnnouncementRotateTimer = setInterval(function() {
-    messages[current].classList.remove('active');
-    current = (current + 1) % messages.length;
-    messages[current].classList.add('active');
-  }, 4000);
-})();</script>
 
     <script src="/script.js"></script>
 
