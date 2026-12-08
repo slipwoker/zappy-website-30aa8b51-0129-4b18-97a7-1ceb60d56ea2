@@ -57,7 +57,7 @@ Description: חנות ציוד וגורים לאימוץ
 
 
 
-Use code MXJ3SGDK for a discount!
+Use code FREE10 for a discount!
 
 
 
@@ -559,7 +559,7 @@ Description: בית גידול כלבים למכירה עם גורים בריא�
 
 
 
-Use code MXJ3SGDK for a discount!
+Use code FREE10 for a discount!
 
 
 
@@ -1168,7 +1168,7 @@ Description: המוצרים שלנו - גורים בכפר
 
 
 
-Use code MXJ3SGDK for a discount!
+Use code FREE10 for a discount!
 
 
 
@@ -1514,7 +1514,7 @@ Description: עגלת הקניות שלך
 
 
 
-Use code MXJ3SGDK for a discount!
+Use code FREE10 for a discount!
 
 
 
@@ -1837,7 +1837,7 @@ Description: תשלום
 
 
 
-Use code MXJ3SGDK for a discount!
+Use code FREE10 for a discount!
 
 
 
@@ -2346,7 +2346,7 @@ Description: התחברות לקוחות
 
 
 
-Use code MXJ3SGDK for a discount!
+Use code FREE10 for a discount!
 
 
 
@@ -2676,7 +2676,7 @@ Description: החשבון שלי
 
 
 
-Use code MXJ3SGDK for a discount!
+Use code FREE10 for a discount!
 
 
 
@@ -3161,7 +3161,7 @@ Description: תודה על ההזמנה
 
 
 
-Use code MXJ3SGDK for a discount!
+Use code FREE10 for a discount!
 
 
 
@@ -3508,7 +3508,7 @@ Description: מדיניות החזרת מוצרים - זכויותיכם להח�
 
 
 
-Use code MXJ3SGDK for a discount!
+Use code FREE10 for a discount!
 
 
 
@@ -3884,7 +3884,7 @@ Description: פרטי המוצר - גורים בכפר
 
 
 
-Use code MXJ3SGDK for a discount!
+Use code FREE10 for a discount!
 
 
 
@@ -4209,7 +4209,7 @@ Description: מוצרים - גורים בכפר
 
 
 
-Use code MXJ3SGDK for a discount!
+Use code FREE10 for a discount!
 
 
 
@@ -4535,7 +4535,7 @@ Description: מדיניות הפרטיות שלנו - כיצד אנו אוספי
 
 
 
-Use code MXJ3SGDK for a discount!
+Use code FREE10 for a discount!
 
 
 
@@ -5049,7 +5049,7 @@ Description: הצהרת הנגישות שלנו - מחויבותנו לנגיש�
 
 
 
-Use code MXJ3SGDK for a discount!
+Use code FREE10 for a discount!
 
 
 
@@ -5574,7 +5574,7 @@ Description: תנאי השימוש באתר - הזכויות והחובות של
 
 
 
-Use code MXJ3SGDK for a discount!
+Use code FREE10 for a discount!
 
 
 
@@ -6181,7 +6181,7 @@ Description: גורים בכפר - מדריך לטיפול בגור חדש
 
 
 
-Use code MXJ3SGDK for a discount!
+Use code FREE10 for a discount!
 
 
 
@@ -6835,7 +6835,7 @@ Description: יש לכם שאלה על פנסיון כלבים, גורים למ�
 
 
 
-Use code MXJ3SGDK for a discount!
+Use code FREE10 for a discount!
 
 
 
@@ -7283,7 +7283,7 @@ Description: מדיניות המשלוחים שלנו - זמני אספקה, ע�
 
 
 
-Use code MXJ3SGDK for a discount!
+Use code FREE10 for a discount!
 
 
 
@@ -8063,36 +8063,27 @@ Brand: טריפל קראון
 ---
 
 ### חטיף נובלוס ברבקיו שוק עוף 80 גר' 10 ב 100
-URL: https://gurimbakfar.co.il/product/chtyp-nvblvs-brbkyv-shvk-avp-80-gr-10-b-100-bnjeij
+URL: https://gurimbakfar.co.il/product/chtyp-nvblvs-brbkyv-shvk-avp-80-gr-10-b-100-ueiyq6
 Price: 12.50 ILS
-Availability: Out of stock
-
-רכיבים: בשר חזה עוף, בשר חזה ברווז, קמח חיטה, קמח חלבון סויה, עמילן סויה, גליצרין, ויטמין C, נתרן EVC, חומרי טעם וריח. ערכים תזונתיים: חלבון גולמי: מינימום 28% שומן גולמי: מקסימום 3% סיבים גולמיים: מקסימום 1% אפר גולמי: מקסימום 5% לחות: מקסימום 18%
-
----
-
-### חטיף נובלוס ברבקיו שוק עוף 80 גר'
-URL: https://gurimbakfar.co.il/product/chtyp-nvblvs-brbkyv-shvk-avp-80-gr-3to8pi
-Price: 12.50 ILS
-Availability: Out of stock
+Availability: In stock
 
 רכיבים: בשר חזה עוף, בשר חזה ברווז, קמח חיטה, קמח חלבון סויה, עמילן סויה, גליצרין, ויטמין C, נתרן EVC, חומרי טעם וריח. ערכים תזונתיים: חלבון גולמי: מינימום 28% שומן גולמי: מקסימום 3% סיבים גולמיים: מקסימום 1% אפר גולמי: מקסימום 5% לחות: מקסימום 18%
 
 ---
 
 ### חטיף נובלוס ברבקיו טיבון בקר 80 גר'
-URL: https://gurimbakfar.co.il/product/chtyp-nvblvs-brbkyv-tybvn-bkr-80-gr-pxkoyo
+URL: https://gurimbakfar.co.il/product/chtyp-nvblvs-brbkyv-tybvn-bkr-80-gr-jceagj
 Price: 12.50 ILS
-Availability: Out of stock
+Availability: In stock
 
 רכיבים: בשר חזה עוף, תוצרי לוואי של בקר, בשר חזה ברווז, קמח חיטה, חלבון סויה, קמח, עמילן סויה, גליצרין, ויטמין C, נתרן EVC, שומן. ערכים תזונתיים: חלבון גולמי: מינימום 28% שומן גולמי: מקסימום 3% סיבים גולמיים: מקסימום 1% אפר גולמי: מקסימום 5% לחות: מקסימום 18%
 
 ---
 
 ### חטיף נובלוס ברבקיו צלעות כבש 80 גר'
-URL: https://gurimbakfar.co.il/product/chtyp-nvblvs-brbkyv-tslavt-kbsh-80-gr-ekq3gg
+URL: https://gurimbakfar.co.il/product/chtyp-nvblvs-brbkyv-tslavt-kbsh-80-gr-fkwh7e
 Price: 12.50 ILS
-Availability: Out of stock
+Availability: In stock
 
 רכיבים: בשר חזה עוף, תוצרי לוואי של כבש, בשר חזה ברווז, קמח חיטה, חלבון סויה, עמילן סויה, גליצרין, ויטמין C נתרן EVC, חומרי טעם וריח. ערכים תזונתיים: חלבון גולמי: מינימום 28% שומן גולמי: מקסימום 3% סיבים גולמיים: מקסימום 1% אפר גולמי: מקסימום 5% לחות: מקסימום 18%
 

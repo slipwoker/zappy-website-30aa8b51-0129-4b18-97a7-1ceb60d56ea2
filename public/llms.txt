@@ -73,7 +73,7 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 271** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+**Total active products: 270** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
 
 ### דומוס לכלב בוגר 20 ק"ג
 https://gurimbakfar.co.il/product/dvmvs-lklb-bvgr-20-kg-7jopr9
@@ -592,33 +592,25 @@ https://gurimbakfar.co.il/product/trypl-kravn-slmvn-hypvalrgny-14-kg-tkhlkd
 - Image: https://gurimbakfar.co.il/assets/product-1783492147669-ht1t6c.webp
 
 ### חטיף נובלוס ברבקיו שוק עוף 80 גר' 10 ב 100
-https://gurimbakfar.co.il/product/chtyp-nvblvs-brbkyv-shvk-avp-80-gr-10-b-100-bnjeij
+https://gurimbakfar.co.il/product/chtyp-nvblvs-brbkyv-shvk-avp-80-gr-10-b-100-ueiyq6
 - Price: 12.50 ILS
-- Availability: Out of stock
-- Category: חטיפים
-- Description: חטיף נובילוס (Nobilus) בטעם שוק עוף ברביקיו (80 גרם) הוא חטיף פרימיום פופולרי ועשיר בחלבון המיועד לפינוק, אימון ותעסוקה של כלבים. אריזה: מארז נוח במשקל 80 גרם הכולל סגירה חוזרת (Ziploc) לשמירה מרבית על הטריות.
-- Image: https://gurimbakfar.co.il/assets/product-ai-fit-1783464739061-immko8.webp
-
-### חטיף נובלוס ברבקיו שוק עוף 80 גר'
-https://gurimbakfar.co.il/product/chtyp-nvblvs-brbkyv-shvk-avp-80-gr-3to8pi
-- Price: 12.50 ILS
-- Availability: Out of stock
+- Availability: In stock
 - Category: חטיפים
 - Description: חטיף נובילוס (Nobilus) בטעם שוק עוף ברביקיו (80 גרם) הוא חטיף פרימיום פופולרי ועשיר בחלבון המיועד לפינוק, אימון ותעסוקה של כלבים. אריזה: מארז נוח במשקל 80 גרם הכולל סגירה חוזרת (Ziploc) לשמירה מרבית על הטריות.
 - Image: https://gurimbakfar.co.il/assets/product-ai-fit-1783464739061-immko8.webp
 
 ### חטיף נובלוס ברבקיו טיבון בקר 80 גר'
-https://gurimbakfar.co.il/product/chtyp-nvblvs-brbkyv-tybvn-bkr-80-gr-pxkoyo
+https://gurimbakfar.co.il/product/chtyp-nvblvs-brbkyv-tybvn-bkr-80-gr-jceagj
 - Price: 12.50 ILS
-- Availability: Out of stock
+- Availability: In stock
 - Category: חטיפים
 - Description: חטיף נובילוס (Nobilus) בטעם סטייק טיבון בקר / ברביקיו בקר במשקל 80 גרם הוא חטיף אולטרה-פרימיום איכותי וטעים המיועד לכלבים, המבוסס על בשר אמיתי כמרכיב עיקרי ומתאים כפינוק יומי או כפרס באילוף. אריזה: מגיע במארז נוח עם סגירה חוזרת (Ziploc) השומרת על טריות המוצר לאורך זמן.
 - Image: https://gurimbakfar.co.il/assets/product-ai-fit-1783464427466-wndd0c.webp
 
 ### חטיף נובלוס ברבקיו צלעות כבש 80 גר'
-https://gurimbakfar.co.il/product/chtyp-nvblvs-brbkyv-tslavt-kbsh-80-gr-ekq3gg
+https://gurimbakfar.co.il/product/chtyp-nvblvs-brbkyv-tslavt-kbsh-80-gr-fkwh7e
 - Price: 12.50 ILS
-- Availability: Out of stock
+- Availability: In stock
 - Category: חטיפים
 - Description: חטיף נובילוס (Nobilus) בטעם ברביקיו צלעות כבש הוא חטיף לעיסה איכותי ודל שומן המיועד לכלבים, המגיע באריזת 80 גרם עם סגירה חוזרת לשמירה על הטריות.חטיף זה פופולרי מאוד כצופר, כפרס בזמן אילוף או כחטיף תעסקות טעים המבוסס על בשר אמיתי כמרכיב עיקרי.
 - Image: https://gurimbakfar.co.il/assets/product-ai-fit-1783464090406-vdupbg.webp
@@ -1679,6 +1671,13 @@ https://gurimbakfar.co.il/product/hnrys-azny-baplv-chtvkvt-ikcsli
 - Availability: In stock
 - Category: חטיפים טבעיים
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1783278674555-kf4ic.webp
+
+### הנריס קוביות עוף עם בלוברי
+https://gurimbakfar.co.il/product/hnrys-kvbyvt-avp-am-blvbry-24i2fj
+- Price: 21.00 ILS
+- Availability: Out of stock
+- Category: חטיפים טבעיים
+- Image: https://gurimbakfar.co.il/assets/product-enhanced-1783278813367-whohfk.webp
 
 ---
 
