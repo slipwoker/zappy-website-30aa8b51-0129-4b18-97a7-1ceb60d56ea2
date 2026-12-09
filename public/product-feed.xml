@@ -4,7 +4,7 @@
     <title>גורים בכפר</title>
     <link>https://gurimbakfar.co.il</link>
     <description>Product feed for גורים בכפר</description>
-    <lastBuildDate>Tue, 08 Dec 2026 21:04:37 GMT</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 09:47:09 GMT</lastBuildDate>
     <item>
       <g:id>3410d0e0-7e3c-43b7-9607-ac7876f55812</g:id>
       <g:title>דומוס לכלב בוגר 20 ק&quot;ג</g:title>
@@ -3890,8 +3890,50 @@
       <g:product_type>כלובים וגדרות</g:product_type>
     </item>
     <item>
-      <g:id>737a47f8-aca3-466a-8765-c6ab9b0362a9</g:id>
-      <g:title>מיטה לכלבים PetsProject serenity - S - קוטר 61 ס&quot;מ</g:title>
+      <g:id>edbaaa03-8521-48f3-8a02-8e886363327a</g:id>
+      <g:title>מיטה לכלבים PetsProject serenity - M / Gray</g:title>
+      <g:description>מיטה לכלבים PetsProject serenity</g:description>
+      <g:link>https://gurimbakfar.co.il/product/myth-lklbym-petsproject-serenity-7b1fm3</g:link>
+      <g:item_group_id>1b1b0dc7-f0f3-4764-a9cd-13e97f0e7047</g:item_group_id>
+      <g:image_link>https://gurimbakfar.co.il/assets/product-1782844736214-0se6yn.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>249.00 ILS</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>גורים בכפר</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>מיטות ומזרונים</g:product_type>
+    </item>
+    <item>
+      <g:id>a2f728fc-01b7-4564-a8ad-4284c79611ee</g:id>
+      <g:title>מיטה לכלבים PetsProject serenity - M / Brown</g:title>
+      <g:description>מיטה לכלבים PetsProject serenity</g:description>
+      <g:link>https://gurimbakfar.co.il/product/myth-lklbym-petsproject-serenity-7b1fm3</g:link>
+      <g:item_group_id>1b1b0dc7-f0f3-4764-a9cd-13e97f0e7047</g:item_group_id>
+      <g:image_link>https://gurimbakfar.co.il/assets/product-1782844736214-0se6yn.webp</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>249.00 ILS</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>גורים בכפר</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>מיטות ומזרונים</g:product_type>
+    </item>
+    <item>
+      <g:id>cb725948-d0f6-4848-b0de-6ff4b2f4c0a8</g:id>
+      <g:title>מיטה לכלבים PetsProject serenity - M / ירקרק</g:title>
+      <g:description>מיטה לכלבים PetsProject serenity</g:description>
+      <g:link>https://gurimbakfar.co.il/product/myth-lklbym-petsproject-serenity-7b1fm3</g:link>
+      <g:item_group_id>1b1b0dc7-f0f3-4764-a9cd-13e97f0e7047</g:item_group_id>
+      <g:image_link>https://gurimbakfar.co.il/assets/product-1782844736214-0se6yn.webp</g:image_link>
+      <g:availability>in_stock</g:availability>
+      <g:price>249.00 ILS</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>גורים בכפר</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>מיטות ומזרונים</g:product_type>
+    </item>
+    <item>
+      <g:id>dc07ed36-78eb-4d55-a38b-5055180ce3a2</g:id>
+      <g:title>מיטה לכלבים PetsProject serenity - S / Gray</g:title>
       <g:description>מיטה לכלבים PetsProject serenity</g:description>
       <g:link>https://gurimbakfar.co.il/product/myth-lklbym-petsproject-serenity-7b1fm3</g:link>
       <g:item_group_id>1b1b0dc7-f0f3-4764-a9cd-13e97f0e7047</g:item_group_id>
@@ -3904,14 +3946,28 @@
       <g:product_type>מיטות ומזרונים</g:product_type>
     </item>
     <item>
-      <g:id>7a97cc62-bdbb-4106-af46-b20b321457b3</g:id>
-      <g:title>מיטה לכלבים PetsProject serenity - M - קוטר 71 ס&quot;מ</g:title>
+      <g:id>7bb505ea-b3fd-43f0-8f89-b1b21d6436fb</g:id>
+      <g:title>מיטה לכלבים PetsProject serenity - S / Brown</g:title>
+      <g:description>מיטה לכלבים PetsProject serenity</g:description>
+      <g:link>https://gurimbakfar.co.il/product/myth-lklbym-petsproject-serenity-7b1fm3</g:link>
+      <g:item_group_id>1b1b0dc7-f0f3-4764-a9cd-13e97f0e7047</g:item_group_id>
+      <g:image_link>https://gurimbakfar.co.il/assets/product-1782844736214-0se6yn.webp</g:image_link>
+      <g:availability>out_of_stock</g:availability>
+      <g:price>179.00 ILS</g:price>
+      <g:condition>new</g:condition>
+      <g:brand>גורים בכפר</g:brand>
+      <g:identifier_exists>no</g:identifier_exists>
+      <g:product_type>מיטות ומזרונים</g:product_type>
+    </item>
+    <item>
+      <g:id>c348b4eb-afb6-49d9-8d00-384a528fda22</g:id>
+      <g:title>מיטה לכלבים PetsProject serenity - S / ירקרק</g:title>
       <g:description>מיטה לכלבים PetsProject serenity</g:description>
       <g:link>https://gurimbakfar.co.il/product/myth-lklbym-petsproject-serenity-7b1fm3</g:link>
       <g:item_group_id>1b1b0dc7-f0f3-4764-a9cd-13e97f0e7047</g:item_group_id>
       <g:image_link>https://gurimbakfar.co.il/assets/product-1782844736214-0se6yn.webp</g:image_link>
       <g:availability>in_stock</g:availability>
-      <g:price>249.00 ILS</g:price>
+      <g:price>179.00 ILS</g:price>
       <g:condition>new</g:condition>
       <g:brand>גורים בכפר</g:brand>
       <g:identifier_exists>no</g:identifier_exists>
