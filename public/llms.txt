@@ -73,7 +73,23 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 272** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+**Total active products: 274** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+
+### ביסטרו BISTRO ברווז לכלב מגזע בינוני-גדול 2.5 ק"ג
+https://gurimbakfar.co.il/product/bystrv-bistro-brvvz-lklb-mgza-bynvny-gdvl-25-kg-yyvwil
+- Price: 120.00 ILS
+- Availability: In stock
+- Description: ביסטרו (BISTRO) ברווז הוא מזון יבש מסדרת אולטרה פרימיום . מותאם לצרכים התזונתיים של כלבים בוגרים מגזעים בינוניים וגדולים. הפורמולה משלבת ברווז, אורז מלא ורכיבים תזונתיים נבחרים. אלו מספקים חלבונים, שומנים וחומצות שומן חיוניות לתזונה היומיומית של הכלב. המזון מכיל 47% רכיבי ברווז, הכוללים 20% הידרוליזט מבשר טרי ו27% ברווז מיובש, מקור עשיר לחלבון מן החי. תכולה של 26% חלבון ו15% שומן מסייעת בשמירה על מסת השריר ובאספקת האנרגיה הדרושה לפעילות היומיומית. הפורמולה מכילה חומצות שומן אומגה 3 ו6 לתמיכה בבר…
+- Image: https://gurimbakfar.co.il/assets/product-1797249353144-4ewxyn.webp
+
+### ביסטרו(BISTRO) 8 סוגי דגים לכלב בוגר בינוני-גדול  2.5 ק"ג
+https://gurimbakfar.co.il/product/bystrvbistro-8-svgy-dgym-lklb-bvgr-bynvny-gdvl-25-kg-6jk7ub
+- Price: 120.00 ILS
+- Availability: In stock
+- Category: מזון יבש
+- Brand: BISTRO
+- Description: ביסטרו (BISTRO) 8 סוגי דגים הוא מזון יבש מסדרת אולטרה פרימיום. מותאם לצרכים התזונתיים של כלבים בוגרים מגזעים בינוניים וגדולים. הפורמולה משלבת שמונה סוגי דגים, אורז מלא ורכיבים תזונתיים נבחרים. אלו מספקים חלבונים, שומנים וחומצות שומן חיוניות לתזונה היומיומית של הכלב.
+- Image: https://gurimbakfar.co.il/assets/product-1797248790266-b9h59wh.webp
 
 ### ביסטרו BISTRO כבש לכלב בוגר מגזע בינוני-גדול 2.5 ק״ג
 https://gurimbakfar.co.il/product/bystrv-bistro-kbsh-lklb-bvgr-mgza-bynvny-gdvl-25-kg-65d643
@@ -85,7 +101,7 @@ https://gurimbakfar.co.il/product/bystrv-bistro-kbsh-lklb-bvgr-mgza-bynvny-gdvl-
 - Image: https://gurimbakfar.co.il/assets/product-1797247837962-q3ich.webp
 
 ### ביסטרו BISTRO כבש לגורי כלבים מגזע בינוני-גדול
-https://gurimbakfar.co.il/product/bystrv-bistro-kbsh-lgvry-klbym-mgza-bynvny-gdvl-9k1fp6
+https://gurimbakfar.co.il/product/bystrv-bistro-kbsh-lgvry-klbym-mgza-bynvny-gdvl-a514rs
 - Price: 120.00 ILS
 - Availability: In stock
 - Category: מזון יבש
@@ -1668,20 +1684,6 @@ https://gurimbakfar.co.il/product/mtkn-mym-avtvmty-lmnyat-rtybvt-hprvvh-1-l-ydiz
 - Availability: In stock
 - Category: כלי אוכל ושתייה
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1782741962139-tot54i.webp
-
-### מסרק אפור ברי קינג
-https://gurimbakfar.co.il/product/msrk-apvr-bry-kyng-c09wv1
-- Price: 45.00 ILS
-- Availability: In stock
-- Category: מוצרי טיפוח
-- Image: https://gurimbakfar.co.il/assets/product-enhanced-1782845790033-tghzp.webp
-
-### שרשרת חנק 65 ס"מ שחור
-https://gurimbakfar.co.il/product/shrshrt-chnk-65-sm-shchvr-7hhrl8
-- Price: 70.00 ILS
-- Availability: In stock
-- Category: קולרים ורצועות
-- Image: https://gurimbakfar.co.il/assets/product-enhanced-1783278434288-328jgr.webp
 
 ---
 

@@ -1,10 +1,60 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-14T11:40:38.695Z",
+  "generated_at": "2026-12-14T11:58:41.370Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
-  "count": 272,
+  "count": 274,
   "products": [
+    {
+      "id": "f2b09475-8ee0-4edb-bcaf-840a9e518810",
+      "slug": "bystrv-bistro-brvvz-lklb-mgza-bynvny-gdvl-25-kg-yyvwil",
+      "name": "ביסטרו BISTRO ברווז לכלב מגזע בינוני-גדול 2.5 ק\"ג",
+      "name_translations": {},
+      "description": "<p>ביסטרו (BISTRO) ברווז הוא מזון יבש מסדרת <strong>אולטרה פרימיום</strong>. מותאם לצרכים התזונתיים של כלבים בוגרים מגזעים בינוניים וגדולים. הפורמולה משלבת ברווז, אורז מלא ורכיבים תזונתיים נבחרים. אלו מספקים חלבונים, שומנים וחומצות שומן חיוניות לתזונה היומיומית של הכלב.</p><p>המזון מכיל 47% רכיבי ברווז, הכוללים 20% הידרוליזט מבשר טרי ו27% ברווז מיובש, מקור עשיר לחלבון מן החי. תכולה של 26% חלבון ו15% שומן מסייעת בשמירה על מסת השריר ובאספקת האנרגיה הדרושה לפעילות היומיומית.</p><p>הפורמולה מכילה חומצות שומן אומגה 3 ו6 לתמיכה בבריאות העור ובשמירה על פרווה מבריקה. תוספת גלוקוזאמין וכונדרויטין סולפט תומכת בבריאות המפרקים ובתנועתיות. שילוב של רוזמרין, כורכום, קליפת לימון וציפורן מעשיר את הפורמולה. לבסוף, פרה ביוטיקה תומכת במערכת העיכול ובשמירה על איזון אוכלוסיית חיידקי המעי.</p>",
+      "short_description": null,
+      "sku": null,
+      "brand": null,
+      "price": 120,
+      "base_price": 120,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://gurimbakfar.co.il/assets/product-1797249353144-4ewxyn.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/bystrv-bistro-brvvz-lklb-mgza-bynvny-gdvl-25-kg-yyvwil",
+      "categories": [],
+      "updated_at": "2026-12-14T11:56:59.846Z"
+    },
+    {
+      "id": "dd0eab0a-668b-4a80-a112-9e5d8a17bfcb",
+      "slug": "bystrvbistro-8-svgy-dgym-lklb-bvgr-bynvny-gdvl-25-kg-6jk7ub",
+      "name": "ביסטרו(BISTRO) 8 סוגי דגים לכלב בוגר בינוני-גדול  2.5 ק\"ג",
+      "name_translations": {
+        "en": "BISTRO 8 Types of Fish for Medium-Large Adult Dogs 2.5 kg",
+        "he": "ביסטרו(BISTRO) 8 סוגי דגים לכלב בוגר בינוני-גדול  2.5 ק\"ג",
+        "ru": "Bistro (BISTRO) 8 видов рыбы для взрослых собак средних и крупных пород 2.5 кг"
+      },
+      "description": "<p>ביסטרו (BISTRO) 8 סוגי דגים הוא מזון יבש מסדרת אולטרה פרימיום. מותאם לצרכים התזונתיים של כלבים בוגרים מגזעים בינוניים וגדולים. הפורמולה משלבת שמונה סוגי דגים, אורז מלא ורכיבים תזונתיים נבחרים. אלו מספקים חלבונים, שומנים וחומצות שומן חיוניות לתזונה היומיומית של הכלב.</p><p>המזון מכיל 48% רכיבי דגים, הכוללים 20% הידרוליזט מדגים טריים ו28% דגים מיובשים. שילוב של טונה, סלמון, פורל, בקלה, הרינג, שפרוט, דניס ולברק מהווה מקור עשיר ומגוון לחלבון מן החי. תכולה של 26% חלבון ו15% שומן מסייעת בשמירה על מסת השריר ובאספקת האנרגיה הדרושה לפעילות היומיומית.</p><p>הפורמולה עשירה בחומצות שומן אומגה 3 ו6 לתמיכה בבריאות העור ובשמירה על פרווה מבריקה. תוספת גלוקוזאמין וכונדרויטין סולפט תומכת בבריאות המפרקים ובתנועתיות. שילוב של היביסקוס, פקעות ורדים ופירות יער מספק מקורות טבעיים לנוגדי חמצון. לבסוף, פרה ביוטיקה תומכת במערכת העיכול ובשמירה על איזון אוכלוסיית חיידקי המעי.</p>",
+      "short_description": "ביסטרו (BISTRO) 8 סוגי דגים הוא מזון יבש מסדרת אולטרה פרימיום. מותאם לצרכים התזונתיים של כלבים בוגרים מגזעים בינוניים וגדולים. הפורמולה משלבת שמונה סוגי דגים, אורז מלא ורכיבים תזונתיים נבחרים. אלו מספקים חלבונים, שומנים וחומצות שומן חיוניות לתזונה היומיומית של הכלב.",
+      "sku": null,
+      "brand": "BISTRO",
+      "price": 120,
+      "base_price": 120,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://gurimbakfar.co.il/assets/product-1797248790266-b9h59wh.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/bystrvbistro-8-svgy-dgym-lklb-bvgr-bynvny-gdvl-25-kg-6jk7ub",
+      "categories": [
+        "מזון יבש"
+      ],
+      "updated_at": "2026-12-14T11:51:58.719Z"
+    },
     {
       "id": "7014b852-4015-4aa5-afe7-c3f3a2ea7e0f",
       "slug": "bystrv-bistro-kbsh-lklb-bvgr-mgza-bynvny-gdvl-25-kg-65d643",
@@ -31,11 +81,11 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-14T11:38:58.222Z"
+      "updated_at": "2026-12-14T11:39:25.042Z"
     },
     {
       "id": "84bbe89c-cdb1-422d-949a-d9532c4d5f8d",
-      "slug": "bystrv-bistro-kbsh-lgvry-klbym-mgza-bynvny-gdvl-9k1fp6",
+      "slug": "bystrv-bistro-kbsh-lgvry-klbym-mgza-bynvny-gdvl-a514rs",
       "name": "ביסטרו BISTRO כבש לגורי כלבים מגזע בינוני-גדול",
       "name_translations": {
         "en": "BISTRO Lamb for Medium-Large Breed Puppies",
@@ -55,11 +105,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/bystrv-bistro-kbsh-lgvry-klbym-mgza-bynvny-gdvl-9k1fp6",
+      "url": "https://gurimbakfar.co.il/product/bystrv-bistro-kbsh-lgvry-klbym-mgza-bynvny-gdvl-a514rs",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-14T11:28:16.157Z"
+      "updated_at": "2026-12-14T11:44:48.321Z"
     },
     {
       "id": "3410d0e0-7e3c-43b7-9607-ac7876f55812",
