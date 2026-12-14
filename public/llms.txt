@@ -73,7 +73,25 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 270** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+**Total active products: 272** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+
+### ביסטרו BISTRO כבש לכלב בוגר מגזע בינוני-גדול 2.5 ק״ג
+https://gurimbakfar.co.il/product/bystrv-bistro-kbsh-lklb-bvgr-mgza-bynvny-gdvl-25-kg-65d643
+- Price: 120.00 ILS
+- Availability: In stock
+- Category: מזון יבש
+- Brand: BISTRO
+- Description: ביסטרו (BISTRO) כבש הוא מזון יבש מסדרת אולטרה פרימיום. מותאם לצרכים התזונתיים של כלבים בוגרים מגזעים בינוניים וגדולים. הפורמולה משלבת כבש, אורז מלא ורכיבים תזונתיים נבחרים. אלו מספקים חלבונים, שומנים וחומצות שומן חיוניות לתזונה היומיומית של הכלב.
+- Image: https://gurimbakfar.co.il/assets/product-1797247837962-q3ich.webp
+
+### ביסטרו BISTRO כבש לגורי כלבים מגזע בינוני-גדול
+https://gurimbakfar.co.il/product/bystrv-bistro-kbsh-lgvry-klbym-mgza-bynvny-gdvl-9k1fp6
+- Price: 120.00 ILS
+- Availability: In stock
+- Category: מזון יבש
+- Brand: BISTRO
+- Description: ביסטרו (BISTRO) כבש הוא מזון יבש מסדרת אולטרה פרימיום. מותאם לצרכים התזונתיים של גורי כלבים מגזעים בינוניים וגדולים בתקופת הגדילה וההתפתחות. הפורמולה משלבת כבש, אורז מלא ורכיבים תזונתיים נבחרים. אלו מספקים חלבונים, שומנים וחומצות שומן חיוניות לתזונה היומיומית של הגור.
+- Image: https://gurimbakfar.co.il/assets/product-1797247437309-u5hlf.webp
 
 ### דומוס לכלב בוגר 20 ק"ג
 https://gurimbakfar.co.il/product/dvmvs-lklb-bvgr-20-kg-7jopr9
@@ -1664,20 +1682,6 @@ https://gurimbakfar.co.il/product/shrshrt-chnk-65-sm-shchvr-7hhrl8
 - Availability: In stock
 - Category: קולרים ורצועות
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1783278434288-328jgr.webp
-
-### הנריס אזני באפלו חתוכות
-https://gurimbakfar.co.il/product/hnrys-azny-baplv-chtvkvt-ikcsli
-- Price: 26.00 ILS
-- Availability: In stock
-- Category: חטיפים טבעיים
-- Image: https://gurimbakfar.co.il/assets/product-enhanced-1783278674555-kf4ic.webp
-
-### הנריס קוביות עוף עם בלוברי
-https://gurimbakfar.co.il/product/hnrys-kvbyvt-avp-am-blvbry-24i2fj
-- Price: 21.00 ILS
-- Availability: Out of stock
-- Category: חטיפים טבעיים
-- Image: https://gurimbakfar.co.il/assets/product-enhanced-1783278813367-whohfk.webp
 
 ---
 
