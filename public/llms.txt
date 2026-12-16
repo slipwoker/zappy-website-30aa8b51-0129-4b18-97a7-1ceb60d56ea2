@@ -73,7 +73,16 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 275** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+**Total active products: 276** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+
+### ביסטרו BISTRO סלמון לגור מגזע בינוני-גדול 2.5 ק"ג
+https://gurimbakfar.co.il/product/bystrv-bistro-slmvn-lgvr-mgza-bynvny-gdvl-25-kg-r1djal
+- Price: 120.00 ILS
+- Availability: In stock
+- Category: מזון יבש
+- Brand: BISRTO
+- Description: ביסטרו (BISTRO) סלמון הוא מזון יבש מסדרת אולטרה פרימיום. מותאם לצרכים התזונתיים של גורי כלבים מגזעים בינוניים וגדולים בתקופת הגדילה וההתפתחות. הפורמולה משלבת סלמון, אורז מלא ורכיבים תזונתיים נבחרים. אלו מספקים חלבונים, שומנים וחומצות שומן חיוניות לתזונה היומיומית של הגור.
+- Image: https://gurimbakfar.co.il/assets/product-1797416487329-puvfxo.webp
 
 ### ביסטרו BISTRO סלמון לכלב בוגר מגזע בינוני-גדול 2.5 ק״ג
 https://gurimbakfar.co.il/product/bystrv-bistro-slmvn-lklb-bvgr-mgza-bynvny-gdvl-25-kg-67y0r2
@@ -1679,13 +1688,6 @@ https://gurimbakfar.co.il/product/mtkn-mshvlb-lmymmzvn-15-lytr-viola-x76i76
 - Availability: In stock
 - Category: כלי אוכל ושתייה
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1782845605064-qs1c8y.webp
-
-### סטנד+ 2 קערות אוכל מים 19 ס"מ 
-https://gurimbakfar.co.il/product/stnd-2-karvt-avkl-mym-19-sm-qv2fdo
-- Price: 65.00 ILS
-- Availability: In stock
-- Category: כלי אוכל ושתייה
-- Image: https://gurimbakfar.co.il/assets/product-enhanced-1782845723920-y5lx8.webp
 
 ---
 

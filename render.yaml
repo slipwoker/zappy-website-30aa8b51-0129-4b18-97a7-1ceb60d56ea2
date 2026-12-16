@@ -1,5 +1,5 @@
 # Render static site routing configuration
-# Generated: 2026-12-14T12:11:55.326Z
+# Generated: 2026-12-16T10:26:22.783Z
 # This file configures URL rewrite rules for SPA routing
 
 # Routes are applied when no static file exists at the requested path
