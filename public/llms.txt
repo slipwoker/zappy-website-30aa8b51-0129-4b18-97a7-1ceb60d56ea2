@@ -73,7 +73,16 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 276** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+**Total active products: 277** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+
+### ביסטרו BISTRO בופלו לכלב מגזע בינוני-גדול 2.5 ק״ג
+https://gurimbakfar.co.il/product/bystrv-bistro-bvplv-lklb-mgza-bynvny-gdvl-25-kg-23ego3
+- Price: 120.00 ILS
+- Availability: In stock
+- Category: מזון יבש
+- Brand: BISTRO
+- Description: ביסטרו (BISTRO) בופלו הוא מזון יבש מסדרת אולטרה פרימיום. מותאם לצרכים התזונתיים של כלבים בוגרים מגזעים בינוניים וגדולים. הפורמולה משלבת בופלו, אורז מלא ורכיבים תזונתיים נבחרים. אלו מספקים חלבונים, שומנים וחומצות שומן חיוניות לתזונה היומיומית של הכלב.
+- Image: https://gurimbakfar.co.il/assets/product-1797427832964-uuic.webp
 
 ### ביסטרו BISTRO סלמון לגור מגזע בינוני-גדול 2.5 ק"ג
 https://gurimbakfar.co.il/product/bystrv-bistro-slmvn-lgvr-mgza-bynvny-gdvl-25-kg-r1djal
@@ -1543,7 +1552,7 @@ https://gurimbakfar.co.il/product/myth-lklbym-petsproject-serenity-7b1fm3
 - Image: https://gurimbakfar.co.il/assets/product-1782844736214-0se6yn.webp
 
 ### מיטה פלאפי לכלבים וחתולים קנל סלקט דגם לולה M חום
-https://gurimbakfar.co.il/product/myth-plapy-lklbym-vchtvlym-knl-slkt-dgm-lvlh-m-chvm-doka3t
+https://gurimbakfar.co.il/product/myth-plapy-lklbym-vchtvlym-knl-slkt-dgm-lvlh-m-chvm-t1r8ta
 - Price: 250.00 ILS
 - Availability: In stock
 - Category: מיטות ומזרונים
@@ -1575,7 +1584,7 @@ https://gurimbakfar.co.il/product/nature-wild-nyytsr-bvgr-brvvz-vdg-12-kg-f5jr56
 - Image: https://gurimbakfar.co.il/assets/product-1781772692584-e8iw2l.webp
 
 ### מיטה פלאפי לכלבים וחתולים קנל סלקט דגם לולה S אפור
-https://gurimbakfar.co.il/product/myth-plapy-lklbym-vchtvlym-knl-slkt-dgm-lvlh-s-apvr-j2fn43
+https://gurimbakfar.co.il/product/myth-plapy-lklbym-vchtvlym-knl-slkt-dgm-lvlh-s-apvr-2xosl7
 - Price: 180.00 ILS
 - Availability: In stock
 - Category: מיטות ומזרונים
@@ -1681,13 +1690,6 @@ https://gurimbakfar.co.il/product/kvpst-achsvn-akrylyt-18-l-rm2olr
 - Availability: In stock
 - Category: כלי אוכל ושתייה
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1783278334293-kco42w.webp
-
-### מתקן משולב למים/מזון 1.5 ליטר VIOLA
-https://gurimbakfar.co.il/product/mtkn-mshvlb-lmymmzvn-15-lytr-viola-x76i76
-- Price: 55.00 ILS
-- Availability: In stock
-- Category: כלי אוכל ושתייה
-- Image: https://gurimbakfar.co.il/assets/product-enhanced-1782845605064-qs1c8y.webp
 
 ---
 

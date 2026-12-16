@@ -1,10 +1,38 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-16T10:26:22.756Z",
+  "generated_at": "2026-12-16T13:51:41.625Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
-  "count": 276,
+  "count": 277,
   "products": [
+    {
+      "id": "8e915ad1-ad8a-47af-8b93-4a542ba52d56",
+      "slug": "bystrv-bistro-bvplv-lklb-mgza-bynvny-gdvl-25-kg-23ego3",
+      "name": "ביסטרו BISTRO בופלו לכלב מגזע בינוני-גדול 2.5 ק״ג",
+      "name_translations": {
+        "en": "BISTRO Buffalo for Medium-Large Breed Dogs 2.5 kg",
+        "he": "ביסטרו BISTRO בופלו לכלב מגזע בינוני-גדול 2.5 ק״ג",
+        "ru": "Бистро BISTRO Буффало для собак средних и крупных пород 2.5 кг"
+      },
+      "description": "<p>ביסטרו (BISTRO) בופלו הוא מזון יבש מסדרת <strong>אולטרה פרימיום</strong>. מותאם לצרכים התזונתיים של כלבים בוגרים מגזעים בינוניים וגדולים. הפורמולה משלבת בופלו, אורז מלא ורכיבים תזונתיים נבחרים. אלו מספקים חלבונים, שומנים וחומצות שומן חיוניות לתזונה היומיומית של הכלב.</p><p></p><p>המזון מכיל 46% רכיבי בופלו, הכוללים 20% הידרוליזט מבשר טרי ו26% בופלו מיובש, מקור עשיר לחלבון מן החי. תכולה של 26% חלבון ו15% שומן מסייעת בשמירה על מסת השריר ובאספקת האנרגיה הדרושה לפעילות היומיומית.</p><p></p><p>הפורמולה מכילה חומצות שומן אומגה 3 ו6 לתמיכה בבריאות העור ובשמירה על פרווה מבריקה. תוספת גלוקוזאמין וכונדרויטין סולפט תומכת בבריאות המפרקים ובתנועתיות. </p>",
+      "short_description": "ביסטרו (BISTRO) בופלו הוא מזון יבש מסדרת אולטרה פרימיום. מותאם לצרכים התזונתיים של כלבים בוגרים מגזעים בינוניים וגדולים. הפורמולה משלבת בופלו, אורז מלא ורכיבים תזונתיים נבחרים. אלו מספקים חלבונים, שומנים וחומצות שומן חיוניות לתזונה היומיומית של הכלב.",
+      "sku": null,
+      "brand": "BISTRO",
+      "price": 120,
+      "base_price": 120,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://gurimbakfar.co.il/assets/product-1797427832964-uuic.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/bystrv-bistro-bvplv-lklb-mgza-bynvny-gdvl-25-kg-23ego3",
+      "categories": [
+        "מזון יבש"
+      ],
+      "updated_at": "2026-12-16T13:49:51.946Z"
+    },
     {
       "id": "15d0c106-0606-403e-8f57-1848d10426f2",
       "slug": "bystrv-bistro-slmvn-lgvr-mgza-bynvny-gdvl-25-kg-r1djal",
@@ -12,7 +40,7 @@
       "name_translations": {
         "en": "BISTRO Salmon for Medium-Large Breed Puppy 2.5 kg",
         "he": "ביסטרו BISTRO סלמון לגור מגזע בינוני-גדול 2.5 ק\"ג",
-        "ru": "Bistro BISTRO лосось для щенков средних и крупных пород 2.5 кг"
+        "ru": "BISTRO Бистро лосось для щенков средних и крупных пород 2.5 кг"
       },
       "description": "<p>ביסטרו (BISTRO) סלמון הוא מזון יבש מסדרת <strong>אולטרה פרימיום</strong>. מותאם לצרכים התזונתיים של גורי כלבים מגזעים בינוניים וגדולים בתקופת הגדילה וההתפתחות. הפורמולה משלבת סלמון, אורז מלא ורכיבים תזונתיים נבחרים. אלו מספקים חלבונים, שומנים וחומצות שומן חיוניות לתזונה היומיומית של הגור.</p><p>המזון מכיל 46.5% רכיבי סלמון, הכוללים 20% הידרוליזט מדג טרי ו26.5% סלמון מיובש, מקור עשיר לחלבון מן החי. תכולה של 31% חלבון ו17% שומן מסייעת בהתפתחות מסת השריר ובאספקת האנרגיה הדרושה בתקופת הגדילה.</p><p>הפורמולה עשירה בחומצות שומן אומגה 3 ו־6 לתמיכה בבריאות העור ובשמירה על פרווה מבריקה. תוספת גלוקוזאמין וכונדרויטין סולפט תומכת בבריאות המפרקים ובתנועתיות. לבסוף, פרה ביוטיקה תומכת במערכת העיכול ובשמירה על איזון אוכלוסיית חיידקי המעי.</p>",
       "short_description": "ביסטרו (BISTRO) סלמון הוא מזון יבש מסדרת אולטרה פרימיום. מותאם לצרכים התזונתיים של גורי כלבים מגזעים בינוניים וגדולים בתקופת הגדילה וההתפתחות. הפורמולה משלבת סלמון, אורז מלא ורכיבים תזונתיים נבחרים. אלו מספקים חלבונים, שומנים וחומצות שומן חיוניות לתזונה היומיומית של הגור.",
@@ -31,7 +59,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-16T10:24:34.684Z"
+      "updated_at": "2026-12-16T10:26:25.622Z"
     },
     {
       "id": "906712d8-9f0f-4bda-aae9-4565272ea5a1",
@@ -5123,12 +5151,12 @@
     },
     {
       "id": "8cca5252-ec10-47e0-8c62-e5d491eda489",
-      "slug": "myth-plapy-lklbym-vchtvlym-knl-slkt-dgm-lvlh-m-chvm-doka3t",
+      "slug": "myth-plapy-lklbym-vchtvlym-knl-slkt-dgm-lvlh-m-chvm-t1r8ta",
       "name": "מיטה פלאפי לכלבים וחתולים קנל סלקט דגם לולה M חום",
       "name_translations": {
         "en": "Fluffy Bed for Dogs and Cats Kennel Select Lola Model M Brown",
         "he": "מיטה פלאפי לכלבים וחתולים קנל סלקט דגם לולה M חום",
-        "ru": "Мягкая кровать для собак и кошек Kennel Select модель Lola M коричневая"
+        "ru": "Пушистая кровать для собак и кошек Kennel Select модель Lola M коричневая"
       },
       "description": "",
       "short_description": null,
@@ -5143,11 +5171,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/myth-plapy-lklbym-vchtvlym-knl-slkt-dgm-lvlh-m-chvm-doka3t",
+      "url": "https://gurimbakfar.co.il/product/myth-plapy-lklbym-vchtvlym-knl-slkt-dgm-lvlh-m-chvm-t1r8ta",
       "categories": [
         "מיטות ומזרונים"
       ],
-      "updated_at": "2026-07-19T13:32:38.738Z"
+      "updated_at": "2026-12-16T10:37:55.478Z"
     },
     {
       "id": "de9e4c5b-2fb2-45ef-931c-7acfa4a6f0c8",
@@ -5235,7 +5263,7 @@
     },
     {
       "id": "327168a0-2b6b-46d9-98e6-93c186ebc23d",
-      "slug": "myth-plapy-lklbym-vchtvlym-knl-slkt-dgm-lvlh-s-apvr-j2fn43",
+      "slug": "myth-plapy-lklbym-vchtvlym-knl-slkt-dgm-lvlh-s-apvr-2xosl7",
       "name": "מיטה פלאפי לכלבים וחתולים קנל סלקט דגם לולה S אפור",
       "name_translations": {
         "en": "Fluffy Bed for Dogs and Cats Kennel Select Lola Model S Gray",
@@ -5255,11 +5283,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/myth-plapy-lklbym-vchtvlym-knl-slkt-dgm-lvlh-s-apvr-j2fn43",
+      "url": "https://gurimbakfar.co.il/product/myth-plapy-lklbym-vchtvlym-knl-slkt-dgm-lvlh-s-apvr-2xosl7",
       "categories": [
         "מיטות ומזרונים"
       ],
-      "updated_at": "2026-07-19T13:32:38.738Z"
+      "updated_at": "2026-12-16T10:37:30.996Z"
     },
     {
       "id": "00dffc6f-01bc-4e51-b369-4cd5461a4f1a",
