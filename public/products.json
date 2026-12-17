@@ -1,6 +1,6 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-16T13:51:41.625Z",
+  "generated_at": "2026-12-17T12:54:46.774Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
   "count": 277,
@@ -425,14 +425,14 @@
     },
     {
       "id": "c87086f7-c299-4fd8-9932-ba49dcaefcce",
-      "slug": "prymyl-klb-svpr-prymyvm-gvnyvr-25-kg-qhqxfj",
-      "name": "פרימיל כלב סופר פרימיום ג'וניור 2.5 ק\"ג",
+      "slug": "prymyl-klb-svpr-prymyvm-gvnyvr-jj8qyr",
+      "name": "פרימיל כלב סופר פרימיום ג'וניור ",
       "name_translations": {
-        "en": "Primeal Dog Super Premium Junior 2.5 kg",
-        "he": "פרימיל כלב סופר פרימיום ג'וניור 2.5 ק\"ג",
-        "ru": "Primeal собака супер премиум Junior 2.5 кг"
+        "en": "Primeal Dog Super Premium Junior",
+        "he": "פרימיל כלב סופר פרימיום ג'וניור ",
+        "ru": "Primeal собака супер премиум Джуниор"
       },
-      "description": "<p class=\"ql-align-justify\">מזון מלא לגורים ולכלבים צעירים.</p><p class=\"ql-align-justify\">עשיר במרכיבי מאקרו ומיקרו, חומצות אמינו מאוזנות היטב תוכן עם חומצות שומן איכותיות, פרוקטואליגוסכרידים טבעיים ומנווליגוסכרידים המספקים ניצול מעולה ועיכול מזון המסייע לצמיחה ובנייה תקינה של העצמות.</p><p class=\"ql-align-justify\">איזון של חומצות שומן אומגה 6 ו-3, DHA מועיל במיוחד להפחתת מתח בכלבים צעירים.</p><p></p>",
+      "description": "<p class=\"ql-align-justify\">מזון מלא לגורים ולכלבים צעירים.</p><p class=\"ql-align-justify\">עשיר במרכיבי מאקרו ומיקרו, חומצות אמינו מאוזנות היטב תוכן עם חומצות שומן איכותיות, פרוקטואליגוסכרידים טבעיים ומנווליגוסכרידים המספקים ניצול מעולה ועיכול מזון המסייע לצמיחה ובנייה תקינה של העצמות.</p><p class=\"ql-align-justify\">איזון של חומצות שומן אומגה 6 ו-3, DHA מועיל במיוחד להפחתת מתח בכלבים צעירים.</p>",
       "short_description": "פרימיל ג'וניור הינו מזון יבש מלא עבור גורים וכלבים צעירים. ",
       "sku": null,
       "brand": "פרימיל",
@@ -445,11 +445,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/prymyl-klb-svpr-prymyvm-gvnyvr-25-kg-qhqxfj",
+      "url": "https://gurimbakfar.co.il/product/prymyl-klb-svpr-prymyvm-gvnyvr-jj8qyr",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-06T15:48:26.233Z"
+      "updated_at": "2026-12-17T12:53:15.194Z"
     },
     {
       "id": "064d322f-bba7-4f38-a07b-705d97ce0f67",
