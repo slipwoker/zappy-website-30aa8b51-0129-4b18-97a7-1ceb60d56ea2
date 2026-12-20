@@ -7848,9 +7848,9 @@ Brand: WIGGLE
 ---
 
 ### WIGGLE אוזן בופאלו 70 גרם
-URL: https://gurimbakfar.co.il/product/wiggle-avzn-bvpalv-70-grm-9yi7dw
+URL: https://gurimbakfar.co.il/product/wiggle-avzn-bvpalv-70-grm-ozf5ng
 Price: 25.00 ILS
-Availability: In stock
+Availability: Out of stock
 Brand: WIGGLE
 
 אוזן בופאלו 100% רכיב יחיד (אוזן בופאלו בלבד). דל שומן ועשיר בחלבון, מהווה חלופה דלת שומן באופן משמעותי בהשוואה לאוזני חזיר או בקר רגילות. המרקם הקשיח מסייע בניקוי שיניים והפחתת אבנית בזמן הלעיסה. מתאים בעיקר לכלבים בינוניים וגדולים המחפשים תעסוקה ממושכת.
@@ -7915,7 +7915,7 @@ Brand: purry
 ---
 
 ### WIGGLE קוביות חזה ברווז מיובשות בהקפאה 40 גרם
-URL: https://gurimbakfar.co.il/product/wiggle-kvbyvt-chzh-brvvz-myvbshvt-bhkpah-40-grm-cpcysi
+URL: https://gurimbakfar.co.il/product/wiggle-kvbyvt-chzh-brvvz-myvbshvt-bhkpah-40-grm-kjxcim
 Price: 19.00 ILS
 Availability: In stock
 Brand: wiggle

@@ -1,6 +1,6 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-17T13:14:30.885Z",
+  "generated_at": "2026-12-20T10:56:52.781Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
   "count": 277,
@@ -617,7 +617,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:31:17.998Z"
+      "updated_at": "2026-12-18T11:28:41.660Z"
     },
     {
       "id": "1a64951e-1239-4439-b2e2-57bcbbe40065",
@@ -993,14 +993,14 @@
     },
     {
       "id": "0e5b1c58-d0f0-4e83-b74a-c8a91a4bd920",
-      "slug": "wiggle-avzn-bvpalv-70-grm-9yi7dw",
+      "slug": "wiggle-avzn-bvpalv-70-grm-ozf5ng",
       "name": "WIGGLE אוזן בופאלו 70 גרם",
       "name_translations": {
         "en": "WIGGLE Buffalo Ear 70g",
         "he": "WIGGLE אוזן בופאלו 70 גרם",
         "ru": "WIGGLE Ухо буйвола 70 грамм"
       },
-      "description": "<ul><li>אוזן בופאלו  100% רכיב יחיד (אוזן בופאלו בלבד).</li><li>דל שומן ועשיר בחלבון, מהווה חלופה דלת שומן באופן משמעותי בהשוואה לאוזני חזיר או בקר רגילות.</li><li>המרקם הקשיח מסייע בניקוי שיניים והפחתת אבנית בזמן הלעיסה.</li><li>מתאים בעיקר לכלבים בינוניים וגדולים המחפשים תעסוקה ממושכת.</li></ul><p></p>",
+      "description": "<ul><li>אוזן בופאלו 100% רכיב יחיד (אוזן בופאלו בלבד).</li><li>דל שומן ועשיר בחלבון, מהווה חלופה דלת שומן באופן משמעותי בהשוואה לאוזני חזיר או בקר רגילות.</li><li>המרקם הקשיח מסייע בניקוי שיניים והפחתת אבנית בזמן הלעיסה.</li><li>מתאים בעיקר לכלבים בינוניים וגדולים המחפשים תעסוקה ממושכת.</li></ul>",
       "short_description": "אוזן בופאלו של חברת Wiggle (וויגל) היא חטיף לעיסה טבעי ובריא לכלבים, העשוי מ-100% אוזני באפלו מיובשות.",
       "sku": null,
       "brand": "WIGGLE",
@@ -1011,13 +1011,13 @@
       "images": [
         "https://gurimbakfar.co.il/assets/product-ai-fit-1792915353058-9vzdu.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/wiggle-avzn-bvpalv-70-grm-9yi7dw",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://gurimbakfar.co.il/product/wiggle-avzn-bvpalv-70-grm-ozf5ng",
       "categories": [
         "עצמות לעיסה"
       ],
-      "updated_at": "2026-11-20T13:06:33.389Z"
+      "updated_at": "2026-12-20T10:55:02.911Z"
     },
     {
       "id": "25b5474c-e1ea-4067-909e-42d4d3f489ce",
@@ -1217,7 +1217,7 @@
     },
     {
       "id": "3c566257-1bdf-4271-b43d-0d2383e13e80",
-      "slug": "wiggle-kvbyvt-chzh-brvvz-myvbshvt-bhkpah-40-grm-cpcysi",
+      "slug": "wiggle-kvbyvt-chzh-brvvz-myvbshvt-bhkpah-40-grm-kjxcim",
       "name": "WIGGLE קוביות חזה ברווז מיובשות בהקפאה 40 גרם",
       "name_translations": {
         "en": "WIGGLE Freeze-Dried Duck Breast Cubes 40g",
@@ -1237,11 +1237,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/wiggle-kvbyvt-chzh-brvvz-myvbshvt-bhkpah-40-grm-cpcysi",
+      "url": "https://gurimbakfar.co.il/product/wiggle-kvbyvt-chzh-brvvz-myvbshvt-bhkpah-40-grm-kjxcim",
       "categories": [
         "חטיפים טבעיים"
       ],
-      "updated_at": "2026-11-16T10:17:11.958Z"
+      "updated_at": "2026-12-20T10:55:19.714Z"
     },
     {
       "id": "a0d9bfe4-f3d8-4829-b074-daae67de5e34",
