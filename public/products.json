@@ -1,6 +1,6 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-20T10:56:52.781Z",
+  "generated_at": "2026-12-21T14:45:35.065Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
   "count": 277,
@@ -617,7 +617,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-18T11:28:41.660Z"
+      "updated_at": "2026-12-20T17:23:06.094Z"
     },
     {
       "id": "1a64951e-1239-4439-b2e2-57bcbbe40065",
@@ -813,7 +813,7 @@
       "categories": [
         "חטיפים"
       ],
-      "updated_at": "2026-10-28T14:49:36.846Z"
+      "updated_at": "2026-12-20T14:32:39.839Z"
     },
     {
       "id": "a9e67fbd-9fe6-4d7d-ab63-5d35216fafb3",
@@ -5375,7 +5375,7 @@
     },
     {
       "id": "cfcbe0d8-c030-4741-aa07-6467b384f0c1",
-      "slug": "styspkshn-gvrym-gza-gdvl-avp-20-kg-eob6lp",
+      "slug": "styspkshn-gvrym-gza-gdvl-avp-20-kg-glwfoe",
       "name": "סטיספקשן גורים גזע גדול עוף 20 ק\"ג",
       "name_translations": {
         "en": "Satisfaction Large Breed Puppies Chicken 20 kg",
@@ -5395,11 +5395,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/styspkshn-gvrym-gza-gdvl-avp-20-kg-eob6lp",
+      "url": "https://gurimbakfar.co.il/product/styspkshn-gvrym-gza-gdvl-avp-20-kg-glwfoe",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:38:53.258Z"
+      "updated_at": "2026-12-21T14:43:39.435Z"
     },
     {
       "id": "5db5f8ee-b761-4340-a8d7-79e4f8150727",
