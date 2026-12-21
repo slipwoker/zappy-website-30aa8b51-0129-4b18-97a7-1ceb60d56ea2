@@ -73,7 +73,16 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 277** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+**Total active products: 278** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+
+### כדור קשיח 
+https://gurimbakfar.co.il/product/kdvr-kshych-7gn9id
+- Price: 35.00 ILS
+- Availability: In stock
+- Category: צעצועים
+- SKU: PR-65095
+- Description: כדור קשיח צבע אדום, מתאים לכלבים בוגרים מגזע גדול
+- Image: https://gurimbakfar.co.il/assets/product-1797864968118-ml7gq.webp
 
 ### ביסטרו BISTRO בופלו לכלב מגזע בינוני-גדול 2.5 ק״ג
 https://gurimbakfar.co.il/product/bystrv-bistro-bvplv-lklb-mgza-bynvny-gdvl-25-kg-23ego3
@@ -1683,13 +1692,6 @@ https://gurimbakfar.co.il/product/stnd-2-karvt-avkl-mym-15-sm-sk0x3s
 - Availability: In stock
 - Category: כלי אוכל ושתייה
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1782845464192-ymem9k.webp
-
-### קופסת אחסון אקרילית 1.8 L
-https://gurimbakfar.co.il/product/kvpst-achsvn-akrylyt-18-l-rm2olr
-- Price: 34.00 ILS
-- Availability: In stock
-- Category: כלי אוכל ושתייה
-- Image: https://gurimbakfar.co.il/assets/product-enhanced-1783278334293-kco42w.webp
 
 ---
 
