@@ -1,6 +1,6 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-24T10:38:50.323Z",
+  "generated_at": "2026-12-24T11:19:39.550Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
   "count": 281,
@@ -1187,7 +1187,7 @@
     },
     {
       "id": "8cf00b92-1e16-494c-8688-fb664d73195f",
-      "slug": "smvkys-byskvvytym-lklbym-pytsh-vbzylykvm-jno1yh",
+      "slug": "smvkys-byskvvytym-lklbym-pytsh-vbzylykvm-d8kiev",
       "name": "סמוקיס ביסקוויטים לכלבים פיצה ובזיליקום",
       "name_translations": {
         "en": "Smokies Dog Biscuits Pizza and Basil",
@@ -1207,13 +1207,13 @@
         "https://gurimbakfar.co.il/assets/product-1791209460460-pngmqnh.webp",
         "https://gurimbakfar.co.il/assets/product-1791209520116-nhlxz.webp"
       ],
-      "in_stock": false,
-      "stock_status": "out_of_stock",
-      "url": "https://gurimbakfar.co.il/product/smvkys-byskvvytym-lklbym-pytsh-vbzylykvm-jno1yh",
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/smvkys-byskvvytym-lklbym-pytsh-vbzylykvm-d8kiev",
       "categories": [
         "חטיפים טבעיים"
       ],
-      "updated_at": "2026-10-25T06:45:10.542Z"
+      "updated_at": "2026-12-24T11:12:15.097Z"
     },
     {
       "id": "7dac0c85-5c62-486e-92b4-5efaff0a958b",
@@ -1327,7 +1327,7 @@
     },
     {
       "id": "3c566257-1bdf-4271-b43d-0d2383e13e80",
-      "slug": "wiggle-kvbyvt-chzh-brvvz-myvbshvt-bhkpah-40-grm-kjxcim",
+      "slug": "wiggle-kvbyvt-chzh-brvvz-myvbshvt-bhkpah-40-grm-pu5lck",
       "name": "WIGGLE קוביות חזה ברווז מיובשות בהקפאה 40 גרם",
       "name_translations": {
         "en": "WIGGLE Freeze-Dried Duck Breast Cubes 40g",
@@ -1347,20 +1347,20 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/wiggle-kvbyvt-chzh-brvvz-myvbshvt-bhkpah-40-grm-kjxcim",
+      "url": "https://gurimbakfar.co.il/product/wiggle-kvbyvt-chzh-brvvz-myvbshvt-bhkpah-40-grm-pu5lck",
       "categories": [
         "חטיפים טבעיים"
       ],
-      "updated_at": "2026-12-20T10:55:19.714Z"
+      "updated_at": "2026-12-24T11:13:14.746Z"
     },
     {
       "id": "a0d9bfe4-f3d8-4829-b074-daae67de5e34",
-      "slug": "wiggle-kvbyvt-kbd-bkr-myvbshvt-bhkpah-40-grm-htc0gd",
+      "slug": "wiggle-kvbyvt-kbd-bkr-myvbshvt-bhkpah-40-grm-98qyhs",
       "name": "WIGGLE קוביות כבד בקר מיובשות בהקפאה 40 גרם",
       "name_translations": {
         "en": "WIGGLE Freeze-Dried Beef Liver Cubes 40g",
         "he": "WIGGLE קוביות כבד בקר מיובשות בהקפאה 40 גרם",
-        "ru": "WIGGLE кубики говяжьей печени сублимационной сушки 40 г"
+        "ru": "WIGGLE кубики говяжьей печени сублимационной сушки 40 грамм"
       },
       "description": "",
       "short_description": null,
@@ -1373,22 +1373,22 @@
       "images": [
         "https://gurimbakfar.co.il/assets/product-ai-fit-1787735941368-r4s2zk.webp"
       ],
-      "in_stock": false,
-      "stock_status": "out_of_stock",
-      "url": "https://gurimbakfar.co.il/product/wiggle-kvbyvt-kbd-bkr-myvbshvt-bhkpah-40-grm-htc0gd",
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/wiggle-kvbyvt-kbd-bkr-myvbshvt-bhkpah-40-grm-98qyhs",
       "categories": [
         "חטיפים טבעיים"
       ],
-      "updated_at": "2026-12-06T10:16:42.268Z"
+      "updated_at": "2026-12-24T11:13:41.043Z"
     },
     {
       "id": "e7fb8730-4e3e-4881-ad3c-bce9d2590593",
-      "slug": "wiggle-kvbyvt-chzh-avp-myvbshvt-bhkpah-40-grm-6k46mp",
+      "slug": "wiggle-kvbyvt-chzh-avp-myvbshvt-bhkpah-40-grm-wj5kyn",
       "name": "WIGGLE קוביות חזה עוף מיובשות בהקפאה - 40 גרם",
       "name_translations": {
         "en": "WIGGLE Freeze-Dried Chicken Breast Cubes - 40g",
         "he": "WIGGLE קוביות חזה עוף מיובשות בהקפאה - 40 גרם",
-        "ru": "WIGGLE Кубики куриной грудки сублимационной сушки - 40 г"
+        "ru": "WIGGLE Кубики куриной грудки сублимационной сушки - 40 грамм"
       },
       "description": "",
       "short_description": null,
@@ -1401,22 +1401,22 @@
       "images": [
         "https://gurimbakfar.co.il/assets/product-ai-fit-1787735493921-u9nv4.webp"
       ],
-      "in_stock": false,
-      "stock_status": "out_of_stock",
-      "url": "https://gurimbakfar.co.il/product/wiggle-kvbyvt-chzh-avp-myvbshvt-bhkpah-40-grm-6k46mp",
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/wiggle-kvbyvt-chzh-avp-myvbshvt-bhkpah-40-grm-wj5kyn",
       "categories": [
         "חטיפים טבעיים"
       ],
-      "updated_at": "2026-12-06T10:53:36.239Z"
+      "updated_at": "2026-12-24T11:13:58.569Z"
     },
     {
       "id": "b00ed022-3848-42cd-8766-a42e4afca0be",
-      "slug": "wiggle-kvbyvt-kbd-brvvz-myvbshvt-bhkpah-40-grm-pe1lit",
+      "slug": "wiggle-kvbyvt-kbd-brvvz-myvbshvt-bhkpah-40-grm-78c00y",
       "name": "WIGGLE קוביות כבד ברווז מיובשות בהקפאה 40 גרם",
       "name_translations": {
         "en": "WIGGLE Freeze-Dried Duck Liver Cubes 40g",
         "he": "WIGGLE קוביות כבד ברווז מיובשות בהקפאה 40 גרם",
-        "ru": "WIGGLE кубики утиной печени сублимационной сушки 40 грамм"
+        "ru": "WIGGLE кубики утиной печени сублимационной сушки 40 г"
       },
       "description": "",
       "short_description": null,
@@ -1429,17 +1429,17 @@
       "images": [
         "https://gurimbakfar.co.il/assets/product-1787735334069-1du73n.webp"
       ],
-      "in_stock": false,
-      "stock_status": "out_of_stock",
-      "url": "https://gurimbakfar.co.il/product/wiggle-kvbyvt-kbd-brvvz-myvbshvt-bhkpah-40-grm-pe1lit",
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/wiggle-kvbyvt-kbd-brvvz-myvbshvt-bhkpah-40-grm-78c00y",
       "categories": [
         "חטיפים טבעיים"
       ],
-      "updated_at": "2026-12-06T10:54:32.665Z"
+      "updated_at": "2026-12-24T11:15:32.604Z"
     },
     {
       "id": "0f54b7a7-1963-4b06-911d-33b301957f0b",
-      "slug": "wiggle-kvbyvt-slmvn-myvbshvt-bhkpah-40-grm-nruobl",
+      "slug": "wiggle-kvbyvt-slmvn-myvbshvt-bhkpah-40-grm-5zpkgm",
       "name": "WIGGLE קוביות סלמון מיובשות בהקפאה 40 גרם",
       "name_translations": {
         "en": "WIGGLE Freeze-Dried Salmon Cubes 40g",
@@ -1457,22 +1457,22 @@
       "images": [
         "https://gurimbakfar.co.il/assets/product-ai-fit-1787735279584-yf8w5j.webp"
       ],
-      "in_stock": false,
-      "stock_status": "out_of_stock",
-      "url": "https://gurimbakfar.co.il/product/wiggle-kvbyvt-slmvn-myvbshvt-bhkpah-40-grm-nruobl",
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/wiggle-kvbyvt-slmvn-myvbshvt-bhkpah-40-grm-5zpkgm",
       "categories": [
         "חטיפים טבעיים"
       ],
-      "updated_at": "2026-12-06T10:54:15.209Z"
+      "updated_at": "2026-12-24T11:16:09.908Z"
     },
     {
       "id": "4a1031a6-d36c-48f4-9ccc-e70ec22cf8c9",
-      "slug": "wiggle-kvbyvt-kbd-avp-myvbshvt-bhkpah-40-grm-4l1zns",
+      "slug": "wiggle-kvbyvt-kbd-avp-myvbshvt-bhkpah-40-grm-ac5mp4",
       "name": "WIGGLE קוביות כבד עוף מיובשות בהקפאה 40 גרם",
       "name_translations": {
         "en": "WIGGLE Freeze-Dried Chicken Liver Cubes 40g",
         "he": "WIGGLE קוביות כבד עוף מיובשות בהקפאה 40 גרם",
-        "ru": "WIGGLE кубики из куриной печени, сублимированные 40 г"
+        "ru": "WIGGLE кубики куриной печени сублимационной сушки 40 г"
       },
       "description": "",
       "short_description": "חטיף 100% טבעי",
@@ -1487,11 +1487,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/wiggle-kvbyvt-kbd-avp-myvbshvt-bhkpah-40-grm-4l1zns",
+      "url": "https://gurimbakfar.co.il/product/wiggle-kvbyvt-kbd-avp-myvbshvt-bhkpah-40-grm-ac5mp4",
       "categories": [
         "חטיפים טבעיים"
       ],
-      "updated_at": "2026-09-10T09:41:56.244Z"
+      "updated_at": "2026-12-24T11:17:36.127Z"
     },
     {
       "id": "0d777080-2523-4164-ae37-569527bd037b",
@@ -5907,10 +5907,10 @@
     },
     {
       "id": "70b82793-842a-426c-9119-4de05b97c5f9",
-      "slug": "hnrys-azny-baplv-chtvkvt-ikcsli",
+      "slug": "hnrys-azny-baplv-chtvkvt-p4dler",
       "name": "הנריס אזני באפלו חתוכות",
       "name_translations": {
-        "en": "Henris Buffalo Ears Cut",
+        "en": "Henris Buffalo Ear Cuts",
         "he": "הנריס אזני באפלו חתוכות",
         "ru": "Хенрис уши буйвола нарезанные"
       },
@@ -5925,13 +5925,13 @@
       "images": [
         "https://gurimbakfar.co.il/assets/product-enhanced-1783278674555-kf4ic.webp"
       ],
-      "in_stock": true,
-      "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/hnrys-azny-baplv-chtvkvt-ikcsli",
+      "in_stock": false,
+      "stock_status": "out_of_stock",
+      "url": "https://gurimbakfar.co.il/product/hnrys-azny-baplv-chtvkvt-p4dler",
       "categories": [
         "חטיפים טבעיים"
       ],
-      "updated_at": "2026-10-12T19:52:48.765Z"
+      "updated_at": "2026-12-24T11:16:24.707Z"
     },
     {
       "id": "adc02516-30ac-4190-a8cf-1b1744924ced",

@@ -7905,9 +7905,9 @@ Brand: WIGGLE
 ---
 
 ### סמוקיס ביסקוויטים לכלבים פיצה ובזיליקום
-URL: https://gurimbakfar.co.il/product/smvkys-byskvvytym-lklbym-pytsh-vbzylykvm-jno1yh
+URL: https://gurimbakfar.co.il/product/smvkys-byskvvytym-lklbym-pytsh-vbzylykvm-d8kiev
 Price: 20.00 ILS
-Availability: Out of stock
+Availability: In stock
 
 ---
 
@@ -7944,7 +7944,7 @@ Brand: purry
 ---
 
 ### WIGGLE קוביות חזה ברווז מיובשות בהקפאה 40 גרם
-URL: https://gurimbakfar.co.il/product/wiggle-kvbyvt-chzh-brvvz-myvbshvt-bhkpah-40-grm-kjxcim
+URL: https://gurimbakfar.co.il/product/wiggle-kvbyvt-chzh-brvvz-myvbshvt-bhkpah-40-grm-pu5lck
 Price: 19.00 ILS
 Availability: In stock
 Brand: wiggle
@@ -7952,39 +7952,39 @@ Brand: wiggle
 ---
 
 ### WIGGLE קוביות כבד בקר מיובשות בהקפאה 40 גרם
-URL: https://gurimbakfar.co.il/product/wiggle-kvbyvt-kbd-bkr-myvbshvt-bhkpah-40-grm-htc0gd
+URL: https://gurimbakfar.co.il/product/wiggle-kvbyvt-kbd-bkr-myvbshvt-bhkpah-40-grm-98qyhs
 Price: 19.00 ILS
-Availability: Out of stock
+Availability: In stock
 Brand: wiggle
 
 ---
 
 ### WIGGLE קוביות חזה עוף מיובשות בהקפאה - 40 גרם
-URL: https://gurimbakfar.co.il/product/wiggle-kvbyvt-chzh-avp-myvbshvt-bhkpah-40-grm-6k46mp
+URL: https://gurimbakfar.co.il/product/wiggle-kvbyvt-chzh-avp-myvbshvt-bhkpah-40-grm-wj5kyn
 Price: 19.00 ILS
-Availability: Out of stock
+Availability: In stock
 Brand: wiggle
 
 ---
 
 ### WIGGLE קוביות כבד ברווז מיובשות בהקפאה 40 גרם
-URL: https://gurimbakfar.co.il/product/wiggle-kvbyvt-kbd-brvvz-myvbshvt-bhkpah-40-grm-pe1lit
+URL: https://gurimbakfar.co.il/product/wiggle-kvbyvt-kbd-brvvz-myvbshvt-bhkpah-40-grm-78c00y
 Price: 19.00 ILS
-Availability: Out of stock
+Availability: In stock
 Brand: wiggle
 
 ---
 
 ### WIGGLE קוביות סלמון מיובשות בהקפאה 40 גרם
-URL: https://gurimbakfar.co.il/product/wiggle-kvbyvt-slmvn-myvbshvt-bhkpah-40-grm-nruobl
+URL: https://gurimbakfar.co.il/product/wiggle-kvbyvt-slmvn-myvbshvt-bhkpah-40-grm-5zpkgm
 Price: 19.00 ILS
-Availability: Out of stock
+Availability: In stock
 Brand: wiggle
 
 ---
 
 ### WIGGLE קוביות כבד עוף מיובשות בהקפאה 40 גרם
-URL: https://gurimbakfar.co.il/product/wiggle-kvbyvt-kbd-avp-myvbshvt-bhkpah-40-grm-4l1zns
+URL: https://gurimbakfar.co.il/product/wiggle-kvbyvt-kbd-avp-myvbshvt-bhkpah-40-grm-ac5mp4
 Price: 19.00 ILS
 Availability: In stock
 Brand: wiglle
@@ -9302,9 +9302,9 @@ Availability: In stock
 ---
 
 ### הנריס אזני באפלו חתוכות
-URL: https://gurimbakfar.co.il/product/hnrys-azny-baplv-chtvkvt-ikcsli
+URL: https://gurimbakfar.co.il/product/hnrys-azny-baplv-chtvkvt-p4dler
 Price: 26.00 ILS
-Availability: In stock
+Availability: Out of stock
 
 ---
 
