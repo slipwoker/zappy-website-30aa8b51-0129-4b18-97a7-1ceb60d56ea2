@@ -324,8 +324,8 @@ https://gurimbakfar.co.il/product/bvsh-advlt-avp-vdvchn-yfx26s
 - Image: https://gurimbakfar.co.il/assets/product-1785096718383-b1s9d.webp
 
 ### בולי סטיק אריזת חיסכון 250 גרם
-https://gurimbakfar.co.il/product/bvly-styk-aryzt-chyskvn-250-grm-7grc4a
-- Price: 130.00 ILS
+https://gurimbakfar.co.il/product/bvly-styk-aryzt-chyskvn-250-grm-8cmdem
+- Price: 140.00 ILS
 - Availability: In stock
 - Category: עצמות לעיסה
 - Image: https://gurimbakfar.co.il/assets/product-ai-fit-1793205069640-gzu79.webp
@@ -389,7 +389,7 @@ https://gurimbakfar.co.il/product/kvlr-nyylvn-chgvrh-2-abzmym-477-sm-tpno58
 - Image: https://gurimbakfar.co.il/assets/product-1793184171224-cuxfwj.webp
 
 ### WIGGLE רול בופאלו 180 גרם
-https://gurimbakfar.co.il/product/wiggle-rvl-bvpalv-180-grm-9qluhl
+https://gurimbakfar.co.il/product/wiggle-rvl-bvpalv-180-grm-adkcha
 - Price: 49.00 ILS
 - Availability: In stock
 - Category: עצמות לעיסה
@@ -407,9 +407,9 @@ https://gurimbakfar.co.il/product/wiggle-dgym-myvbshym-50-grm-s6da5k
 - Image: https://gurimbakfar.co.il/assets/product-ai-fit-1792916636118-qb8hrs.webp
 
 ### WIGGLE אוזן בופאלו 70 גרם
-https://gurimbakfar.co.il/product/wiggle-avzn-bvpalv-70-grm-ozf5ng
+https://gurimbakfar.co.il/product/wiggle-avzn-bvpalv-70-grm-8bl7sy
 - Price: 25.00 ILS
-- Availability: Out of stock
+- Availability: In stock
 - Category: עצמות לעיסה
 - Brand: WIGGLE
 - Description: אוזן בופאלו של חברת Wiggle (וויגל) היא חטיף לעיסה טבעי ובריא לכלבים, העשוי מ-100% אוזני באפלו מיובשות.
@@ -425,7 +425,7 @@ https://gurimbakfar.co.il/product/wiggle-tsmvt-avr-bvpalv-100-grm-s8hwq1
 - Image: https://gurimbakfar.co.il/assets/product-ai-fit-1792913938090-3y6lw7.webp
 
 ### WIGGLE צמות בוליסטיק 90 גרם
-https://gurimbakfar.co.il/product/wiggle-tsmvt-bvlystyk-90-grm-4jwoe5
+https://gurimbakfar.co.il/product/wiggle-tsmvt-bvlystyk-90-grm-lmn61f
 - Price: 59.00 ILS
 - Availability: In stock
 - Category: עצמות לעיסה

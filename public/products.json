@@ -1,6 +1,6 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-24T11:22:23.449Z",
+  "generated_at": "2026-12-24T11:26:44.668Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
   "count": 281,
@@ -815,7 +815,7 @@
     },
     {
       "id": "029d029b-009b-4b8f-abe7-e9ced32f36ff",
-      "slug": "bvly-styk-aryzt-chyskvn-250-grm-7grc4a",
+      "slug": "bvly-styk-aryzt-chyskvn-250-grm-8cmdem",
       "name": "בולי סטיק אריזת חיסכון 250 גרם",
       "name_translations": {
         "en": "Bully Stick Value Pack 250g",
@@ -826,8 +826,8 @@
       "short_description": null,
       "sku": null,
       "brand": null,
-      "price": 130,
-      "base_price": 130,
+      "price": 140,
+      "base_price": 140,
       "sale_price": null,
       "currency": "ILS",
       "images": [
@@ -835,11 +835,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/bvly-styk-aryzt-chyskvn-250-grm-7grc4a",
+      "url": "https://gurimbakfar.co.il/product/bvly-styk-aryzt-chyskvn-250-grm-8cmdem",
       "categories": [
         "עצמות לעיסה"
       ],
-      "updated_at": "2026-10-28T16:31:41.709Z"
+      "updated_at": "2026-12-24T11:23:45.172Z"
     },
     {
       "id": "e276443b-fd9f-45dc-9195-385589a560d9",
@@ -1047,14 +1047,14 @@
     },
     {
       "id": "99a6a346-9d6b-4bf3-9ce3-e47824579704",
-      "slug": "wiggle-rvl-bvpalv-180-grm-9qluhl",
+      "slug": "wiggle-rvl-bvpalv-180-grm-adkcha",
       "name": "WIGGLE רול בופאלו 180 גרם",
       "name_translations": {
         "en": "WIGGLE Buffalo Roll 180g",
         "he": "WIGGLE רול בופאלו 180 גרם",
         "ru": "WIGGLE Рол Буффало 180 грамм"
       },
-      "description": "<ul><li>עשוי 100% עור בופאלו טבעי (מונופרוטאין, מתאים לכלבים רגישים או אלרגיים).</li><li>מעולה לתעסוקה ולהפגת שעמום,  המרקם הסיבי והדחוס מספק שעות של לעיסה ממושכת שעוזרת לפרוק מתחים , פריקת אנרגייה. הלעיסה הקשיחה פועלת כמברשת שיניים טבעית המסייעת בהסרת פלאק והפחתת אבנית.</li><li> עשיר בחלבון טבעי ודל בשומן, ללא פחמימות, סוכרים, דגנים או חומרים משמרים.</li></ul><p></p>",
+      "description": "<ul><li>עשוי 100% עור בופאלו טבעי (מונופרוטאין, מתאים לכלבים רגישים או אלרגיים).</li><li>מעולה לתעסוקה ולהפגת שעמום, המרקם הסיבי והדחוס מספק שעות של לעיסה ממושכת שעוזרת לפרוק מתחים , פריקת אנרגייה. הלעיסה הקשיחה פועלת כמברשת שיניים טבעית המסייעת בהסרת פלאק והפחתת אבנית.</li><li>עשיר בחלבון טבעי ודל בשומן, ללא פחמימות, סוכרים, דגנים או חומרים משמרים.</li></ul>",
       "short_description": "חטיף WIGGLE בופאלו רול (180 גרם) הוא חטיף טבעי ועמיד לכלבים, העשוי מ-100% עור קרקפת בופאלו טבעי ומגולגל לגליל קשיח.",
       "sku": null,
       "brand": "WIGGLE",
@@ -1067,11 +1067,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/wiggle-rvl-bvpalv-180-grm-9qluhl",
+      "url": "https://gurimbakfar.co.il/product/wiggle-rvl-bvpalv-180-grm-adkcha",
       "categories": [
         "עצמות לעיסה"
       ],
-      "updated_at": "2026-10-25T09:38:32.749Z"
+      "updated_at": "2026-12-24T11:23:41.796Z"
     },
     {
       "id": "ede4b2cd-fa16-414e-b8e6-6533fe4f681a",
@@ -1103,7 +1103,7 @@
     },
     {
       "id": "0e5b1c58-d0f0-4e83-b74a-c8a91a4bd920",
-      "slug": "wiggle-avzn-bvpalv-70-grm-ozf5ng",
+      "slug": "wiggle-avzn-bvpalv-70-grm-8bl7sy",
       "name": "WIGGLE אוזן בופאלו 70 גרם",
       "name_translations": {
         "en": "WIGGLE Buffalo Ear 70g",
@@ -1121,13 +1121,13 @@
       "images": [
         "https://gurimbakfar.co.il/assets/product-ai-fit-1792915353058-9vzdu.webp"
       ],
-      "in_stock": false,
-      "stock_status": "out_of_stock",
-      "url": "https://gurimbakfar.co.il/product/wiggle-avzn-bvpalv-70-grm-ozf5ng",
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/wiggle-avzn-bvpalv-70-grm-8bl7sy",
       "categories": [
         "עצמות לעיסה"
       ],
-      "updated_at": "2026-12-20T10:55:02.911Z"
+      "updated_at": "2026-12-24T11:23:16.224Z"
     },
     {
       "id": "25b5474c-e1ea-4067-909e-42d4d3f489ce",
@@ -1159,12 +1159,12 @@
     },
     {
       "id": "f947e500-5d33-4ad6-90d6-22e96f69276c",
-      "slug": "wiggle-tsmvt-bvlystyk-90-grm-4jwoe5",
+      "slug": "wiggle-tsmvt-bvlystyk-90-grm-lmn61f",
       "name": "WIGGLE צמות בוליסטיק 90 גרם",
       "name_translations": {
-        "en": "WIGGLE Bully Sticks Braid 90g",
+        "en": "WIGGLE Bully Sticks Braided 90g",
         "he": "WIGGLE צמות בוליסטיק 90 גרם",
-        "ru": "WIGGLE Булли стик косичка 90 грамм"
+        "ru": "WIGGLE Булли Стик Косичка 90 грамм"
       },
       "description": "",
       "short_description": "בולי סטיק של המותג וויגל (Wiggle) הוא חטיף לעיסה טבעי לכלבים, העשוי מ-100% שריר בקר מיובש ללא תוספים או חומרים משמרים. \nצורת הצמה (המנוסחת לרוב מ-3 יחידות קלועות יחד) המיועדת להעניק לכלב חוויית לעיסה קשה וממושכת יותר.\nהאריזה מכילה 2 יח ",
@@ -1179,11 +1179,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/wiggle-tsmvt-bvlystyk-90-grm-4jwoe5",
+      "url": "https://gurimbakfar.co.il/product/wiggle-tsmvt-bvlystyk-90-grm-lmn61f",
       "categories": [
         "עצמות לעיסה"
       ],
-      "updated_at": "2026-11-15T10:47:45.404Z"
+      "updated_at": "2026-12-24T11:25:01.891Z"
     },
     {
       "id": "8cf00b92-1e16-494c-8688-fb664d73195f",

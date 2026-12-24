@@ -7796,8 +7796,8 @@ Brand: bosch
 ---
 
 ### בולי סטיק אריזת חיסכון 250 גרם
-URL: https://gurimbakfar.co.il/product/bvly-styk-aryzt-chyskvn-250-grm-7grc4a
-Price: 130.00 ILS
+URL: https://gurimbakfar.co.il/product/bvly-styk-aryzt-chyskvn-250-grm-8cmdem
+Price: 140.00 ILS
 Availability: In stock
 
 ---
@@ -7857,7 +7857,7 @@ Brand: JOHNDEERE
 ---
 
 ### WIGGLE רול בופאלו 180 גרם
-URL: https://gurimbakfar.co.il/product/wiggle-rvl-bvpalv-180-grm-9qluhl
+URL: https://gurimbakfar.co.il/product/wiggle-rvl-bvpalv-180-grm-adkcha
 Price: 49.00 ILS
 Availability: In stock
 Brand: WIGGLE
@@ -7877,9 +7877,9 @@ Brand: WIGGLE
 ---
 
 ### WIGGLE אוזן בופאלו 70 גרם
-URL: https://gurimbakfar.co.il/product/wiggle-avzn-bvpalv-70-grm-ozf5ng
+URL: https://gurimbakfar.co.il/product/wiggle-avzn-bvpalv-70-grm-8bl7sy
 Price: 25.00 ILS
-Availability: Out of stock
+Availability: In stock
 Brand: WIGGLE
 
 אוזן בופאלו 100% רכיב יחיד (אוזן בופאלו בלבד). דל שומן ועשיר בחלבון, מהווה חלופה דלת שומן באופן משמעותי בהשוואה לאוזני חזיר או בקר רגילות. המרקם הקשיח מסייע בניקוי שיניים והפחתת אבנית בזמן הלעיסה. מתאים בעיקר לכלבים בינוניים וגדולים המחפשים תעסוקה ממושכת.
@@ -7897,7 +7897,7 @@ Brand: WIGGLE
 ---
 
 ### WIGGLE צמות בוליסטיק 90 גרם
-URL: https://gurimbakfar.co.il/product/wiggle-tsmvt-bvlystyk-90-grm-4jwoe5
+URL: https://gurimbakfar.co.il/product/wiggle-tsmvt-bvlystyk-90-grm-lmn61f
 Price: 59.00 ILS
 Availability: In stock
 Brand: WIGGLE
