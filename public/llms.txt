@@ -73,7 +73,14 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 278** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+**Total active products: 279** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+
+### עצם בופאלו XL
+https://gurimbakfar.co.il/product/atsm-bvpalv-xl-kgq6wc
+- Price: 59.00 ILS
+- Availability: In stock
+- Category: עצמות לעיסה
+- Image: https://gurimbakfar.co.il/assets/product-1798107031601-go68s.webp
 
 ### כדור קשיח 
 https://gurimbakfar.co.il/product/kdvr-kshych-7gn9id
@@ -1685,13 +1692,6 @@ https://gurimbakfar.co.il/product/karvt-nyrvsth-ps-gvmy-ufqlu5
 - Availability: In stock
 - Category: כלי אוכל ושתייה
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1782845191642-5r6l2l.webp
-
-### סטנד+ 2 קערות אוכל מים 15 ס"מ 
-https://gurimbakfar.co.il/product/stnd-2-karvt-avkl-mym-15-sm-sk0x3s
-- Price: 45.00 ILS
-- Availability: In stock
-- Category: כלי אוכל ושתייה
-- Image: https://gurimbakfar.co.il/assets/product-enhanced-1782845464192-ymem9k.webp
 
 ---
 
