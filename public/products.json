@@ -1,10 +1,38 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-24T10:26:17.929Z",
+  "generated_at": "2026-12-24T10:33:17.691Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
-  "count": 280,
+  "count": 281,
   "products": [
+    {
+      "id": "8f37ac41-8298-47a3-80c7-e88aaf0bd45b",
+      "slug": "mzvn-klbym-rtvb-dvg-ayt-tsank-tlh-375-grm-3pbkih",
+      "name": "מזון כלבים רטוב דוג איט צ'אנק טלה 375 גרם",
+      "name_translations": {
+        "en": "Dog It Chunks Lamb Wet Dog Food 375g",
+        "he": "מזון כלבים רטוב דוג איט צ'אנק טלה 375 גרם",
+        "ru": "Влажный корм для собак Dog It Chunk Ягнёнок 375 г"
+      },
+      "description": "",
+      "short_description": null,
+      "sku": null,
+      "brand": null,
+      "price": 5,
+      "base_price": 5,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://gurimbakfar.co.il/assets/product-1798108109576-dgfnxl.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/mzvn-klbym-rtvb-dvg-ayt-tsank-tlh-375-grm-3pbkih",
+      "categories": [
+        "שימורים ומעדנים"
+      ],
+      "updated_at": "2026-12-24T10:31:40.879Z"
+    },
     {
       "id": "6966a823-9e48-40ea-901d-148b40138a70",
       "slug": "shymvry-dvg-ayt-ntchy-avp-brvtb-375-grm-yjupdb",
