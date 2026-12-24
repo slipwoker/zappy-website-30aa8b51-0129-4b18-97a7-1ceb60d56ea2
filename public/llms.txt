@@ -73,7 +73,13 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 279** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+**Total active products: 280** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+
+### שימורי דוג איט נתחי עוף ברוטב 375 גרם
+https://gurimbakfar.co.il/product/shymvry-dvg-ayt-ntchy-avp-brvtb-375-grm-yjupdb
+- Price: 5.00 ILS
+- Availability: In stock
+- Image: https://gurimbakfar.co.il/assets/product-1798107720402-jlhyzr.webp
 
 ### עצם בופאלו XL
 https://gurimbakfar.co.il/product/atsm-bvpalv-xl-kgq6wc
@@ -1441,7 +1447,7 @@ https://gurimbakfar.co.il/product/shymvry-prndy-70-bshr-avp-400-gr-7wix9b
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1782304983674-qib28a.webp
 
 ### מזון כלבים רטוב דוג איט צ'אנק בקר 375 גרם
-https://gurimbakfar.co.il/product/mzvn-klbym-rtvb-dvg-ayt-tsank-bkr-375-grm-zpi8hm
+https://gurimbakfar.co.il/product/mzvn-klbym-rtvb-dvg-ayt-tsank-bkr-375-grm-6aim80
 - Price: 5.00 ILS
 - Availability: In stock
 - Category: שימורים ומעדנים
@@ -1685,13 +1691,6 @@ https://gurimbakfar.co.il/product/styspkshn-slmvn-vavrz-klbym-gvrym-gkr6j8
 - Category: מזון יבש
 - Description: מתאים לכל סוגי הכלבים. SATISFACTION SALMÓN מספק תזונה מלאה, מזינה ומאוזנת, התורמת להתפתחות תקינה של מסת השריר ושלד חזק וברי
 - Image: https://gurimbakfar.co.il/assets/product-1782305625475-m2z2b7q.webp
-
-### קערות נירוסטה פס גומי
-https://gurimbakfar.co.il/product/karvt-nyrvsth-ps-gvmy-ufqlu5
-- Price: 30.00 ILS
-- Availability: In stock
-- Category: כלי אוכל ושתייה
-- Image: https://gurimbakfar.co.il/assets/product-enhanced-1782845191642-5r6l2l.webp
 
 ---
 

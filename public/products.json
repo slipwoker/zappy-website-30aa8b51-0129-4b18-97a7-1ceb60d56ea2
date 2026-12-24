@@ -1,10 +1,36 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-24T10:13:53.946Z",
+  "generated_at": "2026-12-24T10:26:17.929Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
-  "count": 279,
+  "count": 280,
   "products": [
+    {
+      "id": "6966a823-9e48-40ea-901d-148b40138a70",
+      "slug": "shymvry-dvg-ayt-ntchy-avp-brvtb-375-grm-yjupdb",
+      "name": "שימורי דוג איט נתחי עוף ברוטב 375 גרם",
+      "name_translations": {
+        "en": "Dog It Canned Chicken Chunks in Sauce 375g",
+        "he": "שימורי דוג איט נתחי עוף ברוטב 375 גרם",
+        "ru": "Консервы Dog It кусочки курицы в соусе 375 г"
+      },
+      "description": "",
+      "short_description": null,
+      "sku": null,
+      "brand": null,
+      "price": 5,
+      "base_price": 5,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://gurimbakfar.co.il/assets/product-1798107720402-jlhyzr.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/shymvry-dvg-ayt-ntchy-avp-brvtb-375-grm-yjupdb",
+      "categories": [],
+      "updated_at": "2026-12-24T10:23:46.312Z"
+    },
     {
       "id": "4703d59a-df17-4716-b1ad-4cfa1f37de81",
       "slug": "atsm-bvpalv-xl-kgq6wc",
@@ -4693,7 +4719,7 @@
     },
     {
       "id": "04bf369e-57ed-4e2e-bdac-41911877ae24",
-      "slug": "mzvn-klbym-rtvb-dvg-ayt-tsank-bkr-375-grm-zpi8hm",
+      "slug": "mzvn-klbym-rtvb-dvg-ayt-tsank-bkr-375-grm-6aim80",
       "name": "מזון כלבים רטוב דוג איט צ'אנק בקר 375 גרם",
       "name_translations": {
         "en": "Dog It Chunk Beef Wet Dog Food 375g",
@@ -4713,11 +4739,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/mzvn-klbym-rtvb-dvg-ayt-tsank-bkr-375-grm-zpi8hm",
+      "url": "https://gurimbakfar.co.il/product/mzvn-klbym-rtvb-dvg-ayt-tsank-bkr-375-grm-6aim80",
       "categories": [
         "שימורים ומעדנים"
       ],
-      "updated_at": "2026-12-21T15:10:52.691Z"
+      "updated_at": "2026-12-24T10:18:01.668Z"
     },
     {
       "id": "ff0d7bb4-31c9-4e21-830b-aabbdcc8eeed",
