@@ -73,7 +73,15 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 281** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+**Total active products: 282** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+
+### סטיספקשן גורים גזע קטן 3 ק"ג
+https://gurimbakfar.co.il/product/styspkshn-gvrym-gza-ktn-3-kg-447yn1
+- Price: 119.00 ILS
+- Availability: In stock
+- Category: מזון יבש
+- Description: מזון יבש לגורי כלבים מגזעים קטנים מומלץ במיוחד עבור גורי כלבים מגזעים קטנים (במשקל בוגר של 1.5 עד 10 ק”ג). במהלך תקופת הגדילה, הצרכים התזונתיים משתנים לא רק בהתאם לגודל הגזע, אלא גם בהתאם לגיל.
+- Image: https://gurimbakfar.co.il/assets/product-1798397960265-w7ayck.webp
 
 ### מזון כלבים רטוב דוג איט צ'אנק טלה 375 גרם
 https://gurimbakfar.co.il/product/mzvn-klbym-rtvb-dvg-ayt-tsank-tlh-375-grm-3pbkih
@@ -1645,9 +1653,9 @@ https://gurimbakfar.co.il/product/styspkshn-bvgr-gza-gdvl-avp-20-kg-k4gf33
 - Image: https://gurimbakfar.co.il/assets/product-1781513956786-o20cwl.webp
 
 ### סטיספקשן גורים גזע גדול עוף 20 ק"ג
-https://gurimbakfar.co.il/product/styspkshn-gvrym-gza-gdvl-avp-20-kg-glwfoe
+https://gurimbakfar.co.il/product/styspkshn-gvrym-gza-gdvl-avp-20-kg-3bb3x1
 - Price: 379.00 ILS
-- Availability: In stock
+- Availability: Out of stock
 - Category: מזון יבש
 - Description: המזון מתאים במיוחד עבור כלבים גורים (1 עד 24 חודשים) מגזע גדול (מעל 25 ק”ג משקל כלב בוגר). במהלך תקופת הגדילה משתנות הדרישות התזונתיות לא רק עבור גזעים שונים אלא גם בקבוצות גיל שונות.
 - Image: https://gurimbakfar.co.il/assets/product-1781514173535-069fj.webp
@@ -1682,14 +1690,6 @@ https://gurimbakfar.co.il/product/styspkshn-bvgr-gza-bynvny-avp-20-kg-ixmuki
 - Category: מזון יבש
 - Description: חשוב מאוד שכלבים יגדלו ללא משקל עודף בכדי להימנע מהם השמנת יתר פוטנציאלית בעתיד. ל-קרניטין עוזר להמיר שומן לאנרגיה, והימנעות מכל הצטברות שומן אפשרית. הוא מכיל ביוטין (ויטמין H) כדי לשמור על פרוות הכלב שלך מבריקה ובריאה. הטאורין עוזר להבטיח לב בריא וראיה טובה. תמצית היוקה מפחיתה משמעותית את ריח צואת הכלב. הביופלבנואידים, נוגדי חמצון תאיים (ויטמינים C ו- E) המגיעים מפירות הדר, מעודד פיתוח של מערכת חיסונית חזקה ובריאה.
 - Image: https://gurimbakfar.co.il/assets/product-1781514431160-evfgpf.webp
-
-### סטיספקשן סלמון ואורז כלבים בוגרים
-https://gurimbakfar.co.il/product/styspkshn-slmvn-vavrz-klbym-bvgrym-flh8wf
-- Price: 125.00 ILS
-- Availability: Out of stock
-- Category: מזון יבש
-- Description: סטיספקשן סלמון מספק תזונה מלאה, מזינה ומאוזנת, התורמת להתפתחות תקינה של מסת שריר ושלד חזק ובריא
-- Image: https://gurimbakfar.co.il/assets/product-enhanced-1781524710954-wapm8b.webp
 
 ---
 
