@@ -1,14 +1,14 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-27T19:22:39.118Z",
+  "generated_at": "2026-12-27T19:25:26.931Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
   "count": 283,
   "products": [
     {
       "id": "8a0bcc3a-4af0-4239-8d02-048756813249",
-      "slug": "styspkshn-bvgr-mgza-ktn-bshr-avp-try-lla-atsmvt-7-kg-aryzh-chdshh-k2i4t5",
-      "name": "סטיספקשן בוגר מגזע קטן בשר עוף טרי ללא עצמות 7 ק\"ג - אריזה חדשה",
+      "slug": "styspkshn-bvgr-mgza-ktn-bshr-avp-try-lla-atsmvt-7-kg-aryzh-chdshh-c9ccd8",
+      "name": "סטיספקשן בוגר מגזע קטן בשר עוף טרי ללא עצמות 7 ק\"ג - אריזה חדשה !!!",
       "name_translations": {
         "en": "Satisfaction Adult Small Breed Fresh Boneless Chicken 7 kg - New Packaging",
         "he": "סטיספקשן בוגר מגזע קטן בשר עוף טרי ללא עצמות 7 ק\"ג - אריזה חדשה",
@@ -28,11 +28,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/styspkshn-bvgr-mgza-ktn-bshr-avp-try-lla-atsmvt-7-kg-aryzh-chdshh-k2i4t5",
+      "url": "https://gurimbakfar.co.il/product/styspkshn-bvgr-mgza-ktn-bshr-avp-try-lla-atsmvt-7-kg-aryzh-chdshh-c9ccd8",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-27T19:20:48.336Z"
+      "updated_at": "2026-12-27T19:23:34.820Z"
     },
     {
       "id": "f121f28a-987b-4bfe-9ebd-a47d3496c5dd",
