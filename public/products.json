@@ -1,10 +1,39 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-27T19:12:04.457Z",
+  "generated_at": "2026-12-27T19:22:39.118Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
-  "count": 282,
+  "count": 283,
   "products": [
+    {
+      "id": "8a0bcc3a-4af0-4239-8d02-048756813249",
+      "slug": "styspkshn-bvgr-mgza-ktn-bshr-avp-try-lla-atsmvt-7-kg-aryzh-chdshh-k2i4t5",
+      "name": "סטיספקשן בוגר מגזע קטן בשר עוף טרי ללא עצמות 7 ק\"ג - אריזה חדשה",
+      "name_translations": {
+        "en": "Satisfaction Adult Small Breed Fresh Boneless Chicken 7 kg - New Packaging",
+        "he": "סטיספקשן בוגר מגזע קטן בשר עוף טרי ללא עצמות 7 ק\"ג - אריזה חדשה",
+        "ru": "Satisfaction взрослый малая порода свежая курица без костей 7 кг - новая упаковка"
+      },
+      "description": "<p><strong>נוסחה מיוחדת מאת <a href=\"https://eranpets.co.il/%D7%A1%D7%98%D7%99%D7%A1%D7%A4%D7%A7%D7%A9%D7%9F-%D7%9E%D7%96%D7%95%D7%9F-%D7%A1%D7%95%D7%A4%D7%A8-%D7%A4%D7%A8%D7%9E%D7%99%D7%95%D7%9D-%D7%9C%D7%9B%D7%9C%D7%91%D7%99%D7%9D-satisfaction/\" rel=\"noopener noreferrer\" target=\"_blank\">סטיספקשן</a> לכלבים בוגרים</strong> <strong>של גזעים קטנים.</strong> <strong><a href=\"https://eranpets.co.il/small-breed-dogs/\" rel=\"noopener noreferrer\" target=\"_blank\">כלבים מגזעים קטנים</a> חיים זמן רב יותר</strong>, חשוב להקפיד במיוחד על האוכל שלהם לאורך חייהם, <strong>ולספק להם את האנרגיה הדרושה לאופי</strong> הטבעי והמאוד פעיל שלהם ולמנוע השמנת יתר אפשרית. <strong>הכופתיות לעיסה קטנות יותר</strong> ואידיאליות עבור הלסתות והפה של גזעים קטנים. <strong>אורז ובשר עוף עשיר וטרי מספק תזונה בריאה</strong>, מזינה, ומאוזנת המסייעת לשמור על השרירים והעצמות של הכלב במצב מושלם. ללא רכיבים מהונדסים גנטית <strong>GMO FREE</strong></p>",
+      "short_description": "נוסחה מיוחדת מאת סטיספקשן לכלבים בוגרים של גזעים קטנים.",
+      "sku": null,
+      "brand": null,
+      "price": 209,
+      "base_price": 209,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://gurimbakfar.co.il/assets/product-1798398878613-40fhkk.webp",
+        "https://gurimbakfar.co.il/assets/product-1798399094966-zyduwy.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/styspkshn-bvgr-mgza-ktn-bshr-avp-try-lla-atsmvt-7-kg-aryzh-chdshh-k2i4t5",
+      "categories": [
+        "מזון יבש"
+      ],
+      "updated_at": "2026-12-27T19:20:48.336Z"
+    },
     {
       "id": "f121f28a-987b-4bfe-9ebd-a47d3496c5dd",
       "slug": "styspkshn-gvrym-gza-ktn-3-kg-447yn1",

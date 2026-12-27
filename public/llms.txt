@@ -73,7 +73,15 @@ Information about WCAG compliance and accessibility features.
 
 ## Products
 
-**Total active products: 282** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+**Total active products: 283** (showing first 200; full catalog at https://gurimbakfar.co.il/products.json)
+
+### סטיספקשן בוגר מגזע קטן בשר עוף טרי ללא עצמות 7 ק"ג - אריזה חדשה
+https://gurimbakfar.co.il/product/styspkshn-bvgr-mgza-ktn-bshr-avp-try-lla-atsmvt-7-kg-aryzh-chdshh-k2i4t5
+- Price: 209.00 ILS
+- Availability: In stock
+- Category: מזון יבש
+- Description: נוסחה מיוחדת מאת סטיספקשן לכלבים בוגרים של גזעים קטנים.
+- Image: https://gurimbakfar.co.il/assets/product-1798398878613-40fhkk.webp
 
 ### סטיספקשן גורים גזע קטן 3 ק"ג
 https://gurimbakfar.co.il/product/styspkshn-gvrym-gza-ktn-3-kg-447yn1
@@ -1682,14 +1690,6 @@ https://gurimbakfar.co.il/product/kart-nyrvsth-26-sm-g6id7n
 - Availability: In stock
 - Category: כלי אוכל ושתייה
 - Image: https://gurimbakfar.co.il/assets/product-enhanced-1782845042294-3uzxo.webp
-
-### סטיספקשן בוגר גזע בינוני עוף 20 ק"ג
-https://gurimbakfar.co.il/product/styspkshn-bvgr-gza-bynvny-avp-20-kg-ixmuki
-- Price: 369.00 ILS
-- Availability: Out of stock
-- Category: מזון יבש
-- Description: חשוב מאוד שכלבים יגדלו ללא משקל עודף בכדי להימנע מהם השמנת יתר פוטנציאלית בעתיד. ל-קרניטין עוזר להמיר שומן לאנרגיה, והימנעות מכל הצטברות שומן אפשרית. הוא מכיל ביוטין (ויטמין H) כדי לשמור על פרוות הכלב שלך מבריקה ובריאה. הטאורין עוזר להבטיח לב בריא וראיה טובה. תמצית היוקה מפחיתה משמעותית את ריח צואת הכלב. הביופלבנואידים, נוגדי חמצון תאיים (ויטמינים C ו- E) המגיעים מפירות הדר, מעודד פיתוח של מערכת חיסונית חזקה ובריאה.
-- Image: https://gurimbakfar.co.il/assets/product-1781514431160-evfgpf.webp
 
 ---
 
