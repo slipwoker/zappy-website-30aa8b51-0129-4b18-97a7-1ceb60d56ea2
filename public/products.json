@@ -1,6 +1,6 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-27T19:25:26.931Z",
+  "generated_at": "2026-12-28T09:52:37.767Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
   "count": 283,
@@ -10,9 +10,9 @@
       "slug": "styspkshn-bvgr-mgza-ktn-bshr-avp-try-lla-atsmvt-7-kg-aryzh-chdshh-c9ccd8",
       "name": "סטיספקשן בוגר מגזע קטן בשר עוף טרי ללא עצמות 7 ק\"ג - אריזה חדשה !!!",
       "name_translations": {
-        "en": "Satisfaction Adult Small Breed Fresh Boneless Chicken 7 kg - New Packaging",
-        "he": "סטיספקשן בוגר מגזע קטן בשר עוף טרי ללא עצמות 7 ק\"ג - אריזה חדשה",
-        "ru": "Satisfaction взрослый малая порода свежая курица без костей 7 кг - новая упаковка"
+        "en": "Satisfaction Adult Small Breed Fresh Boneless Chicken 7 kg - New Packaging !!!",
+        "he": "סטיספקשן בוגר מגזע קטן בשר עוף טרי ללא עצמות 7 ק\"ג - אריזה חדשה !!!",
+        "ru": "Satisfaction взрослый корм для собак малых пород со свежей курицей без костей 7 кг - новая упаковка !!!"
       },
       "description": "<p><strong>נוסחה מיוחדת מאת <a href=\"https://eranpets.co.il/%D7%A1%D7%98%D7%99%D7%A1%D7%A4%D7%A7%D7%A9%D7%9F-%D7%9E%D7%96%D7%95%D7%9F-%D7%A1%D7%95%D7%A4%D7%A8-%D7%A4%D7%A8%D7%9E%D7%99%D7%95%D7%9D-%D7%9C%D7%9B%D7%9C%D7%91%D7%99%D7%9D-satisfaction/\" rel=\"noopener noreferrer\" target=\"_blank\">סטיספקשן</a> לכלבים בוגרים</strong> <strong>של גזעים קטנים.</strong> <strong><a href=\"https://eranpets.co.il/small-breed-dogs/\" rel=\"noopener noreferrer\" target=\"_blank\">כלבים מגזעים קטנים</a> חיים זמן רב יותר</strong>, חשוב להקפיד במיוחד על האוכל שלהם לאורך חייהם, <strong>ולספק להם את האנרגיה הדרושה לאופי</strong> הטבעי והמאוד פעיל שלהם ולמנוע השמנת יתר אפשרית. <strong>הכופתיות לעיסה קטנות יותר</strong> ואידיאליות עבור הלסתות והפה של גזעים קטנים. <strong>אורז ובשר עוף עשיר וטרי מספק תזונה בריאה</strong>, מזינה, ומאוזנת המסייעת לשמור על השרירים והעצמות של הכלב במצב מושלם. ללא רכיבים מהונדסים גנטית <strong>GMO FREE</strong></p>",
       "short_description": "נוסחה מיוחדת מאת סטיספקשן לכלבים בוגרים של גזעים קטנים.",
@@ -32,7 +32,7 @@
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-27T19:23:34.820Z"
+      "updated_at": "2026-12-27T19:23:52.910Z"
     },
     {
       "id": "f121f28a-987b-4bfe-9ebd-a47d3496c5dd",
@@ -5542,7 +5542,7 @@
     },
     {
       "id": "cfcbe0d8-c030-4741-aa07-6467b384f0c1",
-      "slug": "styspkshn-gvrym-gza-gdvl-avp-20-kg-3bb3x1",
+      "slug": "styspkshn-gvrym-gza-gdvl-avp-20-kg-h9q3qd",
       "name": "סטיספקשן גורים גזע גדול עוף 20 ק\"ג",
       "name_translations": {
         "en": "Satisfaction Large Breed Puppies Chicken 20 kg",
@@ -5560,13 +5560,13 @@
       "images": [
         "https://gurimbakfar.co.il/assets/product-1781514173535-069fj.webp"
       ],
-      "in_stock": false,
-      "stock_status": "out_of_stock",
-      "url": "https://gurimbakfar.co.il/product/styspkshn-gvrym-gza-gdvl-avp-20-kg-3bb3x1",
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/styspkshn-gvrym-gza-gdvl-avp-20-kg-h9q3qd",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-27T18:58:08.711Z"
+      "updated_at": "2026-12-28T09:50:46.942Z"
     },
     {
       "id": "5db5f8ee-b761-4340-a8d7-79e4f8150727",
