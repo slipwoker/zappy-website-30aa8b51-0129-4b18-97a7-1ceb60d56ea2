@@ -1,10 +1,38 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-28T12:02:00.569Z",
+  "generated_at": "2026-12-28T12:24:26.030Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
-  "count": 283,
+  "count": 284,
   "products": [
+    {
+      "id": "924a75e1-20a2-4d54-b3d8-27417f8fe2bb",
+      "slug": "mchyt-lklb-kbsh-tslvy-vgzr-100-grm-gi5ja5",
+      "name": "מחית לכלב כבש צלוי וגזר 100 גרם",
+      "name_translations": {
+        "en": "Roasted Lamb and Carrot Dog Puree 100g",
+        "he": "מחית לכלב כבש צלוי וגזר 100 גרם",
+        "ru": "Паштет для собак из жареного ягнёнка с морковью 100 г"
+      },
+      "description": "",
+      "short_description": "חטיף מפנק במיוחד המשלב טעם עשיר של כבש צלוי עם גזר טבעי. בעל מרקם רך, סמיך וקרמי, ההופך כל ביס לחוויה טעימה ומזינה. עשיר בשמן דגים, ויטמינים ומינרלים. תומך בעיכול ומסייע בשיפור התיאבון.",
+      "sku": null,
+      "brand": null,
+      "price": 9,
+      "base_price": 9,
+      "sale_price": null,
+      "currency": "ILS",
+      "images": [
+        "https://gurimbakfar.co.il/assets/product-ai-fit-1798460396815-jxclhc.webp"
+      ],
+      "in_stock": true,
+      "stock_status": "in_stock",
+      "url": "https://gurimbakfar.co.il/product/mchyt-lklb-kbsh-tslvy-vgzr-100-grm-gi5ja5",
+      "categories": [
+        "שימורים ומעדנים"
+      ],
+      "updated_at": "2026-12-28T12:22:20.159Z"
+    },
     {
       "id": "8a0bcc3a-4af0-4239-8d02-048756813249",
       "slug": "styspkshn-bvgr-mgza-ktn-bshr-avp-try-lla-atsmvt-7-kg-aryzh-chdshh-c9ccd8",
