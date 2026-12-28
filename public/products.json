@@ -1,6 +1,6 @@
 {
   "@context": "https://schema.org",
-  "generated_at": "2026-12-28T11:39:13.301Z",
+  "generated_at": "2026-12-28T12:02:00.569Z",
   "base_url": "https://gurimbakfar.co.il",
   "currency": "ILS",
   "count": 283,
@@ -2931,19 +2931,19 @@
     },
     {
       "id": "f969c8d3-5663-4b4f-9fb9-14fce4d5897b",
-      "slug": "sms-pyld-sams-field-gvrym-gza-gdvl-13-kg-xqv7tn",
+      "slug": "sms-pyld-sams-field-gvrym-gza-gdvl-13-kg-3wq1nz",
       "name": "סמס פילד Sam's Field גורים גזע גדול 13 ק\"ג",
       "name_translations": {
         "en": "Sam's Field Large Breed Puppies 13 kg",
-        "he": "סמס פילד/Sam's Field גורים גזע גדול 13 ק\"ג",
-        "ru": "סמס פילד/Sam's Field щенки крупных пород 13 кг"
+        "he": "סמס פילד Sam's Field גורים גזע גדול 13 ק\"ג",
+        "ru": "Сэмс Филд Sam's Field для щенков крупных пород 13 кг"
       },
       "description": "",
       "short_description": "מזון לכלבים גורים מגזע גדול עד גיל שנתיים על בסיס עוף טרי ותפוח אדמה.\nסמס פילד/Sam's Field מזון מופחת דגנים עם 65% בשר עוף טרי, פירות וירקות.",
       "sku": null,
       "brand": "סמס פילד",
-      "price": 0,
-      "base_price": 0,
+      "price": 299,
+      "base_price": 299,
       "sale_price": null,
       "currency": "ILS",
       "images": [
@@ -2951,11 +2951,11 @@
       ],
       "in_stock": true,
       "stock_status": "in_stock",
-      "url": "https://gurimbakfar.co.il/product/sms-pyld-sams-field-gvrym-gza-gdvl-13-kg-xqv7tn",
+      "url": "https://gurimbakfar.co.il/product/sms-pyld-sams-field-gvrym-gza-gdvl-13-kg-3wq1nz",
       "categories": [
         "מזון יבש"
       ],
-      "updated_at": "2026-12-03T21:38:39.180Z"
+      "updated_at": "2026-12-28T12:00:24.252Z"
     },
     {
       "id": "25de8bdd-f48e-4c8b-920d-77da1fe17ba4",
